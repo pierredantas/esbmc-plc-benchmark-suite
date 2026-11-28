@@ -23,7 +23,7 @@ kiln_door_lockout,clean.st,building_automation,ST,authored,authored domain,candi
 kiln_door_lockout,bomb.st,building_automation,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
 ld_comb_mixed,comb_mixed.ld,building_automation,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.038,0.052,SAFE,yes
 ld_comb_or,comb_or.ld,building_automation,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.036,0.052,SAFE,yes
-st_door_reversal,door_reversal.st,building_automation,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_door_reversal,door_reversal.st,building_automation,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 stairwell_pressurization_ds,clean.ld,building_automation,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.043,0.052,SAFE,no
 stairwell_pressurization_ds,bomb.ld,building_automation,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.031,0.047,VIOLATION,no
 stairwell_pressurization_gm,clean.ld,building_automation,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.052,SAFE,no
@@ -74,12 +74,12 @@ fire_service_recall_ds,clean.ld,elevator,LD-textual,authored,authored domain,val
 fire_service_recall_ds,bomb.ld,elevator,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.033,0.044,VIOLATION,no
 fire_service_recall_gm,clean.ld,elevator,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.03,0.055,SAFE,no
 fire_service_recall_gm,bomb.ld,elevator,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.032,0.043,VIOLATION,no
-g_ctd_load,program.xml,elevator,LD-graphical,authored,authored micro,candidate,expert,medium,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.033,0.057,-,yes
+g_ctd_load,program.xml,elevator,LD-graphical,authored,authored micro,validated,expert,medium,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.033,0.057,-,yes
 g_elevator_door,clean.xml,elevator,LD-graphical,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.038,0.054,SAFE,yes
 g_elevator_door,bomb.xml,elevator,LD-graphical,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.028,0.043,VIOLATION,yes
-g_timer_latch_mix,program.xml,elevator,LD-graphical,authored,authored micro,candidate,expert,medium,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.054,-,yes
+g_timer_latch_mix,program.xml,elevator,LD-graphical,authored,authored micro,validated,expert,medium,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.054,-,yes
 ld_ctd_load,ctd_load.ld,elevator,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.057,-,yes
-ld_timer_latch_mix,timer_latch_mix.ld,elevator,LD-textual,authored,authored micro,candidate,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.051,-,yes
+ld_timer_latch_mix,timer_latch_mix.ld,elevator,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.051,-,yes
 overload_weighing_hold,clean.ld,elevator,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.031,0.054,SAFE,no
 overload_weighing_hold,bomb.ld,elevator,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.245,0.055,VIOLATION,no
 overspeed_trip_latch_ds,clean.ld,elevator,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.027,0.051,SAFE,no
@@ -106,7 +106,7 @@ purge_fault_lockout,clean.ld,hvac,LD-textual,authored,authored domain,validated,
 purge_fault_lockout,bomb.ld,hvac,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.031,0.046,-,yes
 smoke_detector_shutdown,clean.ld,hvac,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.029,0.052,SAFE,no
 smoke_detector_shutdown,bomb.ld,hvac,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.253,0.048,VIOLATION,no
-st_burner_purge,burner_purge.st,hvac,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_burner_purge,burner_purge.st,hvac,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 counter_scalability,bomb_N00255.st,manufacturing,ST,authored,authored domain,candidate,expert,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
 counter_scalability,bomb_N01023.st,manufacturing,ST,authored,authored domain,candidate,expert,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
 counter_scalability,bomb_N04095.st,manufacturing,ST,authored,authored domain,candidate,expert,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
@@ -121,7 +121,7 @@ g_conveyor_interlock,clean.xml,manufacturing,LD-graphical,authored,authored doma
 g_conveyor_interlock,bomb.xml,manufacturing,LD-graphical,authored,authored domain,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.028,0.047,VIOLATION,yes
 g_guard_lock,program.xml,manufacturing,LD-graphical,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.037,0.054,-,yes
 g_guard_lock,no_rundown.xml,manufacturing,LD-graphical,authored,authored domain,validated,fault-injection,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.052,SAFE,yes
-g_ppu_evolution_1,evolution_1.xml,manufacturing,LD-graphical,ppu,third-party,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.051,-,yes
+g_ppu_evolution_1,evolution_1.xml,manufacturing,LD-graphical,ppu,third-party,candidate,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.051,-,yes
 g_two_hand,program.xml,manufacturing,LD-graphical,authored,authored domain,validated,cross-tool-consensus,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.052,SAFE,yes
 g_two_hand,type_i.xml,manufacturing,LD-graphical,authored,authored domain,validated,fault-injection,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.035,0.053,SAFE,yes
 g_two_hand_fb,program.xml,manufacturing,LD-graphical,authored,authored domain,validated,expert,medium,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.035,0.054,-,yes
@@ -134,12 +134,12 @@ ld_comb_and,comb_and.ld,manufacturing,LD-textual,authored,authored micro,validat
 ld_ton_chain2,ton_chain2.ld,manufacturing,LD-textual,authored,authored micro,candidate,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.032,0.053,-,yes
 sfc_counter_reset,program.xml,manufacturing,SFC,beremiz,third-party,candidate,expert,easy,SAFE,error,error,fail,error,error,fail,0.027,0.042,-,yes
 st_comb_and,comb_and.st,manufacturing,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
-st_compressor_cycle,compressor_cycle.st,manufacturing,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_compressor_cycle,compressor_cycle.st,manufacturing,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 st_counter_reset,counter_reset.st,manufacturing,ST,beremiz,third-party,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
-st_guard_lock,guard_lock.st,manufacturing,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_guard_lock,guard_lock.st,manufacturing,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 st_three_pump_lockout,clean.st,manufacturing,ST,authored,authored domain,candidate,expert,medium,SAFE,-,-,-,-,-,-,,,-,yes
 st_three_pump_lockout,bomb.st,manufacturing,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
-st_two_hand,two_hand.st,manufacturing,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_two_hand,two_hand.st,manufacturing,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 two_hand_anti_tie_down,clean.ld,manufacturing,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.039,0.051,SAFE,no
 two_hand_anti_tie_down,bomb.ld,manufacturing,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.031,0.048,VIOLATION,no
 welder_gas_shield_interlock,clean.st,manufacturing,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
@@ -148,7 +148,7 @@ fbd_seal_in,program.xml,motor_control,FBD,authored,authored domain,candidate,exp
 g_estop_reset,program.xml,motor_control,LD-graphical,authored,authored domain,validated,cross-tool-consensus,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.036,0.051,SAFE,yes
 g_estop_reset,auto_reset.xml,motor_control,LD-graphical,authored,authored domain,validated,fault-injection,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.05,SAFE,yes
 g_failsafe_motor_latch,failsafe_motor_latch.xml,motor_control,LD-graphical,lessons-electric-circuits,third-party,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.039,0.054,SAFE,yes
-g_fwd_rev_interlock,fwd_rev_interlock.xml,motor_control,LD-graphical,lessons-electric-circuits,third-party,candidate,cross-tool-consensus,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.039,0.054,SAFE,yes
+g_fwd_rev_interlock,fwd_rev_interlock.xml,motor_control,LD-graphical,lessons-electric-circuits,third-party,validated,cross-tool-consensus,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.039,0.054,SAFE,yes
 g_motor_interlock,clean.xml,motor_control,LD-graphical,authored,authored micro,validated,cross-tool-consensus,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.055,SAFE,yes
 g_motor_interlock,bomb.xml,motor_control,LD-graphical,authored,authored micro,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.027,0.044,VIOLATION,yes
 g_seal_in,program.xml,motor_control,LD-graphical,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.051,SAFE,yes
@@ -161,9 +161,9 @@ ld_latch_basic,latch_basic.ld,motor_control,LD-textual,authored,authored micro,v
 ld_seal_in,seal_in.ld,motor_control,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.039,0.052,SAFE,yes
 motor_interlock,clean.st,motor_control,ST,authored,authored domain,candidate,cross-tool-consensus,easy,SAFE,-,-,-,-,-,-,,,-,yes
 motor_interlock,bomb.st,motor_control,ST,authored,authored domain,candidate,fault-injection,easy,VIOLATION,-,-,-,-,-,-,,,-,yes
-st_estop_reset,estop_reset.st,motor_control,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_estop_reset,estop_reset.st,motor_control,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 st_seal_in,seal_in.st,motor_control,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
-st_star_delta,star_delta.st,motor_control,ST,authored,authored domain,validated,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
+st_star_delta,star_delta.st,motor_control,ST,authored,authored domain,candidate,expert,easy,SAFE,-,-,-,-,-,-,,,-,yes
 thermal_overload_latch,clean.ld,motor_control,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.031,0.056,SAFE,no
 thermal_overload_latch,bomb.ld,motor_control,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.245,0.047,VIOLATION,no
 vfd_bypass_interlock,clean.ld,motor_control,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.052,SAFE,no
@@ -178,11 +178,11 @@ case_sealer_jam_gm,clean.ld,packaging,LD-textual,authored,authored domain,valida
 case_sealer_jam_gm,bomb.ld,packaging,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.245,0.047,VIOLATION,no
 conveyor_jam_lockout,clean.st,packaging,ST,authored,authored domain,candidate,expert,medium,SAFE,-,-,-,-,-,-,,,-,yes
 conveyor_jam_lockout,bomb.st,packaging,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
-g_ctu_saturate,program.xml,packaging,LD-graphical,authored,authored micro,candidate,expert,medium,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.03,0.053,-,yes
+g_ctu_saturate,program.xml,packaging,LD-graphical,authored,authored micro,validated,expert,medium,SAFE,correct,SAFE,fail,correct,SAFE,pass,0.03,0.053,-,yes
 g_ftrig_edge,program.xml,packaging,LD-graphical,authored,authored micro,validated,expert,easy,SAFE,unknown,unknown,pass,correct,SAFE,pass,0.329,0.048,SAFE,yes
 g_packaging_filler,clean.xml,packaging,LD-graphical,authored,authored domain,validated,expert,medium,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.052,SAFE,yes
 g_packaging_filler,bomb.xml,packaging,LD-graphical,authored,authored domain,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.03,0.045,VIOLATION,yes
-g_tp_pulse,program.xml,packaging,LD-graphical,authored,authored micro,candidate,expert,medium,VIOLATION,unknown,unknown,fail,correct,VIOLATION,pass,0.12,0.046,-,yes
+g_tp_pulse,program.xml,packaging,LD-graphical,authored,authored micro,validated,expert,medium,VIOLATION,unknown,unknown,fail,correct,VIOLATION,pass,0.12,0.046,-,yes
 guard_door_interlock,clean.ld,packaging,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.033,0.053,SAFE,no
 guard_door_interlock,bomb.ld,packaging,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.032,0.045,VIOLATION,no
 labeler_web_break_ds,clean.ld,packaging,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.033,0.053,SAFE,no
@@ -191,7 +191,7 @@ labeler_web_break_gm,clean.ld,packaging,LD-textual,authored,authored domain,vali
 labeler_web_break_gm,bomb.ld,packaging,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.029,0.044,VIOLATION,no
 ld_ctu_saturate,ctu_saturate.ld,packaging,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.052,-,yes
 ld_ftrig_edge,ftrig_edge.ld,packaging,LD-textual,authored,authored micro,validated,expert,easy,SAFE,unknown,unknown,pass,correct,SAFE,pass,0.324,0.05,SAFE,yes
-ld_tp_pulse,tp_pulse.ld,packaging,LD-textual,authored,authored micro,candidate,expert,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.114,0.05,-,yes
+ld_tp_pulse,tp_pulse.ld,packaging,LD-textual,authored,authored micro,validated,expert,easy,VIOLATION,unknown,unknown,pass,correct,VIOLATION,pass,0.114,0.05,-,yes
 palletizer_light_curtain_ds,clean.ld,packaging,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.053,SAFE,no
 palletizer_light_curtain_ds,bomb.ld,packaging,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.025,0.042,VIOLATION,no
 palletizer_light_curtain_gm,clean.ld,packaging,LD-textual,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.038,0.053,SAFE,no
@@ -244,7 +244,7 @@ g_rtrig_edge,program.xml,traffic,LD-graphical,authored,authored micro,validated,
 g_traffic_light,clean.xml,traffic,LD-graphical,authored,authored domain,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.036,0.052,SAFE,yes
 g_traffic_light,bomb.xml,traffic,LD-graphical,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.029,0.044,VIOLATION,yes
 g_traffic_light_pedestrian,plc.xml,traffic,LD-graphical,beremiz,third-party,candidate,expert,medium,SAFE,correct,SAFE,fail,error,error,fail,0.035,0.041,-,yes
-ld_edge_counter,edge_counter.ld,traffic,LD-textual,authored,authored micro,candidate,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.052,-,yes
+ld_edge_counter,edge_counter.ld,traffic,LD-textual,authored,authored micro,validated,expert,easy,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.034,0.052,-,yes
 ld_rtrig_edge,rtrig_edge.ld,traffic,LD-textual,authored,authored micro,validated,expert,easy,SAFE,unknown,unknown,pass,correct,SAFE,pass,0.325,0.052,SAFE,yes
 ped_conflict_interlock_ds,clean.ld,traffic,LD-textual,authored,authored domain,validated,expert,easy,SAFE,wrong,VIOLATION,pass,correct,SAFE,pass,0.036,0.055,SAFE,no
 ped_conflict_interlock_ds,bomb.ld,traffic,LD-textual,authored,authored domain,validated,fault-injection,easy,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.027,0.046,-,no
@@ -266,25 +266,25 @@ dosing_pump_lockout,clean.st,water_treatment,ST,authored,authored domain,candida
 dosing_pump_lockout,bomb.st,water_treatment,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
 g_pump_alternation,program.xml,water_treatment,LD-graphical,authored,authored domain,validated,cross-tool-consensus,medium,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.037,0.056,SAFE,yes
 g_pump_alternation,stuck_duty.xml,water_treatment,LD-graphical,authored,authored domain,validated,fault-injection,medium,SAFE,correct,SAFE,pass,correct,SAFE,pass,0.033,0.045,SAFE,yes
-g_tank_assignment,legitimate_lassignment.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.033,0.046,-,yes
-g_tank_assignment,malicious_massignment.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.067,0.078,-,yes
-g_tank_start_eq,legitimate_lstart_eq.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.034,0.049,-,yes
-g_tank_start_eq,malicious_mstart_eq.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.061,0.074,-,yes
-g_tank_start_le,legitimate_lstart_le.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.033,0.046,-,yes
-g_tank_start_le,malicious_mstart_le.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.058,0.072,-,yes
-g_tank_stop_ge,legitimate_lstop_ge.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,error,error,fail,0.034,0.041,-,yes
-g_tank_stop_ge,malicious_mstop_ge.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,error,error,fail,0.061,0.04,-,yes
-g_tank_sub_function,legitimate_lsub_function.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,correct,SAFE,pass,error,error,fail,0.033,0.042,-,yes
-g_tank_sub_function,malicious_msub_function.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.058,0.074,-,yes
-g_tank_substitution_coil,legitimate_lsubstitution_coil.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.032,0.047,-,yes
-g_tank_substitution_coil,malicious_msubstitution_coil.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.059,0.072,-,yes
-g_tank_value_filtering,legitimate_lvalue_filtering.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.029,0.047,-,yes
-g_tank_value_filtering,malicious_mvalue_filtering.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.057,0.079,-,yes
-g_tank_valves,legitimate_lvalves_handler.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.028,0.047,-,yes
-g_tank_valves,malicious_mvalves_handler.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,validated,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.057,0.075,-,yes
+g_tank_assignment,legitimate_lassignment.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.033,0.046,-,yes
+g_tank_assignment,malicious_massignment.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.067,0.078,-,yes
+g_tank_start_eq,legitimate_lstart_eq.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.034,0.049,-,yes
+g_tank_start_eq,malicious_mstart_eq.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.061,0.074,-,yes
+g_tank_start_le,legitimate_lstart_le.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.033,0.046,-,yes
+g_tank_start_le,malicious_mstart_le.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.058,0.072,-,yes
+g_tank_stop_ge,legitimate_lstop_ge.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,error,error,fail,0.034,0.041,-,yes
+g_tank_stop_ge,malicious_mstop_ge.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,error,error,fail,0.061,0.04,-,yes
+g_tank_sub_function,legitimate_lsub_function.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,correct,SAFE,pass,error,error,fail,0.033,0.042,-,yes
+g_tank_sub_function,malicious_msub_function.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.058,0.074,-,yes
+g_tank_substitution_coil,legitimate_lsubstitution_coil.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.032,0.047,-,yes
+g_tank_substitution_coil,malicious_msubstitution_coil.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.059,0.072,-,yes
+g_tank_value_filtering,legitimate_lvalue_filtering.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.029,0.047,-,yes
+g_tank_value_filtering,malicious_mvalue_filtering.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.057,0.079,-,yes
+g_tank_valves,legitimate_lvalves_handler.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,cross-tool-consensus,medium,SAFE,h1_violated,SAFE,pass,h1_violated,SAFE,pass,0.028,0.047,-,yes
+g_tank_valves,malicious_mvalves_handler.xml,water_treatment,LD-graphical,plc-ld-dataset,third-party,candidate,fault-injection,medium,VIOLATION,correct,VIOLATION,pass,correct,VIOLATION,pass,0.057,0.075,-,yes
 sensor_forge,clean.st,water_treatment,ST,authored,authored domain,candidate,cross-tool-consensus,medium,SAFE,-,-,-,-,-,-,,,-,yes
 sensor_forge,bomb.st,water_treatment,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
-st_pump_alternation,pump_alternation.st,water_treatment,ST,authored,authored domain,validated,expert,medium,SAFE,-,-,-,-,-,-,,,-,yes
+st_pump_alternation,pump_alternation.st,water_treatment,ST,authored,authored domain,candidate,expert,medium,SAFE,-,-,-,-,-,-,,,-,yes
 st_quad_valve_lockout,clean.st,water_treatment,ST,authored,authored domain,candidate,expert,medium,SAFE,-,-,-,-,-,-,,,-,yes
 st_quad_valve_lockout,bomb.st,water_treatment,ST,authored,authored domain,candidate,fault-injection,medium,VIOLATION,-,-,-,-,-,-,,,-,yes
 st_swat_eq1,sleg_EQ1_0.st,water_treatment,ST,swat,third-party,candidate,cross-tool-consensus,hard,SAFE,-,-,-,-,-,-,,,-,yes

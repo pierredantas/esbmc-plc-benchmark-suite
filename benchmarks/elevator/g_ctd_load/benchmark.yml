@@ -9,7 +9,7 @@ source:
   license: CC-BY-4.0
 properties_file: props.yaml
 safety_intent: "Load is dominant: the count-down Empty flag and Load must never hold together."
-validation_status: candidate
+validation_status: validated
 semantics:
   scan_order: "sequential rung order within one scan"
   retained_state: "coils and edge or timer memory carry over from the previous scan"
