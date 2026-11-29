@@ -35,7 +35,7 @@
       "cpu_time_s": 24.448,
       "counterexample": null,
       "tool": {
-        "path": "/private/tmp/claude-502/-Users-user-Claude-4-Papers-ESBMC-Benchmark-Suite--Springer---Scientific-Reports-/9808ce5c-61da-4ccd-9a0e-9bfc09950a37/scratchpad/esbmc86src/build/src/esbmc/esbmc",
+        "path": "<path-to-esbmc-8.6.0>",
         "raw": "ESBMC version 8.6.0 64-bit aarch64 macos",
         "commit": null,
         "version": "8.6.0",
