@@ -1,4 +1,6 @@
-"""Every number of the core suite (117 benchmarks, 186 variants: v1.2.0 minus the 58 LLM-generated benchmarks)."""
+"""Record of the computation on the authoring machine: the absolute paths below are that machine's, and some inputs are not part of the release. The outputs are committed. See evidence/README.txt.
+
+Every number of the core suite (117 benchmarks, 186 variants: v1.2.0 minus the 58 LLM-generated benchmarks)."""
 import json,collections,yaml,glob,os,re,statistics as st,csv,sys
 S="/private/tmp/claude-502/-Users-user-Claude-4-Papers-ESBMC-Benchmark-Suite--Springer---Scientific-Reports-/60591968-b130-4d59-88a4-09fab0de0530/scratchpad"; SUITE=S+"/run/suite"
 imp=set(open("/Users/user/Claude/4_Papers/ESBMC-Benchmark-Suite (Springer - Scientific Reports)/revision-evidence/removed_llm_generated_58.txt").read().split())

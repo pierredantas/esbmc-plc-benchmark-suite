@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.6
+
+- Adds `evidence/evidence_levels.py`, which recomputes Table 4 of the paper (evidence levels E1 to E5 by method) from the evidence files, and `evidence/semantics_questionnaire/`,
+  the 14-item questionnaire on PLC execution rules, without its answer key.
+- `SUITE.yml` carries the suite DOI (the concept DOI 10.5281/zenodo.21642385).
+- `evidence/README.txt` states which scripts run outside the authoring machine and which record its computation; `evidence/expert_audit/README.md` states the validation status that `sample.csv` records.
+  `GROK_REVIEW_NOTES.md` cites Section 7.1.
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.5.5
 
 - Adds `evidence/replay/`: an execution replay of all 186 variants without ESBMC (Beremiz and MatIEC to C, the MatIEC function blocks at a fixed scan time of 10 ms).

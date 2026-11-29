@@ -44,4 +44,4 @@ The first run marked 15 variants unsure because it reported the source as missin
 
 ## Status of R4.5
 
-Partly addressed. A model review of the 30-benchmark sample is done in two runs and reported without filtering, and it found no labeling error. The independent human review is not done, and the manuscript says so in the abstract, in Section 7.2, in the Conclusion, and in the Use of AI tools statement. If a human expert returns a sheet, we will report each review separately, with every disagreement listed.
+Partly addressed. A model review of the 30-benchmark sample is done in two runs and reported without filtering, and it found no labeling error. The independent human review is not done, and the manuscript says so in the abstract, in Section 7.1, in the Conclusion, and in the Use of AI tools statement. If a human expert returns a sheet, we will report each review separately, with every disagreement listed.

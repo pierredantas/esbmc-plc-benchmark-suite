@@ -35,3 +35,8 @@ Those records leave `commit` null; the build is ESBMC 8.6.0 from tag v8.6, commi
 The `cls` column of `variants_302.csv` is the classification of release v1.2.0. The classes of the paper (`Table 2`: 23 third-party, 27 authored micro, 67 authored domain
 benchmarks) come from `core_numbers.json`, where `core_numbers.py` moves `g_ppu_evolution_1` to authored domain. The `status` column follows the descriptors since v1.5.3.
 Scripts other than the viac records keep the absolute paths of the machine that produced them.
+
+2026-11-29 update (release v1.5.6): which scripts run elsewhere.
+- Run from the release: runner/ (the one-command recheck), evidence/replay/replay.py (execution replay), and evidence/evidence_levels.py (recomputes Table 4 from the evidence files).
+- Records of the computation on the authoring machine, with its absolute paths and some inputs that are not part of the release: core_numbers.py, audit_semantics.py, repeat_runs.sh.
+  Their outputs are committed (core_numbers.json, semantics.yml and the audit it produced, the repeat-run records).
