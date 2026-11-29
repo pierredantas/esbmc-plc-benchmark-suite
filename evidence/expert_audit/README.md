@@ -47,3 +47,9 @@ independent human audit. `GROK_REVIEW_NOTES.md` states the counts and the limits
 - `review_pack.md`: programs and properties for reading.
 - `build_sample.py`: rebuilds the three files from the descriptors.
 - `grok_run1_*review_sheet.csv`, `grok_run2_review_sheet.csv`, `grok_run2_prompt.md`, `GROK_REVIEW_NOTES.md`: the model review.
+
+## Validation status in `sample.csv`
+
+The `validation_status` column of `sample.csv` records the status when the sample was drawn (release v1.4.0): 12 of the 47 variants in validated benchmarks and 35 in candidates.
+Under the status of release v1.5.3 and later, 16 variants are in validated benchmarks and 31 in candidates, which is the split that the paper reports.
+The column was left unchanged because the model reviews saw it.

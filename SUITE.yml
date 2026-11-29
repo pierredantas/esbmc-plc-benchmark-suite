@@ -1,8 +1,8 @@
 format_version: "0.1"
 name: "IEC 61131-3 Formal Verification Benchmark Suite"
-version: "1.5.5"
+version: "1.5.6"
 license: CC-BY-4.0                    # suite-level; per-program license in each benchmark.yml
-zenodo_doi: "TBD"
+zenodo_doi: "10.5281/zenodo.21642385"   # concept DOI; it resolves to the latest version
 maintainers:
   - "Pierre Dantas <pierre.dantas@manchester.ac.uk>"
   - "Lucas C. Cordeiro <lucas.cordeiro@manchester.ac.uk>"

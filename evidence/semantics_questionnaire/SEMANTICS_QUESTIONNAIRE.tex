@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{parskip}
+\usepackage{enumitem}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\section*{How a PLC behaves: 14 short questions}
+\textbf{Why we ask.} We maintain a collection of small PLC programs with an expected result for each. The results depend on a few assumptions about how a PLC executes programs: how timers and counters count, which statement wins when two statements write the same variable, and so on. We would like a PLC practitioner to tell us what a PLC does in each case, \emph{from your own knowledge}. No programs to read, and no proofs. It takes about 20 minutes.
+
+\textbf{How to answer.} Use the answer sheet (\texttt{ANSWER\_SHEET.xlsx}, tab \emph{Answers}); one row per item. Answer from the IEC 61131-3 standard, or from the PLC you know best (please say which one in the tab \emph{About you}). Answer \emph{?} (or \emph{It depends on the PLC}) whenever you are not sure or the behavior depends on the product. Please do not use an AI assistant or run the code of any simulator for these questions; looking something up in a manual is fine, and please say so.
+
+\textbf{Common assumptions for all questions.}
+\begin{itemize}
+\item The program runs once per scan, and every scan lasts exactly 10 ms. Scan 1 is the first scan after a cold start.
+\item Inputs are given per scan (the value at the start of that scan). All timers, counters and edge blocks start in their initial state.
+\item Every timer has a preset PT of 30 ms. Every counter has a preset PV of 3.
+\item In the tables, a column shows the input of the block in each scan. You give the outputs it produces in that same scan, after the block has run.
+\end{itemize}
+
+
+\subsection*{Timers (T1 to T3)}
+
+\textbf{T1. On-delay timer} \texttt{TON}, input IN, output Q:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\ \hline
+IN & 0 & 1 & 1 & 1 & 1 & 1 & 0 & 1 & 1 & 1 & 1 & 1 \\ \hline
+\end{tabular}\end{center}
+
+\textbf{T2. Off-delay timer} \texttt{TOF}, input IN, output Q:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\ \hline
+IN & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\ \hline
+\end{tabular}\end{center}
+
+\textbf{T3. Pulse timer} \texttt{TP}, input IN, output Q:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\ \hline
+IN & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 1 & 0 & 0 & 0 \\ \hline
+\end{tabular}\end{center}
+
+\subsection*{Counters, latches and edges (T4 to T7)}
+
+\textbf{T4. Down counter} \texttt{CTD} with inputs CD (count down) and LD (load); CV is the count, Q the output. Give Q and CV in every scan:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline
+CD & 0 & 0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\ \hline
+LD & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{tabular}\end{center}
+
+\textbf{T5. Up counter} \texttt{CTU} with inputs CU (count up) and R (reset); CV is the count, Q the output. Give Q and CV in every scan:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline
+CU & 0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 & 0 \\ \hline
+R & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\ \hline
+\end{tabular}\end{center}
+
+\textbf{T6. Latch blocks.} \texttt{SR} (set, with set priority) and \texttt{RS} (reset, with reset priority) receive the same inputs S and R in each scan. Give the output Q of each:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline
+S & 1 & 0 & 0 & 1 & 0 & 0 \\ \hline
+R & 0 & 0 & 1 & 1 & 0 & 1 \\ \hline
+\end{tabular}\end{center}
+
+\textbf{T7. Edge blocks.} \texttt{R\_TRIG} (rising edge) and \texttt{F\_TRIG} (falling edge) receive the same input CLK. Give the output Q of each:
+
+\begin{center}\small\begin{tabular}{|l|c|c|c|c|c|c|}\hline
+Scan & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline
+CLK & 1 & 1 & 0 & 1 & 0 & 0 \\ \hline
+\end{tabular}\end{center}
+
+\subsection*{Execution rules (M1 to M7)}
+
+Choose one answer for each question in the answer sheet.
+
+\begin{enumerate}[label=\textbf{M\arabic*.},leftmargin=2.6em]
+
+\item A set coil (rung 1) and a reset coil (rung 2) drive the same variable Y, in this order in the program. In one scan both rung conditions are true. What is Y after the scan?\begin{itemize}[nosep]\item Y is ON\item Y is OFF\item It depends on the PLC\end{itemize}
+
+\item Statements run in this order each scan: \texttt{A := X;} then \texttt{B := A;}. X changes from OFF to ON at the start of scan k. What is B in scan k?\begin{itemize}[nosep]\item B is ON (it sees the new A)\item B is OFF (it sees the old A)\item It depends on the PLC\end{itemize}
+
+\item Statements run in this order each scan: \texttt{B := A;} then \texttt{A := X;}. A is OFF, and X changes from OFF to ON at the start of scan k. What is B in scan k?\begin{itemize}[nosep]\item B is ON\item B is OFF (it sees the value of A from the previous scan)\item It depends on the PLC\end{itemize}
+
+\item A normal (non-latching) output coil drives Y. In one scan its rung condition is false, and Y was ON in the previous scan. What is Y after the scan?\begin{itemize}[nosep]\item Y stays ON\item Y is OFF\item It depends on the PLC\end{itemize}
+
+\item After a cold start, before the first scan, a BOOL variable and an INT variable have no initial value in the program. What are they?\begin{itemize}[nosep]\item Undefined (random)\item FALSE and 0\item It depends on the PLC\end{itemize}
+
+\item A 16-bit INT variable Count holds 32767 and the statement \texttt{Count := Count + 1;} runs. What is Count afterwards?\begin{itemize}[nosep]\item 32767 (it saturates)\item The PLC stops with a fault\item -32768 (it wraps around)\item It depends on the PLC\end{itemize}
+
+\item An input changes while the program is running in the middle of a scan. What does the program see during that scan?\begin{itemize}[nosep]\item The new value from the moment it changes\item The value read at the start of the scan, for the whole scan\item It depends on the PLC\end{itemize}
+
+\end{enumerate}
+
+\textbf{Thank you.} Please also fill in the tab \emph{About you} (who you are, which PLC or standard you answered from, when you worked and for how long) and send the file back.
+
+\end{document}

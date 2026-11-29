@@ -1,3 +1,4 @@
+# Record of the computation on the authoring machine: the absolute paths below are that machine's, and some inputs are not part of the release. The outputs are committed. See evidence/README.txt.
 import yaml,glob,os,re,json,sys,collections
 sys.path.insert(0,"/private/tmp/claude-502/-Users-user-Claude-4-Papers-ESBMC-Benchmark-Suite--Springer---Scientific-Reports-/60591968-b130-4d59-88a4-09fab0de0530/scratchpad"); sys.path.insert(0,"/private/tmp/claude-502/-Users-user-Claude-4-Papers-ESBMC-Benchmark-Suite--Springer---Scientific-Reports-/60591968-b130-4d59-88a4-09fab0de0530/scratchpad/run/suite/tools")
 import xml2smv as X
