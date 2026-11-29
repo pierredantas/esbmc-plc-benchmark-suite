@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.5
+
+- Adds `evidence/replay/`: an execution replay of all 186 variants without ESBMC (Beremiz and MatIEC to C, the MatIEC function blocks at a fixed scan time of 10 ms).
+  It reproduces 57 of the 63 expected violations with a failing input sequence (all 25 in validated benchmarks) and finds no counterexample for 115 of the 123 expected-safe variants;
+  12 variants did not build, 1 timed out, and `sfc_counter_reset` contradicts its label. `fb_oracle.c` shows that the MatIEC counters stop at their preset.
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.5.4
 
 - `evidence/expert_audit/GROK_REVIEW_NOTES.md` now names the files that the release holds (`grok_run1_*`, `grok_run2_*`, `sample.csv`, `review_pack.md`) and states that the summary reports written by the model are not released.
