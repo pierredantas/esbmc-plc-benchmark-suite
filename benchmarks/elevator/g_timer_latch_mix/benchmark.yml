@@ -9,7 +9,7 @@ source:
   license: CC-BY-4.0
 properties_file: props.yaml
 safety_intent: "Acknowledge is dominant: the latched alarm and Ack must never hold together."
-validation_status: candidate
+validation_status: validated
 semantics:
   scan_order: "sequential rung order within one scan"
   retained_state: "coils and edge or timer memory carry over from the previous scan"

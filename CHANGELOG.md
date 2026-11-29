@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.3
+
+- `validation_status`: 8 benchmarks change from `candidate` to `validated` (48 validated and 69 candidates become 56 and 61): `g_ctd_load`, `g_ctu_saturate`,
+  `g_fwd_rev_interlock`, `g_timer_latch_mix`, `g_tp_pulse`, `ld_edge_counter`, `ld_timer_latch_mix`, and `ld_tp_pulse`. Releases v1.3.3 and v1.3.4 applied the
+  validation rule only to the benchmarks already marked `validated`. Applied to all 117 benchmarks, it also admits these 8: each has one variant that build 8.6
+  matches with the gate passed and that the C route confirms, and PLCverif confirms each as well. The rows are in `evidence/validation_status_v1.5.3.csv`.
+- `evidence/validated.json`, `evidence/core_numbers.json`, and the `status` column of `evidence/variants_302.csv` follow the new split (the column had kept the split
+  from before the v1.3.3 demotions). `evidence/expert_audit/sample.csv` keeps the status that the reviewer saw.
+- Programs, properties, and expected verdicts are unchanged.
+
 ## 1.5.2
 
 - Tag v1.5.1 (10.5281/zenodo.24573144) was created before the changes below were merged and holds the content of v1.5.0.

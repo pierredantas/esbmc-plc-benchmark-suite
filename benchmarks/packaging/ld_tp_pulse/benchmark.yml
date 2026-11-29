@@ -8,7 +8,7 @@ source:
   reference: "K-LD executable-semantics feature suite (rung10_wp2/family)"
   license: CC-BY-4.0
 properties_file: props.yaml
-validation_status: candidate
+validation_status: validated
 semantics:
   scan_order: "sequential rung order within one scan"
   retained_state: "coils and edge or timer memory carry over from the previous scan"
