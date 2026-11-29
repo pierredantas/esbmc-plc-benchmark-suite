@@ -29,3 +29,9 @@ and model review of the 12 standard-anchored programs), ai_review (semantics rev
 (AWS EC2 timings), and the structural-class and twin-check scripts. The scripts keep the absolute paths of the machine that
 produced them. The model reviews were made with gemini-3.8-flash in Google AI Studio on 2026-10-30 and 2026-10-31; they are
 reviews by a model, not by a person.
+
+2026-11-29 update (release v1.5.4): the `tool.path` of the records in `revision/viac/` is replaced by the placeholder `<path-to-esbmc-8.6.0>`.
+Those records leave `commit` null; the build is ESBMC 8.6.0 from tag v8.6, commit 5836d7c4, as for the pinned records in `c_route_pinned_2026-11-23/`.
+The `cls` column of `variants_302.csv` is the classification of release v1.2.0. The classes of the paper (`Table 2`: 23 third-party, 27 authored micro, 67 authored domain
+benchmarks) come from `core_numbers.json`, where `core_numbers.py` moves `g_ppu_evolution_1` to authored domain. The `status` column follows the descriptors since v1.5.3.
+Scripts other than the viac records keep the absolute paths of the machine that produced them.

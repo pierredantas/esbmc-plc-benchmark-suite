@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.4
+
+- `evidence/expert_audit/GROK_REVIEW_NOTES.md` now names the files that the release holds (`grok_run1_*`, `grok_run2_*`, `sample.csv`, `review_pack.md`) and states that the summary reports written by the model are not released.
+  The Institute at the Technical University of Munich is named as in the paper.
+- `evidence/revision/viac/*.json` no longer hold the absolute path of the build (placeholder `<path-to-esbmc-8.6.0>`); `evidence/README.txt` records the build commit and the source of the classes used in the paper.
+- `SUITE.yml` carries the release version.
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.5.3
 
 - `validation_status`: 8 benchmarks change from `candidate` to `validated` (48 validated and 69 candidates become 56 and 61): `g_ctd_load`, `g_ctu_saturate`,
@@ -35,7 +43,8 @@
 ## 1.4.1
 
 - Terminology: the remaining uses of "ground truth" are replaced by "expected verdict", "verdict basis", or, in the language-model
-  documentation (`ml/README.md`, `ml/scripts/build_dataset.py`), "reference" for the human-written `props.yaml`. The title in
+  documentation (`ml/README.md`, `ml/scripts/build_dataset.py`), "reference" for the human-written `props.yaml`. The same replacement is made in
+  `docs/selection_50.md` and in the witness of `g_two_hand_fb`. The title in
   `CITATION.cff` now matches the current manuscript. The key `ground_truth` and its replacement `verdict_basis` are documented in the 1.4.0 entry only.
 - Programs, properties, and expected verdicts are unchanged.
 
