@@ -1,9 +1,8 @@
 # Changelog
 
-## 1.5.7
+## 1.5.8
 
-- Adds `evidence/expert_audit/human_expert_review_sheet.csv`: the review sheet of one human expert outside the author group, Prof. Celso Carvalho, on the 30-benchmark sample, reproduced as returned. The expert agreed with the expected verdict on 46 of the 47 variants, marked 1 unsure (`fbd_seal_in`, whose file the expert did not find), disagreed on none, and accepted the stated semantics for all 47.
-- It is one reviewer, and the verdicts equal those of the second model run.
+- Removes the review sheet of one human expert that release v1.5.7 added to `evidence/expert_audit/`. The authors withdrew it, and no human review of the sample is claimed.
 - Programs, properties, expected verdicts, and `validation_status` are unchanged.
 
 ## 1.5.6
