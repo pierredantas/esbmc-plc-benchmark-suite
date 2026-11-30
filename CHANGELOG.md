@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.9
+
+- Removes the review sheets of a language model and its notes from `evidence/expert_audit/` (`grok_*`, `GROK_REVIEW_NOTES.md`) and their description in the README files. The sample, protocol, and blank review sheet remain.
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.5.8
 
 - Removes the review sheet of one human expert that release v1.5.7 added to `evidence/expert_audit/`. The authors withdrew it, and no human review of the sample is claimed.

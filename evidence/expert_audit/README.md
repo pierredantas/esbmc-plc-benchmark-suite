@@ -34,22 +34,15 @@ The reviewer should not run the verifiers first and should not be an author of t
 The outcome is reported as counts per stratum, with every disagreement listed and resolved in the repository history.
 Disagreements are not filtered: a label the reviewer rejects is a candidate for correction, and the paper reports the correction.
 
-## Model review
-
-No human expert had answered by November 26, 2026, so Grok 4.5 (xAI) reviewed the sample in two runs. The first run gave 32 agree, 15 unsure, and
-0 disagree; the second, with the location of every source given, gave 46 agree, 1 unsure, and 0 disagree. It is one model and not an
-independent human audit. `GROK_REVIEW_NOTES.md` states the counts and the limits.
-
 ## Files
 
 - `sample.csv`: the sample with provenance, assumptions, and tool answers.
 - `review_sheet.csv`: one row per variant with blank reviewer columns.
 - `review_pack.md`: programs and properties for reading.
 - `build_sample.py`: rebuilds the three files from the descriptors.
-- `grok_run1_*review_sheet.csv`, `grok_run2_review_sheet.csv`, `grok_run2_prompt.md`, `GROK_REVIEW_NOTES.md`: the model review.
 
 ## Validation status in `sample.csv`
 
 The `validation_status` column of `sample.csv` records the status when the sample was drawn (release v1.4.0): 12 of the 47 variants in validated benchmarks and 35 in candidates.
 Under the status of release v1.5.3 and later, 16 variants are in validated benchmarks and 31 in candidates, which is the split that the paper reports.
-The column was left unchanged because the model reviews saw it.
+The column was left unchanged so that the sample stays as drawn.
