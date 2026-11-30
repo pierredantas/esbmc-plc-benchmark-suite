@@ -1,6 +1,6 @@
 format_version: "0.1"
 name: "IEC 61131-3 Formal Verification Benchmark Suite"
-version: "1.5.9"
+version: "1.6.0"
 license: CC-BY-4.0                    # suite-level; per-program license in each benchmark.yml
 zenodo_doi: "10.5281/zenodo.21642385"   # concept DOI; it resolves to the latest version
 maintainers:
@@ -20,7 +20,7 @@ domains:
   - power_substation
 # Targets, not a census. The portal's benchmarks catalog counts what the tree actually
 # holds, because a number written here goes stale the next time a program is added.
-# Tree stands at 117 benchmarks as of 2026-10-29.
+# Tree stands at 142 benchmarks as of 2026-11-30.
 composition_target:            # reweighted 2026-07-09 to match real ecosystem supply
   LD-textual: 15                # scarce: only the K-LD .ld DSL exists; tree holds 15
   LD-graphical: 25             # abundant: PLCopen XML (PLC-LD-dataset, PPU); tree holds 53

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0
+
+- Adds 25 Structured Text benchmarks, all `candidate`: 21 function blocks from OSCAT BASIC 3.36 (`st_oscat_*`; `DRIVER_1` and `SCHEDULER_2` from the PLC-lang port) and 4 programs from `postechsv/plc-release` (`st_pv_*`). The tree now holds 142 benchmarks over 211 variants (144 SAFE, 67 VIOLATION).
+- Each OSCAT block is wrapped in a PROGRAM so the properties can name its pins; the block text is unmodified. The expected verdicts are `true` by expert reading. ESBMC (C route through MatIEC, 4 scans, 150 s limit) finds no violation in 10 of the 21 and times out on the other 11; `evidence/oscat_postechsv_checks_2026-11-30.tsv` lists each result.
+- The `st_pv_*` programs are rewritten from SCL to IEC ST, with the variables their requirements drive declared `VAR_INPUT`. Their `false` verdicts rest on an ESBMC counterexample within 20 scans, with the source's `CYCLE <= 20` conjunct dropped.
+- Adds `oscat` and `postechsv` to the `source.origin` values of `schema/benchmark.schema.json`.
+- The 117 benchmarks of v1.5.9 are unchanged, and so are their verdicts and `validation_status`. The accompanying paper analyzes only those 117.
+
 ## 1.5.9
 
 - Removes the review sheets of a language model and its notes from `evidence/expert_audit/` (`grok_*`, `GROK_REVIEW_NOTES.md`) and their description in the README files. The sample, protocol, and blank review sheet remain.

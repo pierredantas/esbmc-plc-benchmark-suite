@@ -1,0 +1,23 @@
+format_version: "0.1"
+id: st_oscat_store_8
+name: "OSCAT BASIC STORE_8 function block"
+domain: building_automation
+language: ST
+source:
+  origin: oscat
+  reference: "eclipse-oscat/oscat-libs-archive, OSCAT_BASIC_LIB/ARCHIVE/rel336/oscat_basic_336.lib (OSCAT BASIC 3.36), block STORE_8"
+  license: "OSCAT License Agreement (2013): free use, free redistribution with a visible reference to www.oscat.de"
+properties_file: props.yaml
+validation_status: candidate
+semantics:
+  scan_order: "sequential statement order"
+  retained_state: "block memory (edge, latch and register state) carries over between scans"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: store_8.st
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+features: [function_block, boolean_logic]
+difficulty: easy
+tags: [oscat, library-block]

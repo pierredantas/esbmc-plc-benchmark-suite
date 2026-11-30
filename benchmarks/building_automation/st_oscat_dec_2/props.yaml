@@ -1,0 +1,10 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: mutual_exclusion
+    variables: ["Q0", "Q1"]
+    justification: "A 1-of-2 decoder drives at most one output."
+  - id: P2
+    kind: invariant
+    expression: "(Q0 || Q1) == D"
+    justification: "Some output is set exactly when the data input D is set."

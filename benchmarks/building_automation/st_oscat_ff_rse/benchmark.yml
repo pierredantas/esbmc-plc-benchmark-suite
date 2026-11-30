@@ -1,0 +1,24 @@
+format_version: "0.1"
+id: st_oscat_ff_rse
+name: "OSCAT BASIC FF_RSE function block"
+domain: building_automation
+language: ST
+source:
+  origin: oscat
+  reference: "eclipse-oscat/oscat-libs-archive, OSCAT_BASIC_LIB/ARCHIVE/rel336/oscat_basic_336.lib (OSCAT BASIC 3.36), block FF_RSE"
+  license: "OSCAT License Agreement (2013): free use, free redistribution with a visible reference to www.oscat.de"
+properties_file: props.yaml
+validation_status: candidate
+semantics:
+  scan_order: "sequential statement order"
+  retained_state: "block memory (edge, latch and register state) carries over between scans"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: ff_rse.st
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+      confirmed_by: [esbmc-c-route]
+features: [function_block, boolean_logic]
+difficulty: easy
+tags: [oscat, library-block]

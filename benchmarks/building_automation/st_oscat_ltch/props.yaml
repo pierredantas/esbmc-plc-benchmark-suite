@@ -1,0 +1,10 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!RST || !Q"
+    justification: "Reset forces the latch output off."
+  - id: P2
+    kind: invariant
+    expression: "(RST || !L) || (Q == D)"
+    justification: "While transparent and not reset, Q follows D."
