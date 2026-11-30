@@ -1,0 +1,10 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!RST || (!Q0&&!Q1&&!Q2&&!Q3)"
+    justification: "Reset clears the register."
+  - id: P2
+    kind: invariant
+    expression: "!(SET && !RST) || (Q0 && Q1 && Q2 && Q3)"
+    justification: "Set fills the register when reset is not asserted."

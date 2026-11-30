@@ -5,7 +5,7 @@ message: >-
   If you use this benchmark suite, please cite both the
   accompanying paper and this artifact.
 type: dataset
-version: 1.5.9
+version: 1.6.0
 license: CC-BY-4.0
 doi: 10.5281/zenodo.21642385
 repository-code: https://github.com/pierredantas/esbmc-plc-benchmark-suite
@@ -32,8 +32,8 @@ identifiers:
     value: 10.5281/zenodo.21642386
     description: DOI of the archived v1.0.1 release
 abstract: >-
-  A suite of 117 IEC 61131-3 benchmarks over 186 program variants
-  (25 textual Ladder Diagram, 88 graphical Ladder Diagram, 58
+  A suite of 142 IEC 61131-3 benchmarks over 211 program variants
+  (25 textual Ladder Diagram, 88 graphical Ladder Diagram, 83
   Structured Text, 7 Function Block Diagram, 5 Sequential Function
   Chart, 3 Instruction List) across ten industrial domains, each
   paired with a formal safety property, an expected verdict

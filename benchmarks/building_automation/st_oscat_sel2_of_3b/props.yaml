@@ -1,0 +1,10 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!(IN1 && IN2) || Q"
+    justification: "Two agreeing true inputs force the voted output on."
+  - id: P2
+    kind: invariant
+    expression: "!W || !(IN1 == IN2 && IN2 == IN3)"
+    justification: "The disagreement warning is never raised when all three inputs agree."

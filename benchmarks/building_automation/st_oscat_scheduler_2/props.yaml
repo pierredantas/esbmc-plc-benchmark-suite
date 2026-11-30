@@ -1,0 +1,18 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "(!Q0 || E0)"
+    justification: "Output i is set only while its enable input is set."
+  - id: P2
+    kind: invariant
+    expression: "(!Q1 || E1)"
+    justification: "Output i is set only while its enable input is set."
+  - id: P3
+    kind: invariant
+    expression: "(!Q2 || E2)"
+    justification: "Output i is set only while its enable input is set."
+  - id: P4
+    kind: invariant
+    expression: "(!Q3 || E3)"
+    justification: "Output i is set only while its enable input is set."

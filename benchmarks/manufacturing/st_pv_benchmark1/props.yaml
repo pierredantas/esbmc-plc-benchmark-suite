@@ -1,0 +1,14 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "(OUT > 0)"
+    justification: "Requirement req1 of the source benchmark: the expression holds at the end of every scan; the CYCLE <= 20 conjunct is dropped."
+  - id: P2
+    kind: invariant
+    expression: "(OUT > 0)"
+    justification: "Requirement req2 of the source benchmark: the expression holds at the end of every scan; the CYCLE <= 20 conjunct is dropped."
+  - id: P3
+    kind: invariant
+    expression: "(OUT > 0)"
+    justification: "Requirement req3 of the source benchmark: the expression holds at the end of every scan; the CYCLE <= 20 conjunct is dropped."

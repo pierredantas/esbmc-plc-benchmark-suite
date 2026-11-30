@@ -1,0 +1,6 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!RST || (!Q0&&!Q1&&!Q2&&!Q3)"
+    justification: "The reset input clears all four outputs."

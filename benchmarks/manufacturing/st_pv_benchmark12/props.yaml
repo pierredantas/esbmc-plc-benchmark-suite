@@ -1,0 +1,6 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "(! (Index == 0))"
+    justification: "Requirement req1 of the source benchmark: the expression holds at the end of every scan; the CYCLE <= 20 conjunct is dropped."

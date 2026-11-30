@@ -1,0 +1,24 @@
+format_version: "0.1"
+id: st_oscat_scheduler_2
+name: "OSCAT BASIC SCHEDULER_2 function block"
+domain: building_automation
+language: ST
+source:
+  origin: oscat
+  reference: "PLC-lang/oscat, oscat.st (OSCAT BASIC port for RuSTy), block SCHEDULER_2"
+  license: "OSCAT License Agreement (2013): free use, free redistribution with a visible reference to www.oscat.de"
+properties_file: props.yaml
+validation_status: candidate
+semantics:
+  scan_order: "sequential statement order"
+  retained_state: "block memory (edge, latch and register state) carries over between scans"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: scheduler_2.st
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+      confirmed_by: [esbmc-c-route]
+features: [function_block, boolean_logic]
+difficulty: easy
+tags: [oscat, library-block]

@@ -1,0 +1,25 @@
+format_version: "0.1"
+id: st_pv_benchmark14
+name: "STbmc/PLCverif benchmark 14"
+domain: manufacturing
+language: ST
+source:
+  origin: postechsv
+  reference: "postechsv/plc-release, benchmark/plcverif/cmd/workspace/benchmark14/benchmark14.scl; requirements from req*.vc3; bound of 20 scans from the source requirements"
+  license: "GPL-3.0"
+properties_file: props.yaml
+validation_status: candidate
+semantics:
+  scan_order: "sequential statement order"
+  retained_state: "variables carry over between scans; CYCLE counts scans"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: benchmark14.st
+    expected_verdict: false
+    violated_properties: [P1]
+    verdict_basis:
+      method: expert
+      witness: "ESBMC (C route via MatIEC) finds a counterexample within 20 scans for P1; the other properties of this program hold within 20 scans, so the bound is evidence, not proof. PLCverif results in the source repository do not apply: its requirements carry a CYCLE <= 20 conjunct."
+features: [free_inputs, bounded_cycles]
+difficulty: medium
+tags: [postechsv, violation]

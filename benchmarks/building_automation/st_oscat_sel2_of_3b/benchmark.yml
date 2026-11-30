@@ -1,0 +1,24 @@
+format_version: "0.1"
+id: st_oscat_sel2_of_3b
+name: "OSCAT BASIC SEL2_OF_3B function block"
+domain: building_automation
+language: ST
+source:
+  origin: oscat
+  reference: "eclipse-oscat/oscat-libs-archive, OSCAT_BASIC_LIB/ARCHIVE/rel336/oscat_basic_336.lib (OSCAT BASIC 3.36), block SEL2_OF_3B"
+  license: "OSCAT License Agreement (2013): free use, free redistribution with a visible reference to www.oscat.de"
+properties_file: props.yaml
+validation_status: candidate
+semantics:
+  scan_order: "sequential statement order"
+  retained_state: "block memory (edge, latch and register state) carries over between scans"
+  timer_counter_model: "standard IEC TON, TOF, TP and R_TRIG blocks; the time input is fixed at T#2s in the wrapper"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: sel2_of_3b.st
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+features: [function_block, timer]
+difficulty: easy
+tags: [oscat, library-block]

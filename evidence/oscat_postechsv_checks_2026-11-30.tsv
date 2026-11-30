@@ -1,0 +1,26 @@
+benchmark	result	scans	seconds_limit	note
+st_oscat_b_trig	verified	4	150	no property violated within the bound
+st_oscat_dec_2	verified	4	150	no property violated within the bound
+st_oscat_dec_4	verified	4	150	no property violated within the bound
+st_oscat_ff_d2e	verified	4	150	no property violated within the bound
+st_oscat_ff_dre	verified	4	150	no property violated within the bound
+st_oscat_ff_jke	verified	4	150	no property violated within the bound
+st_oscat_ff_rse	verified	4	150	no property violated within the bound
+st_oscat_ltch	verified	4	150	no property violated within the bound
+st_oscat_scheduler_2	verified	4	150	no property violated within the bound
+st_oscat_toggle	verified	4	150	no property violated within the bound
+st_oscat_click_dec	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_driver_1	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_ff_d4e	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_inc_dec	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_interlock	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_ltch_4	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_sel2_of_3b	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_shr_4e	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_shr_4ude	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_shr_8ude	timeout	4	150	no result; verdict rests on reading the block
+st_oscat_store_8	timeout	4	150	no result; verdict rests on reading the block
+st_pv_benchmark1	violated P1,P2,P3	20	80	counterexample
+st_pv_benchmark8	P1 holds; P2 violated	20	80	counterexample for P2
+st_pv_benchmark12	violated P1	20	90	counterexample (division by zero also reachable)
+st_pv_benchmark14	violated P1	20	90	counterexample

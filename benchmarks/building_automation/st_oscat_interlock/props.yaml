@@ -1,0 +1,6 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: mutual_exclusion
+    variables: ["Q1", "Q2"]
+    justification: "The two interlocked outputs are never on together."
