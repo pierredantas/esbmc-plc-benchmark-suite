@@ -1,6 +1,6 @@
 # Expert audit package
 
-No reviewer outside the author group has audited the expected verdicts. This package prepares that audit for the cases where
+One reviewer outside the author group has reviewed a sample of the expected verdicts (`human_expert_review_sheet.csv`). This package prepares that audit for the cases where
 the verdict depends on the execution model: timers, counters, latches, and integer overflow.
 
 ## Sample
@@ -34,6 +34,10 @@ The reviewer should not run the verifiers first and should not be an author of t
 The outcome is reported as counts per stratum, with every disagreement listed and resolved in the repository history.
 Disagreements are not filtered: a label the reviewer rejects is a candidate for correction, and the paper reports the correction.
 
+## Human expert review
+
+Prof. Celso Carvalho, who is not an author, returned `human_expert_review_sheet.csv`, reproduced as received. Counts: 46 agree, 1 unsure (`fbd_seal_in`, whose file the expert did not find), 0 disagree; the stated semantics were accepted for all 47 variants. It is one reviewer, and the verdicts equal those of the second model run below.
+
 ## Model review
 
 No human expert had answered by November 26, 2026, so Grok 4.5 (xAI) reviewed the sample in two runs. The first run gave 32 agree, 15 unsure, and
@@ -46,6 +50,7 @@ independent human audit. `GROK_REVIEW_NOTES.md` states the counts and the limits
 - `review_sheet.csv`: one row per variant with blank reviewer columns.
 - `review_pack.md`: programs and properties for reading.
 - `build_sample.py`: rebuilds the three files from the descriptors.
+- `human_expert_review_sheet.csv`: the returned sheet of the human expert.
 - `grok_run1_*review_sheet.csv`, `grok_run2_review_sheet.csv`, `grok_run2_prompt.md`, `GROK_REVIEW_NOTES.md`: the model review.
 
 ## Validation status in `sample.csv`
