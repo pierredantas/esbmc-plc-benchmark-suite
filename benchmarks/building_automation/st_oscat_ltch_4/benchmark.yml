@@ -18,6 +18,7 @@ variants:
     expected_verdict: true
     verdict_basis:
       method: expert
+      confirmed_by: [esbmc-c-route]
 features: [function_block, boolean_logic]
 difficulty: easy
 tags: [oscat, library-block]
