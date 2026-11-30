@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.7
+
+- Adds `evidence/expert_audit/human_expert_review_sheet.csv`: the review sheet of one human expert outside the author group, Prof. Celso Carvalho, on the 30-benchmark sample, reproduced as returned. The expert agreed with the expected verdict on 46 of the 47 variants, marked 1 unsure (`fbd_seal_in`, whose file the expert did not find), disagreed on none, and accepted the stated semantics for all 47.
+- It is one reviewer, and the verdicts equal those of the second model run.
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.5.6
 
 - Adds `evidence/evidence_levels.py`, which recomputes Table 4 of the paper (evidence levels E1 to E5 by method) from the evidence files, and `evidence/semantics_questionnaire/`,
