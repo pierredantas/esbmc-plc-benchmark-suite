@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.1
+
+- Retries the 11 OSCAT blocks that timed out in v1.6.0 with a 600 s limit (4 scans). ESBMC (C route) finds no violation in `st_oscat_ff_d4e` and `st_oscat_ltch_4`, so 12 of the 21 OSCAT blocks now carry `confirmed_by: [esbmc-c-route]` and 9 remain without a result (`evidence/oscat_postechsv_checks_2026-11-30.tsv`).
+- Programs, properties, expected verdicts, and `validation_status` are unchanged.
+
 ## 1.6.0
 
 - Adds 25 Structured Text benchmarks, all `candidate`: 21 function blocks from OSCAT BASIC 3.36 (`st_oscat_*`; `DRIVER_1` and `SCHEDULER_2` from the PLC-lang port) and 4 programs from `postechsv/plc-release` (`st_pv_*`). The tree now holds 142 benchmarks over 211 variants (144 SAFE, 67 VIOLATION).
