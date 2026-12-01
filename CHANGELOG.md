@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Corrects documentation counts only: the README names release v1.6.1 and scopes its PLCverif and NuSMV figures to the core suite, and the `SUITE.yml` comments give the current LD-textual (20) and ST (58) counts. No program, property, verdict, or `validation_status` changes.
+
 ## 1.6.1
 
 - Retries the 11 OSCAT blocks that timed out in v1.6.0 with a 600 s limit (4 scans). ESBMC (C route) finds no violation in `st_oscat_ff_d4e` and `st_oscat_ltch_4`, so 12 of the 21 OSCAT blocks now carry `confirmed_by: [esbmc-c-route]` and 9 remain without a result (`evidence/oscat_postechsv_checks_2026-11-30.tsv`).

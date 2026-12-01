@@ -22,9 +22,9 @@ domains:
 # holds, because a number written here goes stale the next time a program is added.
 # Tree stands at 142 benchmarks as of 2026-11-30.
 composition_target:            # reweighted 2026-07-09 to match real ecosystem supply
-  LD-textual: 15                # scarce: only the K-LD .ld DSL exists; tree holds 15
+  LD-textual: 15                # scarce: only the K-LD .ld DSL exists; tree holds 20
   LD-graphical: 25             # abundant: PLCopen XML (PLC-LD-dataset, PPU); tree holds 53
-  ST: 10                       # abundant: S-benchmarks + SWaT; tree holds 21
+  ST: 10                       # abundant: S-benchmarks + SWaT; tree holds 58
   FBD: 2                       # language coverage, authored 2026-08-26; tree holds 5
   SFC: 2                       # language coverage, authored 2026-08-26; tree holds 3
   IL: 2                        # language coverage, authored 2026-08-26; tree holds 3

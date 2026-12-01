@@ -46,7 +46,7 @@ docs/INTEROP.md                the second verification route and what it costs
 
 ## Status
 
-> **Release v1.6.0** holds **142 benchmarks over 211 program variants** (25 LD-textual,
+> **Release v1.6.1** holds **142 benchmarks over 211 program variants** (25 LD-textual,
 > 88 LD-graphical, 83 ST, 7 FBD, 5 SFC, 3 IL). The 117 benchmarks over 186 variants of release v1.5.9
 > are the corpus the accompanying paper analyzes. v1.6.0 adds 25 Structured Text benchmarks, all
 > `candidate`: 21 function blocks from the OSCAT BASIC library and 4 programs from
@@ -75,10 +75,11 @@ Each benchmark records a `validation_status` field: `validated` or `candidate`.
   here reads. They are flagged so that results can be reported with and without them; confirming
   them follows the porting protocol in `docs/`.
 
-Candidate does not mean that no tool agrees: PLCverif confirms 51 of the 98 variants of candidate
-benchmarks and NuSMV confirms none. NuSMV and PLCverif are separate second engines. Together they
-confirm 137 of the 186 variants, and 159 with the MATIEC route. The paper gives the coverage by
-group and the limits.
+Candidate does not mean that no tool agrees: in the core suite, PLCverif confirms 51 of the 98
+variants of candidate benchmarks and NuSMV confirms none. NuSMV and PLCverif are separate second
+engines. Together they confirm 137 of the core suite's 186 variants, and 159 with the MATIEC route.
+The 25 benchmarks added in v1.6.0 are outside these counts. The paper gives the coverage by group
+and the limits.
 
 ### Known limitations
 `building_automation` (31/142), `manufacturing` (27/142), and `water_treatment` (21/142) are the largest
