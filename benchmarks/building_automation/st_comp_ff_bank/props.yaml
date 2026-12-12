@@ -1,0 +1,18 @@
+format_version: '0.1'
+properties:
+- id: P1
+  kind: invariant
+  expression: '!RST || (!QJ && !QR && !F0 && !F1 && !F2 && !F3 && !QT)'
+  justification: Reset clears every stored bit.
+- id: P2
+  kind: invariant
+  expression: '!(SET && !RST) || QJ'
+  justification: Set drives the JK flip-flop on unless reset.
+- id: P3
+  kind: invariant
+  expression: '!RST || !QT'
+  justification: Reset clears the toggle output.
+- id: P4
+  kind: invariant
+  expression: '!RST || !QR'
+  justification: Reset clears the RS flip-flop.

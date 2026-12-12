@@ -1,0 +1,7 @@
+variant	expected	plcverif_nusmv	per_property_plcverif	esbmc_c_route_4_scans
+st_comp_latch_decode/latch_decode	SAFE	SAFE	P1-P5 S	timeout 300 s
+st_comp_latch_decode/latch_decode_bomb	VIOLATION	VIOLATION	P1 V, P5 V, P2-P4 S	timeout 300 s
+st_comp_ff_bank/ff_bank	SAFE	SAFE	P1-P4 S	timeout 300 s
+st_comp_ff_bank/ff_bank_bomb	VIOLATION	VIOLATION	P1 V, P4 V, P2-P3 S	timeout 300 s
+st_comp_updown_store/updown_store	SAFE	SAFE	P1-P4 S	timeout 300 s
+st_comp_updown_store/updown_store_bomb	VIOLATION	VIOLATION	P3 V, P1-P2 P4 S	timeout 300 s

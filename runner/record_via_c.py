@@ -99,6 +99,7 @@ def inputs_of(program):
     if program.suffix == ".xml":
         block = re.search(r"<inputVars>(.*?)</inputVars>", text, re.S)
         return re.findall(r'<variable name="(\w+)"', block.group(1)) if block else []
+    text = text[re.search(r"^\s*PROGRAM\b", text, re.M | re.I).start():] if re.search(r"^\s*PROGRAM\b", text, re.M | re.I) else text
     block = re.search(r"VAR_INPUT(.*?)END_VAR", text, re.S)
     names = re.findall(r"^\s*(\w+)\s*:", block.group(1), re.M) if block else []
     # A variable mapped to an input image is driven by the plant, not the program.
@@ -151,10 +152,8 @@ def harness(pou, variables, ins, expressions, scans):
     for prop_id, expr in expressions:
         if expr is None:   # termination: the unwinding assertion carries it
             continue
-        rendered = expr
-        for name in sorted({n for _k, _t, n in variables} | {n.upper() for n in ins},
-                           key=len, reverse=True):
-            rendered = re.sub(rf"\b{name}\b", read(name), rendered, flags=re.I)
+        names = sorted({n for _k, _t, n in variables} | {n.upper() for n in ins}, key=len, reverse=True)
+        rendered = re.sub(rf"\b({'|'.join(map(re.escape, names))})\b", lambda m: read(m.group(1)), expr, flags=re.I)
         body.append(f'    __ESBMC_assert({rendered}, "{prop_id}");')
     body += ["  }", "  return 0;", "}"]
     return "\n".join(body)
@@ -231,6 +230,10 @@ def entry_struct(program, header):
             want = named.group(1).upper() + "_data__"
             if want in structs:
                 return want
+    if program.suffix == ".st":
+        named = re.search(r"^\s*PROGRAM\s+(\w+)", program.read_text(encoding="utf-8"), re.M | re.I)
+        if named and named.group(1).upper() + "_data__" in structs:
+            return named.group(1).upper() + "_data__"
     return structs[0]
 
 

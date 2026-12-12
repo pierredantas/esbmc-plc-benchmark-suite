@@ -1,0 +1,22 @@
+format_version: '0.1'
+properties:
+- id: P1
+  kind: invariant
+  expression: '!RST || (!Y0 && !Y1 && !Y2 && !Y3)'
+  justification: Reset clears every gated output.
+- id: P2
+  kind: invariant
+  expression: '!(Y0 && Y1) && !(Y0 && Y2) && !(Y0 && Y3) && !(Y1 && Y2) && !(Y1 && Y3) && !(Y2 && Y3)'
+  justification: At most one gated output is set.
+- id: P3
+  kind: invariant
+  expression: (!Y0 && !Y1 && !Y2 && !Y3) || ENA
+  justification: No gated output is set while the decoder is disabled.
+- id: P4
+  kind: invariant
+  expression: '!(SET && !RST && L && ENA) || (Y0 || Y1 || Y2 || Y3)'
+  justification: Setting the register through a transparent latch enables the selected channel.
+- id: P5
+  kind: invariant
+  expression: '!RST || (!Q0 && !Q1 && !Q2 && !Q3)'
+  justification: Reset clears the latch outputs.
