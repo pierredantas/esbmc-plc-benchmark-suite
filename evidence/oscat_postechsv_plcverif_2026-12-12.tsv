@@ -22,5 +22,5 @@ st_oscat_store_8	SAFE	SAFE	0.95
 st_oscat_toggle	SAFE	SAFE	0.84	
 st_pv_benchmark1	VIOLATION	VIOLATION	1.53	
 st_pv_benchmark12	VIOLATION	VIOLATION	0.87	
-st_pv_benchmark14	VIOLATION	unknown	121.31	no verdict within the 120 s backend limit
+st_pv_benchmark14	VIOLATION	unknown	121.31	no verdict at 120 s (first run) or at 900 s (rerun, 904 s)
 st_pv_benchmark8	VIOLATION	VIOLATION	0.91	
