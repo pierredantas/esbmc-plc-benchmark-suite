@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `validation_status`: the value `validated` is renamed `route-agreed` in the schema, the 56 descriptors, and the scripts that read it. The status checks agreement among ESBMC paths and was never independent evidence. Programs, properties, and expected verdicts are unchanged.
+- Adds `evidence/independent_confirmation.csv` and `evidence/independent_confirmation.py`: per variant of the core suite, the checks that agree with the expected verdict, and whether NuSMV or PLCverif is among them (137 of 186 variants).
 - Corrects documentation counts only: the README names release v1.6.1 and scopes its PLCverif and NuSMV figures to the core suite, and the `SUITE.yml` comments give the current LD-textual (20) and ST (58) counts. No program, property, verdict, or `validation_status` changes.
 
 ## 1.6.1

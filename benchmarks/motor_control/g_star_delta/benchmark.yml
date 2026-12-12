@@ -9,7 +9,7 @@ source:
   license: CC-BY-4.0
 properties_file: props.yaml
 safety_intent: "The star and delta contactors must never be closed together, since that shorts the supply through the winding ends."
-validation_status: validated
+validation_status: route-agreed
 semantics:
   scan_order: "sequential rung order within one scan"
   verdict_scope: "holds under the stated scan order"

@@ -9,7 +9,7 @@ source:
   license: "Design Science License"
 properties_file: props.yaml
 safety_intent: "The motor coil must instantly de-energise if the hardware thermal overload relay physically trips."
-validation_status: validated
+validation_status: route-agreed
 semantics:
   scan_order: "sequential rung order within one scan"
   retained_state: "coils and edge or timer memory carry over from the previous scan"

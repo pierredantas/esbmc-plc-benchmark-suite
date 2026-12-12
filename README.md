@@ -64,12 +64,15 @@ docs/INTEROP.md                the second verification route and what it costs
 Verdicts: 144 SAFE / 67 VIOLATION. Derivation: 120 expert · 65 fault-injection · 26 cross-tool-consensus.
 
 ### Validation status of expected verdicts
-Each benchmark records a `validation_status` field: `validated` or `candidate`.
+Each benchmark records a `validation_status` field: `route-agreed` (named `validated` up to release v1.6.1) or `candidate`.
 
-* **56 validated**: every variant agrees with the expected verdict on two routes of ESBMC that
+* **56 route-agreed**: every variant agrees with the expected verdict on two routes of ESBMC that
   share no front end, the ladder front end and a route from PLCopen XML through Beremiz and
   MATIEC to ESBMC's C front end, and the retained evidence files show both. The change from
   v1.3.2 is in `evidence/validation_status_v1.3.3.csv`, `evidence/validation_status_v1.3.4.csv`, and `evidence/validation_status_v1.5.3.csv`.
+  Both routes end in ESBMC, so this status checks consistency among ESBMC paths. It is not independent evidence.
+  Independent evidence is recorded per variant in `evidence/independent_confirmation.csv` (NuSMV or PLCverif returns
+  the expected verdict; regenerate with `python3 evidence/independent_confirmation.py`): 137 of the 186 core-suite variants.
 * **86 candidates** (61 of the 117 paper benchmarks, plus the 25 added in v1.6.0): benchmarks not promoted under that rule. Their verdicts rest on construction
   or fault injection, and many depend on timer or counter semantics or on constructs that no tool
   here reads. They are flagged so that results can be reported with and without them; confirming
