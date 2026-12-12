@@ -1,0 +1,38 @@
+format_version: '0.1'
+properties:
+- id: P1
+  kind: invariant
+  expression: '!(heat_out && STOP_BUTTON)'
+  justification: Stop forces the heater output off in the same scan.
+- id: P2
+  kind: invariant
+  expression: '!(cooling_out && STOP_BUTTON)'
+  justification: Stop forces the cooling output off in the same scan.
+- id: P3
+  kind: invariant
+  expression: '!(RUN_STATUS && STOP_BUTTON)'
+  justification: Stop clears the run latch in the same scan.
+- id: P4
+  kind: invariant
+  expression: '!(sys_run && STOP_BUTTON)'
+  justification: Stop clears the sys_run flag in the same scan.
+- id: P5
+  kind: invariant
+  expression: '!(heat_run && STOP_BUTTON)'
+  justification: Stop clears the heat_run flag in the same scan.
+- id: P6
+  kind: invariant
+  expression: '!(cool_run && STOP_BUTTON)'
+  justification: Stop clears the cool_run flag in the same scan.
+- id: P7
+  kind: invariant
+  expression: '!heat_out || RUN_STATUS'
+  justification: The heater runs only while the roaster is in the run state.
+- id: P8
+  kind: invariant
+  expression: '!(heat_out && cooling_out)'
+  justification: Heating and cooling are never on together.
+- id: P9
+  kind: invariant
+  expression: '!cooling_out || RUN_STATUS'
+  justification: The cooling output runs only while the roaster is in the run state.

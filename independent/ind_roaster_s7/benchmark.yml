@@ -1,0 +1,29 @@
+format_version: "0.1"
+id: ind_roaster_s7
+name: "coffee roaster run, heat and cooling control (Roaster_s7-200)"
+domain: manufacturing
+language: LD-graphical
+source:
+  origin: github-public
+  reference: "https://github.com/sakunamary/Roaster_s7-200, file openplc/plc.xml, program unit program0 only, repository commit 9eab83d, blob 6d3f09f"
+  license: MIT
+properties_file: props.yaml
+safety_intent: "Stop forces every heating, cooling and run output off in the scan in which it is pressed, and heating and cooling are never on together."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coil and latch values carry over between scans; one TON of 2 s"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: program.xml
+    expected_verdict: false
+    violated_properties: [P8]
+    verdict_basis:
+      method: cross-tool-consensus
+      confirmed_by:
+        - esbmc-8.6-ladder
+        - plcverif-nusmv
+      witness: "Both buttons heat_BUTTON and cooling_BUTTON held while RUN_STATUS is set: the rungs for heat_out and cooling_out do not exclude each other, so both outputs are set. ESBMC 8.6 (ladder front end, k-induction) and PLCverif (NuSMV backend, through the Beremiz ST rendering) agree on all nine properties: P1 to P7 and P9 hold, P8 is violated. The properties are ours. The upstream file also holds an FBD program unit that program0 does not call; it was dropped so that the file has one task."
+features: [contacts, coils, ton, r_trig, f_trig]
+difficulty: medium
+tags: [independent-tier, third-party-github, scale]

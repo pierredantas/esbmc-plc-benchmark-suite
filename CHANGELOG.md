@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Adds `independent/ind_roaster_s7`: program unit `program0` (55 elements, MIT) of sakunamary/Roaster_s7-200, nine properties. ESBMC 8.6 and PLCverif agree on all nine (P8 violated). It is the first third-party ladder program found by extracting single program units from multi-task projects: of 17 licensed units with 30 or more elements, 1 passes the ESBMC 8.6 ladder front end.
 - Adds `evidence/revision/plcverif_st/plcverif_st_fb.py` and `evidence/oscat_postechsv_plcverif_2026-12-12.tsv`: PLCverif (NuSMV backend) on the 25 structured-text benchmarks of v1.6.0. It returns the expected verdict on 23, contradicts one (`st_oscat_click_dec`), and gives no verdict on `st_pv_benchmark14` within 900 s. Five blocks on which ESBMC's C route timed out at 600 s are confirmed in about 1 s each.
 - Corrects `st_oscat_click_dec`: expected verdict changes from safe to violated (P1). The block clears its outputs only while IN is low, so a held IN leaves an old output set when the next one fires. A Python replay at 100 ms scans and PLCverif both reproduce it.
 - Adds `independent/ind_aas_mirror`, a fourth program that others wrote (OPCUAUniCT/AAS-for-PLC, GPL-3.0, 70 ladder elements) with 35 properties. ESBMC 8.6 and NuSMV return SAFE on all of them, and a negated-contact mutant is caught by both (`evidence/scale_independent_check.tsv`).
