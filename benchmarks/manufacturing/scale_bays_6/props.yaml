@@ -1,0 +1,74 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!(Run0 && Stop0)"
+    justification: "Stop drops bay 0."
+  - id: P2
+    kind: invariant
+    expression: "!(Run0 && EStop)"
+    justification: "The emergency stop drops bay 0."
+  - id: P3
+    kind: invariant
+    expression: "!(Run0 && Run1)"
+    justification: "Neighbor bays 0 and 1 never run together."
+  - id: P4
+    kind: invariant
+    expression: "!(Run1 && Stop1)"
+    justification: "Stop drops bay 1."
+  - id: P5
+    kind: invariant
+    expression: "!(Run1 && EStop)"
+    justification: "The emergency stop drops bay 1."
+  - id: P6
+    kind: invariant
+    expression: "!(Run1 && Run2)"
+    justification: "Neighbor bays 1 and 2 never run together."
+  - id: P7
+    kind: invariant
+    expression: "!(Run2 && Stop2)"
+    justification: "Stop drops bay 2."
+  - id: P8
+    kind: invariant
+    expression: "!(Run2 && EStop)"
+    justification: "The emergency stop drops bay 2."
+  - id: P9
+    kind: invariant
+    expression: "!(Run2 && Run3)"
+    justification: "Neighbor bays 2 and 3 never run together."
+  - id: P10
+    kind: invariant
+    expression: "!(Run3 && Stop3)"
+    justification: "Stop drops bay 3."
+  - id: P11
+    kind: invariant
+    expression: "!(Run3 && EStop)"
+    justification: "The emergency stop drops bay 3."
+  - id: P12
+    kind: invariant
+    expression: "!(Run3 && Run4)"
+    justification: "Neighbor bays 3 and 4 never run together."
+  - id: P13
+    kind: invariant
+    expression: "!(Run4 && Stop4)"
+    justification: "Stop drops bay 4."
+  - id: P14
+    kind: invariant
+    expression: "!(Run4 && EStop)"
+    justification: "The emergency stop drops bay 4."
+  - id: P15
+    kind: invariant
+    expression: "!(Run4 && Run5)"
+    justification: "Neighbor bays 4 and 5 never run together."
+  - id: P16
+    kind: invariant
+    expression: "!(Run5 && Stop5)"
+    justification: "Stop drops bay 5."
+  - id: P17
+    kind: invariant
+    expression: "!(Run5 && EStop)"
+    justification: "The emergency stop drops bay 5."
+  - id: P18
+    kind: invariant
+    expression: "!(Run5 && Run0)"
+    justification: "Neighbor bays 5 and 0 never run together."

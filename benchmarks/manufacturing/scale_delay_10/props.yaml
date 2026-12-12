@@ -1,0 +1,78 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!M1 || M0"
+    justification: "Motor 1 runs only while motor 0 runs."
+  - id: P2
+    kind: invariant
+    expression: "!M2 || M1"
+    justification: "Motor 2 runs only while motor 1 runs."
+  - id: P3
+    kind: invariant
+    expression: "!M3 || M2"
+    justification: "Motor 3 runs only while motor 2 runs."
+  - id: P4
+    kind: invariant
+    expression: "!M4 || M3"
+    justification: "Motor 4 runs only while motor 3 runs."
+  - id: P5
+    kind: invariant
+    expression: "!M5 || M4"
+    justification: "Motor 5 runs only while motor 4 runs."
+  - id: P6
+    kind: invariant
+    expression: "!M6 || M5"
+    justification: "Motor 6 runs only while motor 5 runs."
+  - id: P7
+    kind: invariant
+    expression: "!M7 || M6"
+    justification: "Motor 7 runs only while motor 6 runs."
+  - id: P8
+    kind: invariant
+    expression: "!M8 || M7"
+    justification: "Motor 8 runs only while motor 7 runs."
+  - id: P9
+    kind: invariant
+    expression: "!M9 || M8"
+    justification: "Motor 9 runs only while motor 8 runs."
+  - id: P10
+    kind: invariant
+    expression: "!(M0 && Stop)"
+    justification: "Stop drops motor 0."
+  - id: P11
+    kind: invariant
+    expression: "!(M1 && Stop)"
+    justification: "Stop drops motor 1."
+  - id: P12
+    kind: invariant
+    expression: "!(M2 && Stop)"
+    justification: "Stop drops motor 2."
+  - id: P13
+    kind: invariant
+    expression: "!(M3 && Stop)"
+    justification: "Stop drops motor 3."
+  - id: P14
+    kind: invariant
+    expression: "!(M4 && Stop)"
+    justification: "Stop drops motor 4."
+  - id: P15
+    kind: invariant
+    expression: "!(M5 && Stop)"
+    justification: "Stop drops motor 5."
+  - id: P16
+    kind: invariant
+    expression: "!(M6 && Stop)"
+    justification: "Stop drops motor 6."
+  - id: P17
+    kind: invariant
+    expression: "!(M7 && Stop)"
+    justification: "Stop drops motor 7."
+  - id: P18
+    kind: invariant
+    expression: "!(M8 && Stop)"
+    justification: "Stop drops motor 8."
+  - id: P19
+    kind: invariant
+    expression: "!(M9 && Stop)"
+    justification: "Stop drops motor 9."

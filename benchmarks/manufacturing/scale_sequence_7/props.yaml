@@ -1,0 +1,26 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!S1 || S0"
+    justification: "Stage 1 is active only while stage 0 is active."
+  - id: P2
+    kind: invariant
+    expression: "!S2 || S1"
+    justification: "Stage 2 is active only while stage 1 is active."
+  - id: P3
+    kind: invariant
+    expression: "!S3 || S2"
+    justification: "Stage 3 is active only while stage 2 is active."
+  - id: P4
+    kind: invariant
+    expression: "!S4 || S3"
+    justification: "Stage 4 is active only while stage 3 is active."
+  - id: P5
+    kind: invariant
+    expression: "!S5 || S4"
+    justification: "Stage 5 is active only while stage 4 is active."
+  - id: P6
+    kind: invariant
+    expression: "!S6 || S5"
+    justification: "Stage 6 is active only while stage 5 is active."

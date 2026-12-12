@@ -1,0 +1,32 @@
+format_version: "0.1"
+id: scale_sequence_10
+name: "10 staged sequencer (49 ladder elements)"
+domain: manufacturing
+language: LD-textual
+source:
+  origin: authored
+  reference: "Composed for this suite from the seal-in, interlock, and scan-order idioms of g_seal_in and g_motor_interlock"
+  license: CC-BY-4.0
+properties_file: props.yaml
+safety_intent: "A stage is active only while the previous stage is active."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coils carry over from the previous scan"
+  verdict_scope: "semantics-dependent"
+variants:
+  - file: clean.ld
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+  - file: bomb.ld
+    expected_verdict: false
+    violated_properties: [P5]
+    verdict_basis:
+      method: fault-injection
+      base_variant: clean.ld
+      seeded_defect: "Removed the contact XIO(Reset) from the rung of stage 5."
+      witness: "After Start, Adv1 to Adv5 advance the sequence to stage 5; Reset=1 then drops stage 4 and not stage 5."
+features: [contacts, coils, latch]
+difficulty: medium
+tags: [scale, composed, authored]

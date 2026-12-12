@@ -1,0 +1,142 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "(output1 && merker1) || (!output1 && !merker1)"
+    justification: "Rung 1 copies merker1 to output1, so the two agree after every scan."
+  - id: P2
+    kind: invariant
+    expression: "(output2 && merker2) || (!output2 && !merker2)"
+    justification: "Rung 2 copies merker2 to output2, so the two agree after every scan."
+  - id: P3
+    kind: invariant
+    expression: "(output3 && merker3) || (!output3 && !merker3)"
+    justification: "Rung 3 copies merker3 to output3, so the two agree after every scan."
+  - id: P4
+    kind: invariant
+    expression: "(output4 && merker4) || (!output4 && !merker4)"
+    justification: "Rung 4 copies merker4 to output4, so the two agree after every scan."
+  - id: P5
+    kind: invariant
+    expression: "(output5 && merker5) || (!output5 && !merker5)"
+    justification: "Rung 5 copies merker5 to output5, so the two agree after every scan."
+  - id: P6
+    kind: invariant
+    expression: "(output6 && merker6) || (!output6 && !merker6)"
+    justification: "Rung 6 copies merker6 to output6, so the two agree after every scan."
+  - id: P7
+    kind: invariant
+    expression: "(output7 && merker7) || (!output7 && !merker7)"
+    justification: "Rung 7 copies merker7 to output7, so the two agree after every scan."
+  - id: P8
+    kind: invariant
+    expression: "(output8 && merker8) || (!output8 && !merker8)"
+    justification: "Rung 8 copies merker8 to output8, so the two agree after every scan."
+  - id: P9
+    kind: invariant
+    expression: "(output9 && merker9) || (!output9 && !merker9)"
+    justification: "Rung 9 copies merker9 to output9, so the two agree after every scan."
+  - id: P10
+    kind: invariant
+    expression: "(output10 && merker10) || (!output10 && !merker10)"
+    justification: "Rung 10 copies merker10 to output10, so the two agree after every scan."
+  - id: P11
+    kind: invariant
+    expression: "(output11 && merker11) || (!output11 && !merker11)"
+    justification: "Rung 11 copies merker11 to output11, so the two agree after every scan."
+  - id: P12
+    kind: invariant
+    expression: "(output12 && merker12) || (!output12 && !merker12)"
+    justification: "Rung 12 copies merker12 to output12, so the two agree after every scan."
+  - id: P13
+    kind: invariant
+    expression: "(output13 && merker13) || (!output13 && !merker13)"
+    justification: "Rung 13 copies merker13 to output13, so the two agree after every scan."
+  - id: P14
+    kind: invariant
+    expression: "(output14 && merker14) || (!output14 && !merker14)"
+    justification: "Rung 14 copies merker14 to output14, so the two agree after every scan."
+  - id: P15
+    kind: invariant
+    expression: "(output15 && merker15) || (!output15 && !merker15)"
+    justification: "Rung 15 copies merker15 to output15, so the two agree after every scan."
+  - id: P16
+    kind: invariant
+    expression: "(output16 && merker16) || (!output16 && !merker16)"
+    justification: "Rung 16 copies merker16 to output16, so the two agree after every scan."
+  - id: P17
+    kind: invariant
+    expression: "(output17 && merker17) || (!output17 && !merker17)"
+    justification: "Rung 17 copies merker17 to output17, so the two agree after every scan."
+  - id: P18
+    kind: invariant
+    expression: "(output18 && merker18) || (!output18 && !merker18)"
+    justification: "Rung 18 copies merker18 to output18, so the two agree after every scan."
+  - id: P19
+    kind: invariant
+    expression: "(output19 && merker19) || (!output19 && !merker19)"
+    justification: "Rung 19 copies merker19 to output19, so the two agree after every scan."
+  - id: P20
+    kind: invariant
+    expression: "(output20 && merker20) || (!output20 && !merker20)"
+    justification: "Rung 20 copies merker20 to output20, so the two agree after every scan."
+  - id: P21
+    kind: invariant
+    expression: "(output21 && merker21) || (!output21 && !merker21)"
+    justification: "Rung 21 copies merker21 to output21, so the two agree after every scan."
+  - id: P22
+    kind: invariant
+    expression: "(output22 && merker22) || (!output22 && !merker22)"
+    justification: "Rung 22 copies merker22 to output22, so the two agree after every scan."
+  - id: P23
+    kind: invariant
+    expression: "(output23 && merker23) || (!output23 && !merker23)"
+    justification: "Rung 23 copies merker23 to output23, so the two agree after every scan."
+  - id: P24
+    kind: invariant
+    expression: "(output24 && merker24) || (!output24 && !merker24)"
+    justification: "Rung 24 copies merker24 to output24, so the two agree after every scan."
+  - id: P25
+    kind: invariant
+    expression: "(output25 && merker25) || (!output25 && !merker25)"
+    justification: "Rung 25 copies merker25 to output25, so the two agree after every scan."
+  - id: P26
+    kind: invariant
+    expression: "(output26 && merker26) || (!output26 && !merker26)"
+    justification: "Rung 26 copies merker26 to output26, so the two agree after every scan."
+  - id: P27
+    kind: invariant
+    expression: "(output27 && merker27) || (!output27 && !merker27)"
+    justification: "Rung 27 copies merker27 to output27, so the two agree after every scan."
+  - id: P28
+    kind: invariant
+    expression: "(output28 && merker28) || (!output28 && !merker28)"
+    justification: "Rung 28 copies merker28 to output28, so the two agree after every scan."
+  - id: P29
+    kind: invariant
+    expression: "(output29 && merker29) || (!output29 && !merker29)"
+    justification: "Rung 29 copies merker29 to output29, so the two agree after every scan."
+  - id: P30
+    kind: invariant
+    expression: "(output30 && merker30) || (!output30 && !merker30)"
+    justification: "Rung 30 copies merker30 to output30, so the two agree after every scan."
+  - id: P31
+    kind: invariant
+    expression: "(output31 && merker31) || (!output31 && !merker31)"
+    justification: "Rung 31 copies merker31 to output31, so the two agree after every scan."
+  - id: P32
+    kind: invariant
+    expression: "(output32 && merker32) || (!output32 && !merker32)"
+    justification: "Rung 32 copies merker32 to output32, so the two agree after every scan."
+  - id: P33
+    kind: invariant
+    expression: "(output33 && merker33) || (!output33 && !merker33)"
+    justification: "Rung 33 copies merker33 to output33, so the two agree after every scan."
+  - id: P34
+    kind: invariant
+    expression: "(output34 && merker34) || (!output34 && !merker34)"
+    justification: "Rung 34 copies merker34 to output34, so the two agree after every scan."
+  - id: P35
+    kind: invariant
+    expression: "(output35 && merker35) || (!output35 && !merker35)"
+    justification: "Rung 35 copies merker35 to output35, so the two agree after every scan."

@@ -1,0 +1,3 @@
+program	variant	expected	esbmc_8.6_ladder	nusmv_via_xml2smv
+ind_aas_mirror	program.xml	SAFE	SAFE (k-induction, 35 properties)	SAFE (35 of 35 specs true)
+ind_aas_mirror	negative control: contact on merker17 negated	VIOLATION	VIOLATION	VIOLATION (1 spec false)

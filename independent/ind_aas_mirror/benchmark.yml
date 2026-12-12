@@ -1,0 +1,28 @@
+format_version: "0.1"
+id: ind_aas_mirror
+name: "mirror of 35 memory bits to 35 outputs (AAS-for-PLC template)"
+domain: manufacturing
+language: LD-graphical
+source:
+  origin: github-public
+  reference: "https://github.com/OPCUAUniCT/AAS-for-PLC, file aas_nodeserver/rsc/openplc/plcTemplate.xml, repository commit dd42c50, blob c1435dc"
+  license: GPL-3.0
+properties_file: props.yaml
+safety_intent: "Each output follows its memory bit after every scan."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "none: no rung reads a coil"
+  verdict_scope: "holds under the stated scan order"
+variants:
+  - file: program.xml
+    expected_verdict: true
+    verdict_basis:
+      method: cross-tool-consensus
+      confirmed_by:
+        - esbmc-8.6-ladder
+        - nusmv-via-xml2smv
+      witness: "Each of the 35 rungs is one contact on merker_i driving coil output_i, so output_i equals merker_i after every scan. ESBMC 8.6 (ladder front end) and NuSMV (through evidence/xml2smv.py) return SAFE on all 35 properties. The properties were written by the suite authors; the program was written by others."
+features: [contacts, coils]
+difficulty: easy
+tags: [independent-tier, third-party-github, scale]

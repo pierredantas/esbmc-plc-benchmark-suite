@@ -1,0 +1,32 @@
+format_version: "0.1"
+id: scale_priority_8
+name: "8 priority arbiter (44 ladder elements)"
+domain: manufacturing
+language: LD-textual
+source:
+  origin: authored
+  reference: "Composed for this suite from the seal-in, interlock, and scan-order idioms of g_seal_in and g_motor_interlock"
+  license: CC-BY-4.0
+properties_file: props.yaml
+safety_intent: "Two grants are never active together, and a grant needs its request."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coils carry over from the previous scan"
+  verdict_scope: "semantics-dependent"
+variants:
+  - file: clean.ld
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+  - file: bomb.ld
+    expected_verdict: false
+    violated_properties: [P30]
+    verdict_basis:
+      method: fault-injection
+      base_variant: clean.ld
+      seeded_defect: "Removed the contact XIO(G0) from the rung of the last grant."
+      witness: "Req0=1 and Req7=1 in scan 1 grant G0 and G7 together."
+features: [contacts, coils]
+difficulty: medium
+tags: [scale, composed, authored]

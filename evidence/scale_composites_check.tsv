@@ -1,0 +1,19 @@
+benchmark	variant	expected	esbmc_8.6_ladder	violated	nusmv	false_specs	specs
+scale_bays_10	clean.ld	SAFE	SAFE		SAFE	0	30
+scale_bays_10	bomb.ld	VIOLATION	VIOLATION	P18	VIOLATION	1	30
+scale_bays_5	clean.ld	SAFE	SAFE		SAFE	0	15
+scale_bays_5	bomb.ld	VIOLATION	VIOLATION	P9	VIOLATION	1	15
+scale_bays_6	clean.ld	SAFE	SAFE		SAFE	0	18
+scale_bays_6	bomb.ld	VIOLATION	VIOLATION	P12	VIOLATION	1	18
+scale_bays_8	clean.ld	SAFE	SAFE		SAFE	0	24
+scale_bays_8	bomb.ld	VIOLATION	VIOLATION	P15	VIOLATION	1	24
+scale_pipeline_9	clean.ld	SAFE	SAFE		SAFE	0	8
+scale_pipeline_9	bomb.ld	VIOLATION	VIOLATION	P8	VIOLATION	8	8
+scale_priority_10	clean.ld	SAFE	SAFE		SAFE	0	55
+scale_priority_10	bomb.ld	VIOLATION	VIOLATION	P47	VIOLATION	1	55
+scale_priority_8	clean.ld	SAFE	SAFE		SAFE	0	36
+scale_priority_8	bomb.ld	VIOLATION	VIOLATION	P30	VIOLATION	1	36
+scale_sequence_10	clean.ld	SAFE	OTHER		SAFE	0	9
+scale_sequence_10	bomb.ld	VIOLATION	VIOLATION	P5	VIOLATION	1	9
+scale_sequence_7	clean.ld	SAFE	OTHER		SAFE	0	6
+scale_sequence_7	bomb.ld	VIOLATION	VIOLATION	P3	VIOLATION	1	6
