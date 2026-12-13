@@ -30,7 +30,7 @@ def variants(subset):
         if subset == "core" and r["core"] != "1":
             continue
         r["cls"] = cls[r["id"]]
-        r["route_agreed"] = r["status"] == "validated"
+        r["route_agreed"] = r["status"] == "route-agreed"
         for k in ("c_route", "nusmv", "plcverif", "independent", "any_second"):
             r[k] = int(r[k])
         rows.append(r)

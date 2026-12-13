@@ -78,7 +78,7 @@ for bp in sorted(glob.glob(os.path.join(ROOT, "benchmarks/*/*/benchmark.yml"))):
 allrows = []
 for r in core_rows:
     s = core_checks[g["key"](r)]
-    allrows.append(dict(id=r["id"], file=r["file"], domain=r["domain"], lang=r["lang"], origin=r["origin"], status=r["status"], method=r["method"], exp=r["exp"],
+    allrows.append(dict(id=r["id"], file=r["file"], domain=r["domain"], lang=r["lang"], origin=r["origin"], status={"validated": "route-agreed"}.get(r["status"], r["status"]), method=r["method"], exp=r["exp"],
                         s84=r["s84"], g84=r["g84"], s86=r["s86"], g86=r["g86"], c_route=int("C" in s), nusmv=int("NuSMV" in s), plcverif=int("PLCverif" in s), core=1))
 for r in new:
     r["core"] = 0
