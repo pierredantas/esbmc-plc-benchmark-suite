@@ -1,0 +1,18 @@
+blob	program_unit	repository	license	elements	ESBMC_8.6_ladder_front_end
+0dc6b65d	Paletizador	alediaz-xyz/Industria_4.0	GPL-3.0	60	negated or edge coil
+162880e9	program0	NIWHUNY/Project_akhir_mekatronika	GPL-3.0	124	unsupported coil (VIR1)
+162880e9	warehouse	NIWHUNY/Project_akhir_mekatronika	GPL-3.0	54	unsupported coil (kiri)
+5c045a81	PLC_PRG_32	MrLostInTheInternet/FluidPyPLC	GPL-3.0	80	unsupported coil (K1)
+612c79a0	Cell4	SDC-UIUC/FactoryIO-PLC	MIT	30	negated or edge coil
+bcaf70d3	Cell1	SDC-UIUC/FactoryIO-PLC	MIT	30	negated or edge coil
+ad4d9cea	main	jjv432/SeniorDesign	MIT	63	negated or edge coil
+69e804c1	proProject_03_Motor_Controlgram0	khandaghiamir-gif/PLC_Ladder_Logic_Portfolio	MIT	73	contact reads a timer output (TON_x.Q)
+78fababc	Project_01_Conveyor	khandaghiamir-gif/PLC_Ladder_Logic_Portfolio	MIT	41	contact reads a timer output (TON_x.Q)
+ef76679a	program0Project_02_Tank_Level	khandaghiamir-gif/PLC_Ladder_Logic_Portfolio	MIT	74	contact reads a timer output (TON_x.Q)
+da0ef46d	OverCurrent_FDR	kaitoray/Stage2	GPL-3.0	36	inVariable
+e1e3a3f9	CB_failure_Prot	kaitoray/Stage2	GPL-3.0	33	inVariable
+7ceb6a1e	BigProjV1	Dan-Blanchette/CS-566-PLCs	MIT	192	RS block
+a9be7027	Project_04_Pneumatic_Pick_and_Place	khandaghiamir-gif/PLC_Ladder_Logic_Portfolio	MIT	157	MOVE block
+bb49f2c8	OpenSWat	gracesrm/OpenPLC_Sample_Programs	GPL-3.0	80	type UINT
+ba6ac6d9	Project_05_Pump_Station_with_PID_Pressure_Control_and_VFD	khandaghiamir-gif/PLC_Ladder_Logic_Portfolio	MIT	212	REAL initial value
+6d3f09f8	program0	sakunamary/Roaster_s7-200	MIT	55	accepted

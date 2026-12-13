@@ -22,14 +22,14 @@ N['lang_bench']=dict(collections.Counter(b['language'] for b in B.values())); N[
 N['domain']=dict(collections.Counter(b['domain'] for b in B.values())); N['diff']=dict(collections.Counter(b['difficulty'] for b in B.values()))
 N['variants_per_bench']=dict(collections.Counter(len(b['variants']) for b in B.values()))
 N['twins']=sum(1 for b in B.values() if b.get('syntax_pair_of'))
-N['validated']=sum(b['validation_status']=='validated' for b in B.values()); N['candidate']=N['bench']-N['validated']
-N['class']={c:dict(bench=sum(1 for i in ids if St[i]['cls']==c),var=sum(1 for r in E if r['cls']==c),validated=sum(B[i]['validation_status']=='validated' for i in ids if St[i]['cls']==c),
+N['validated']=sum(b['validation_status']=='route-agreed' for b in B.values()); N['candidate']=N['bench']-N['validated']
+N['class']={c:dict(bench=sum(1 for i in ids if St[i]['cls']==c),var=sum(1 for r in E if r['cls']==c),validated=sum(B[i]['validation_status']=='route-agreed' for i in ids if St[i]['cls']==c),
     coils=[st.median([St[i]['coils'] for i in ids if St[i]['cls']==c]),min(St[i]['coils'] for i in ids if St[i]['cls']==c),max(St[i]['coils'] for i in ids if St[i]['cls']==c)],
     cont=[st.median([St[i]['cont'] for i in ids if St[i]['cls']==c]),min(St[i]['cont'] for i in ids if St[i]['cls']==c),max(St[i]['cont'] for i in ids if St[i]['cls']==c)]) for c in ('third-party','authored micro','authored domain')}
 N['origin_sources']=dict(collections.Counter(b['source']['origin'] for b in B.values()))
 # methods
 N['method']={m:dict(all=sum(1 for b in B.values() for v in b['variants'] if v['verdict_basis']['method']==m),
-   validated=sum(1 for b in B.values() if b['validation_status']=='validated' for v in b['variants'] if v['verdict_basis']['method']==m)) for m in ('expert','fault-injection','cross-tool-consensus')}
+   validated=sum(1 for b in B.values() if b['validation_status']=='route-agreed' for v in b['variants'] if v['verdict_basis']['method']==m)) for m in ('expert','fault-injection','cross-tool-consensus')}
 # properties
 pk=collections.Counter()
 for b in B.values():
@@ -66,7 +66,7 @@ N['h1_ids']=sorted({r['id'] for r in E if r['s86']=='h1_violated'})
 N['conf_status']=dict(collections.Counter((r['status'],bool(r['nvc'] or r['pvc'])) for r in E).items().__iter__().__class__ and {str(k):v for k,v in collections.Counter((r['status'],bool(r['nvc'] or r['pvc'])) for r in E).items()})
 sem=yaml.safe_load(open("/Users/user/Claude/4_Papers/ESBMC-Benchmark-Suite (Springer - Scientific Reports)/revision-evidence/semantics.yml")); sem={k:v for k,v in sem.items() if k in ids}
 N['sem']=dict(retained=sum('retained_state' in v for v in sem.values()),timer=sum('timer_counter_model' in v for v in sem.values()),h1=sum('arithmetic' in v for v in sem.values()),scope=dict(collections.Counter(v['verdict_scope'] for v in sem.values())),
-   sd_validated=sum(1 for k,v in sem.items() if v['verdict_scope']=='semantics-dependent' and B[k]['validation_status']=='validated'),sd_candidate=sum(1 for k,v in sem.items() if v['verdict_scope']=='semantics-dependent' and B[k]['validation_status']=='candidate'),
+   sd_validated=sum(1 for k,v in sem.items() if v['verdict_scope']=='semantics-dependent' and B[k]['validation_status']=='route-agreed'),sd_candidate=sum(1 for k,v in sem.items() if v['verdict_scope']=='semantics-dependent' and B[k]['validation_status']=='candidate'),
    hold_candidate=sum(1 for k,v in sem.items() if v['verdict_scope']!='semantics-dependent' and B[k]['validation_status']=='candidate'))
 iss=json.load(open(S+"/audit_issues.json")); N['audit_issues_in_core']=len([i for i in iss if i[0] in ids]); N['audit_retained']=len([i for i in iss if i[0] in ids and i[1]=='retained_state']); N['audit_scope']=len([i for i in iss if i[0] in ids and i[1]=='scope'])
 N['feat']=dict(comparison=sum('comparison' in b.get('features',[]) for b in B.values()),function_block=sum('function_block' in b.get('features',[]) for b in B.values()),multi_pou=sum('multi_pou' in b.get('features',[]) for b in B.values()))

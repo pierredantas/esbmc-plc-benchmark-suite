@@ -1,0 +1,46 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!M1 || M0"
+    justification: "Motor 1 runs only while motor 0 runs."
+  - id: P2
+    kind: invariant
+    expression: "!M2 || M1"
+    justification: "Motor 2 runs only while motor 1 runs."
+  - id: P3
+    kind: invariant
+    expression: "!M3 || M2"
+    justification: "Motor 3 runs only while motor 2 runs."
+  - id: P4
+    kind: invariant
+    expression: "!M4 || M3"
+    justification: "Motor 4 runs only while motor 3 runs."
+  - id: P5
+    kind: invariant
+    expression: "!M5 || M4"
+    justification: "Motor 5 runs only while motor 4 runs."
+  - id: P6
+    kind: invariant
+    expression: "!(M0 && Stop)"
+    justification: "Stop drops motor 0."
+  - id: P7
+    kind: invariant
+    expression: "!(M1 && Stop)"
+    justification: "Stop drops motor 1."
+  - id: P8
+    kind: invariant
+    expression: "!(M2 && Stop)"
+    justification: "Stop drops motor 2."
+  - id: P9
+    kind: invariant
+    expression: "!(M3 && Stop)"
+    justification: "Stop drops motor 3."
+  - id: P10
+    kind: invariant
+    expression: "!(M4 && Stop)"
+    justification: "Stop drops motor 4."
+  - id: P11
+    kind: invariant
+    expression: "!(M5 && Stop)"
+    justification: "Stop drops motor 5."

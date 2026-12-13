@@ -1,0 +1,17 @@
+family	N	variant	tool	verdict	time_s	note
+delay	4	clean	nusmv	SAFE	0.0	timer encoding in xml2smv.py
+delay	4	bomb	nusmv	VIOLATION	0.0	
+delay	8	clean	nusmv	SAFE	0.0	
+delay	8	bomb	nusmv	VIOLATION	0.0	
+delay	16	clean	nusmv	SAFE	0.0	
+delay	16	bomb	nusmv	VIOLATION	0.0	ESBMC 8.6 with --max-k-step 110: VIOLATION at k=26 in 10.2 s
+delay	32	clean	nusmv	SAFE	0.1	
+delay	32	bomb	nusmv	VIOLATION	1.3	ESBMC 8.6 with --max-k-step 110: timeout 120 s
+delay	64	clean	nusmv	SAFE	0.7	
+delay	64	bomb	nusmv	timeout	120.0	ESBMC 8.6 with --max-k-step 110 timeout 120 s; C route timeout; PLCverif unknown; replay_delay.py violates P32 at scan 98
+delay	6	clean	nusmv	SAFE	0.1	0 of 11 specifications false
+delay	6	bomb	nusmv	VIOLATION	0.0	2 of 11 specifications false
+delay	8	clean	nusmv	SAFE	0.0	0 of 15 specifications false
+delay	8	bomb	nusmv	VIOLATION	0.0	2 of 15 specifications false
+delay	10	clean	nusmv	SAFE	0.0	0 of 19 specifications false
+delay	10	bomb	nusmv	VIOLATION	0.0	2 of 19 specifications false

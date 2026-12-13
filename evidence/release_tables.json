@@ -1,0 +1,132 @@
+{
+ "composition": {
+  "languages": [
+   [
+    "\\gls{ld} (graphical)",
+    53,
+    88
+   ],
+   [
+    "\\gls{ld} (textual)",
+    44,
+    73
+   ],
+   [
+    "\\gls{st}",
+    61,
+    89
+   ],
+   [
+    "\\gls{fbd}",
+    5,
+    7
+   ],
+   [
+    "\\gls{sfc}",
+    3,
+    5
+   ],
+   [
+    "\\gls{il}",
+    3,
+    3
+   ]
+  ],
+  "domains": [
+   [
+    "manufacturing",
+    51
+   ],
+   [
+    "building automation",
+    34
+   ],
+   [
+    "water treatment",
+    21
+   ],
+   [
+    "motor control",
+    16
+   ],
+   [
+    "chemical batch",
+    9
+   ],
+   [
+    "HVAC",
+    9
+   ],
+   [
+    "packaging",
+    9
+   ],
+   [
+    "power substation",
+    8
+   ],
+   [
+    "elevator",
+    7
+   ],
+   [
+    "traffic",
+    5
+   ]
+  ],
+  "difficulty": [
+   [
+    "easy",
+    90
+   ],
+   [
+    "medium",
+    61
+   ],
+   [
+    "hard",
+    17
+   ],
+   [
+    "challenge",
+    1
+   ]
+  ],
+  "benchmarks": 169,
+  "variants": 265
+ },
+ "provenance": [
+  {
+   "cls": "third-party",
+   "benchmarks": 48,
+   "variants": 62,
+   "route_agreed": 2,
+   "size": "4 [0--105]",
+   "contacts": "5 [3--8]"
+  },
+  {
+   "cls": "authored micro",
+   "benchmarks": 27,
+   "variants": 27,
+   "route_agreed": 22,
+   "size": "1 [1--3]",
+   "contacts": "3 [1--6]"
+  },
+  {
+   "cls": "authored domain",
+   "benchmarks": 67,
+   "variants": 122,
+   "route_agreed": 32,
+   "size": "2 [0--12]",
+   "contacts": "5 [0--11]"
+  },
+  {
+   "cls": "authored composed",
+   "benchmarks": 27,
+   "variants": 54,
+   "route_agreed": 0,
+   "size": "16 [5--128]",
+   "contacts": "57.5 [23--2080]"
+  }
+ ]
+}

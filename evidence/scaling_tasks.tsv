@@ -1,0 +1,249 @@
+family	N	variant	expected	tool	verdict	correct	time_s	note
+bays	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.1	k=1
+bays	4	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.48	
+bays	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.08	
+bays	4	bomb	VIOLATION	plcverif	VIOLATION	True	2.77	
+bays	4	clean	SAFE	esbmc86_ladder	SAFE	True	0.06	k=2
+bays	4	clean	SAFE	esbmc86_c_route	SAFE	True	4.24	
+bays	4	clean	SAFE	nusmv	SAFE	True	0.01	
+bays	4	clean	SAFE	plcverif	SAFE	True	1.72	
+bays	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.05	k=1
+bays	8	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.9	
+bays	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+bays	8	bomb	VIOLATION	plcverif	VIOLATION	True	7.71	
+bays	8	clean	SAFE	esbmc86_ladder	SAFE	True	0.09	k=2
+bays	8	clean	SAFE	esbmc86_c_route	SAFE	True	32.96	
+bays	8	clean	SAFE	nusmv	SAFE	True	0.02	
+bays	8	clean	SAFE	plcverif	SAFE	True	1.98	
+bays	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.06	k=1
+bays	16	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.07	
+bays	16	bomb	VIOLATION	nusmv	VIOLATION	True	0.05	
+bays	16	bomb	VIOLATION	plcverif	VIOLATION	True	3.19	
+bays	16	clean	SAFE	esbmc86_ladder	SAFE	True	0.08	k=2
+bays	16	clean	SAFE	esbmc86_c_route	timeout	False	120.08	
+bays	16	clean	SAFE	nusmv	SAFE	True	0.03	
+bays	16	clean	SAFE	plcverif	SAFE	True	2.56	
+bays	32	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.08	k=1
+bays	32	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	3.83	
+bays	32	bomb	VIOLATION	nusmv	VIOLATION	True	0.04	
+bays	32	bomb	VIOLATION	plcverif	VIOLATION	True	11.55	
+bays	32	clean	SAFE	esbmc86_ladder	SAFE	True	0.14	k=2
+bays	32	clean	SAFE	esbmc86_c_route	timeout	False	120.12	
+bays	32	clean	SAFE	nusmv	SAFE	True	0.05	
+bays	32	clean	SAFE	plcverif	SAFE	True	5.31	
+bays	64	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.13	k=1
+bays	64	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	12.56	
+bays	64	bomb	VIOLATION	nusmv	VIOLATION	True	0.19	
+bays	64	bomb	VIOLATION	plcverif	unknown	False	129.61	
+bays	64	clean	SAFE	esbmc86_ladder	SAFE	True	0.25	k=2
+bays	64	clean	SAFE	esbmc86_c_route	timeout	False	120.38	
+bays	64	clean	SAFE	nusmv	SAFE	True	0.25	
+bays	64	clean	SAFE	plcverif	SAFE	True	21.59	
+priority	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.06	k=1
+priority	4	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.15	
+priority	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+priority	4	bomb	VIOLATION	plcverif	VIOLATION	True	6.78	
+priority	4	clean	SAFE	esbmc86_ladder	SAFE	True	0.08	k=2
+priority	4	clean	SAFE	esbmc86_c_route	SAFE	True	3.1	
+priority	4	clean	SAFE	nusmv	SAFE	True	0.03	
+priority	4	clean	SAFE	plcverif	SAFE	True	90.76	
+priority	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.07	k=1
+priority	8	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.42	
+priority	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+priority	8	bomb	VIOLATION	plcverif	VIOLATION	True	162.85	
+priority	8	clean	SAFE	esbmc86_ladder	SAFE	True	0.1	k=2
+priority	8	clean	SAFE	esbmc86_c_route	SAFE	True	9.68	
+priority	8	clean	SAFE	nusmv	SAFE	True	0.02	
+priority	8	clean	SAFE	plcverif	SAFE	True	165.85	
+priority	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.06	k=1
+priority	16	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.76	
+priority	16	bomb	VIOLATION	nusmv	VIOLATION	True	0.03	
+priority	16	bomb	VIOLATION	plcverif	VIOLATION	True	6.03	
+priority	16	clean	SAFE	esbmc86_ladder	SAFE	True	0.11	k=2
+priority	16	clean	SAFE	esbmc86_c_route	timeout	False	120.08	
+priority	16	clean	SAFE	nusmv	SAFE	True	0.02	
+priority	16	clean	SAFE	plcverif	SAFE	True	4.91	
+priority	32	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.12	k=1
+priority	32	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	5.64	
+priority	32	bomb	VIOLATION	nusmv	VIOLATION	True	0.04	
+priority	32	bomb	VIOLATION	plcverif	unknown	False	276.2	
+priority	32	clean	SAFE	esbmc86_ladder	SAFE	True	0.38	k=2
+priority	32	clean	SAFE	esbmc86_c_route	timeout	False	120.1	
+priority	32	clean	SAFE	nusmv	SAFE	True	0.03	
+priority	32	clean	SAFE	plcverif	unknown	False	270.64	
+priority	64	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	1.02	k=1
+priority	64	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	59.0	
+priority	64	bomb	VIOLATION	nusmv	VIOLATION	True	0.28	
+priority	64	bomb	VIOLATION	plcverif	unknown	False	483.94	
+priority	64	clean	SAFE	esbmc86_ladder	SAFE	True	11.69	k=2
+priority	64	clean	SAFE	esbmc86_c_route	timeout	False	120.2	
+priority	64	clean	SAFE	nusmv	SAFE	True	0.33	
+priority	64	clean	SAFE	plcverif	unknown	False	284.86	
+pipeline	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.04	k=2
+pipeline	4	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.24	
+pipeline	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+pipeline	4	bomb	VIOLATION	plcverif	VIOLATION	True	4.33	
+pipeline	4	clean	SAFE	esbmc86_ladder	SAFE	True	0.08	k=2
+pipeline	4	clean	SAFE	esbmc86_c_route	SAFE	True	2.09	
+pipeline	4	clean	SAFE	nusmv	SAFE	True	0.03	
+pipeline	4	clean	SAFE	plcverif	SAFE	True	5.21	
+pipeline	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.04	k=2
+pipeline	8	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.35	
+pipeline	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+pipeline	8	bomb	VIOLATION	plcverif	VIOLATION	True	2.6	
+pipeline	8	clean	SAFE	esbmc86_ladder	SAFE	True	0.06	k=2
+pipeline	8	clean	SAFE	esbmc86_c_route	SAFE	True	6.67	
+pipeline	8	clean	SAFE	nusmv	SAFE	True	0.02	
+pipeline	8	clean	SAFE	plcverif	SAFE	True	4.08	
+pipeline	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.08	k=2
+pipeline	16	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.85	
+pipeline	16	bomb	VIOLATION	nusmv	VIOLATION	True	1.22	
+pipeline	16	bomb	VIOLATION	plcverif	VIOLATION	True	58.54	
+pipeline	16	clean	SAFE	esbmc86_ladder	SAFE	True	0.06	k=2
+pipeline	16	clean	SAFE	esbmc86_c_route	timeout	False	120.05	
+pipeline	16	clean	SAFE	nusmv	SAFE	True	0.01	
+pipeline	16	clean	SAFE	plcverif	SAFE	True	102.48	
+pipeline	32	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.07	k=2
+pipeline	32	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.18	
+pipeline	32	bomb	VIOLATION	nusmv	timeout	False	120.0	
+pipeline	32	bomb	VIOLATION	plcverif	VIOLATION	True	8.07	
+pipeline	32	clean	SAFE	esbmc86_ladder	SAFE	True	0.12	k=2
+pipeline	32	clean	SAFE	esbmc86_c_route	timeout	False	120.09	
+pipeline	32	clean	SAFE	nusmv	SAFE	True	0.02	
+pipeline	32	clean	SAFE	plcverif	SAFE	True	15.47	
+pipeline	64	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.06	k=2
+pipeline	64	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	3.27	
+pipeline	64	bomb	VIOLATION	nusmv	timeout	False	120.0	
+pipeline	64	bomb	VIOLATION	plcverif	VIOLATION	True	6.81	
+pipeline	64	clean	SAFE	esbmc86_ladder	SAFE	True	0.11	k=2
+pipeline	64	clean	SAFE	esbmc86_c_route	timeout	False	120.15	
+pipeline	64	clean	SAFE	nusmv	SAFE	True	0.02	
+pipeline	64	clean	SAFE	plcverif	SAFE	True	5.77	
+sequence	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.08	k=2
+sequence	4	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.08	
+sequence	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.03	
+sequence	4	bomb	VIOLATION	plcverif	VIOLATION	True	9.35	
+sequence	4	clean	SAFE	esbmc86_ladder	unknown	False	3.74	k=50
+sequence	4	clean	SAFE	esbmc86_c_route	SAFE	True	3.2	
+sequence	4	clean	SAFE	nusmv	SAFE	True	0.07	
+sequence	4	clean	SAFE	plcverif	SAFE	True	9.61	
+sequence	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.16	k=2
+sequence	8	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.34	
+sequence	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.03	
+sequence	8	bomb	VIOLATION	plcverif	VIOLATION	True	2.73	
+sequence	8	clean	SAFE	esbmc86_ladder	unknown	False	8.13	k=50
+sequence	8	clean	SAFE	esbmc86_c_route	SAFE	True	10.61	
+sequence	8	clean	SAFE	nusmv	SAFE	True	0.04	
+sequence	8	clean	SAFE	plcverif	SAFE	True	2.86	
+sequence	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.08	k=2
+sequence	16	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.39	
+sequence	16	bomb	VIOLATION	nusmv	VIOLATION	True	0.04	
+sequence	16	bomb	VIOLATION	plcverif	VIOLATION	True	111.89	
+sequence	16	clean	SAFE	esbmc86_ladder	unknown	False	18.69	k=50
+sequence	16	clean	SAFE	esbmc86_c_route	timeout	False	120.1	
+sequence	16	clean	SAFE	nusmv	SAFE	True	0.03	
+sequence	16	clean	SAFE	plcverif	SAFE	True	157.3	
+sequence	32	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.1	k=2
+sequence	32	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	3.59	
+sequence	32	bomb	VIOLATION	nusmv	timeout	False	120.0	
+sequence	32	bomb	VIOLATION	plcverif	VIOLATION	True	12.55	
+sequence	32	clean	SAFE	esbmc86_ladder	unknown	False	50.13	k=50
+sequence	32	clean	SAFE	esbmc86_c_route	timeout	False	120.08	
+sequence	32	clean	SAFE	nusmv	SAFE	True	0.06	
+sequence	32	clean	SAFE	plcverif	SAFE	True	25.07	
+sequence	64	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.18	k=2
+sequence	64	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	10.37	
+sequence	64	bomb	VIOLATION	nusmv	timeout	False	120.0	
+sequence	64	bomb	VIOLATION	plcverif	VIOLATION	True	26.3	
+sequence	64	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+sequence	64	clean	SAFE	esbmc86_c_route	timeout	False	120.19	
+sequence	64	clean	SAFE	nusmv	timeout	False	120.0	
+sequence	64	clean	SAFE	plcverif	SAFE	True	15.9	
+delay	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.13	k=8
+delay	4	bomb	VIOLATION	esbmc86_c_route	timeout	False	120.2	
+delay	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.0	
+delay	4	bomb	VIOLATION	plcverif	unknown	False	137.53	
+delay	4	clean	SAFE	esbmc86_ladder	unknown	False	15.14	k=50
+delay	4	clean	SAFE	esbmc86_c_route	timeout	False	120.07	
+delay	4	clean	SAFE	nusmv	SAFE	True	0.0	timer encoding in xml2smv.py
+delay	4	clean	SAFE	plcverif	SAFE	True	26.95	
+delay	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.61	k=14
+delay	8	bomb	VIOLATION	esbmc86_c_route	timeout	False	120.4	
+delay	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.0	2 of 15 specifications false
+delay	8	bomb	VIOLATION	plcverif	unknown	False	237.65	
+delay	8	clean	SAFE	esbmc86_ladder	unknown	False	72.12	k=50
+delay	8	clean	SAFE	esbmc86_c_route	timeout	False	120.33	
+delay	8	clean	SAFE	nusmv	SAFE	True	0.0	0 of 15 specifications false
+delay	8	clean	SAFE	plcverif	unknown	False	148.53	
+delay	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	10.2	k=26
+delay	16	bomb	VIOLATION	esbmc86_c_route	timeout	False	120.56	
+delay	16	bomb	VIOLATION	nusmv	VIOLATION	True	0.0	ESBMC 8.6 with --max-k-step 110: VIOLATION at k=26 in 10.2 s
+delay	16	bomb	VIOLATION	plcverif	unknown	False	125.86	
+delay	16	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+delay	16	clean	SAFE	esbmc86_c_route	timeout	False	120.68	
+delay	16	clean	SAFE	nusmv	SAFE	True	0.0	
+delay	16	clean	SAFE	plcverif	unknown	False	123.64	
+delay	32	bomb	VIOLATION	esbmc86_ladder	timeout	False	120.0	k cap 110
+delay	32	bomb	VIOLATION	esbmc86_c_route	timeout	False	120.59	
+delay	32	bomb	VIOLATION	nusmv	VIOLATION	True	1.3	ESBMC 8.6 with --max-k-step 110: timeout 120 s
+delay	32	bomb	VIOLATION	plcverif	unknown	False	128.9	
+delay	32	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+delay	32	clean	SAFE	esbmc86_c_route	timeout	False	121.09	
+delay	32	clean	SAFE	nusmv	SAFE	True	0.1	
+delay	32	clean	SAFE	plcverif	unknown	False	136.27	
+delay	64	bomb	VIOLATION	esbmc86_ladder	timeout	False	120.0	k cap 110
+delay	64	bomb	VIOLATION	esbmc86_c_route	timeout	False	120.2	
+delay	64	bomb	VIOLATION	nusmv	timeout	False	120.0	ESBMC 8.6 with --max-k-step 110 timeout 120 s; C route timeout; PLCverif unknown; replay_delay.py violates P32 at scan 98
+delay	64	bomb	VIOLATION	plcverif	unknown	False	136.21	
+delay	64	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+delay	64	clean	SAFE	esbmc86_c_route	timeout	False	120.91	
+delay	64	clean	SAFE	nusmv	SAFE	True	0.7	
+delay	64	clean	SAFE	plcverif	unknown	False	225.1	
+twin	2	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.05	k=2
+twin	2	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	1.97	
+twin	2	bomb	VIOLATION	nusmv	VIOLATION	True	0.01	
+twin	2	bomb	VIOLATION	plcverif	VIOLATION	True	2.07	
+twin	2	clean	SAFE	esbmc86_ladder	unknown	False	75.76	k=300
+twin	2	clean	SAFE	esbmc86_c_route	SAFE	True	2.91	
+twin	2	clean	SAFE	nusmv	SAFE	True	0.02	
+twin	2	clean	SAFE	plcverif	SAFE	True	3.16	
+twin	4	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.08	k=4
+twin	4	bomb	VIOLATION	esbmc86_c_route	VIOLATION	True	2.27	
+twin	4	bomb	VIOLATION	nusmv	VIOLATION	True	0.02	
+twin	4	bomb	VIOLATION	plcverif	VIOLATION	True	2.39	
+twin	4	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+twin	4	clean	SAFE	esbmc86_c_route	SAFE	True	3.56	
+twin	4	clean	SAFE	nusmv	SAFE	True	0.07	
+twin	4	clean	SAFE	plcverif	SAFE	True	3.47	
+twin	8	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.29	k=8
+twin	8	bomb	VIOLATION	esbmc86_c_route	SAFE	False	2.38	
+twin	8	bomb	VIOLATION	nusmv	VIOLATION	True	0.04	
+twin	8	bomb	VIOLATION	plcverif	VIOLATION	True	3.23	
+twin	8	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+twin	8	clean	SAFE	esbmc86_c_route	SAFE	True	11.87	
+twin	8	clean	SAFE	nusmv	SAFE	True	0.06	
+twin	8	clean	SAFE	plcverif	SAFE	True	3.3	
+twin	16	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	0.68	k=16
+twin	16	bomb	VIOLATION	esbmc86_c_route	SAFE	False	2.86	
+twin	16	bomb	VIOLATION	nusmv	VIOLATION	True	0.43	
+twin	16	bomb	VIOLATION	plcverif	VIOLATION	True	3.9	
+twin	16	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+twin	16	clean	SAFE	esbmc86_c_route	timeout	False	120.08	
+twin	16	clean	SAFE	nusmv	SAFE	True	0.22	
+twin	16	clean	SAFE	plcverif	SAFE	True	3.63	
+twin	32	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	2.06	k=32
+twin	32	bomb	VIOLATION	esbmc86_c_route	SAFE	False	2.9	
+twin	32	bomb	VIOLATION	nusmv	timeout	False	120.0	
+twin	32	bomb	VIOLATION	plcverif	VIOLATION	True	5.54	
+twin	32	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+twin	32	clean	SAFE	esbmc86_c_route	timeout	False	120.13	
+twin	32	clean	SAFE	nusmv	timeout	False	120.0	
+twin	32	clean	SAFE	plcverif	SAFE	True	2.92	
+twin	64	bomb	VIOLATION	esbmc86_ladder	VIOLATION	True	21.39	k=64
+twin	64	bomb	VIOLATION	esbmc86_c_route	SAFE	False	7.63	
+twin	64	bomb	VIOLATION	nusmv	timeout	False	120.0	
+twin	64	bomb	VIOLATION	plcverif	VIOLATION	True	26.91	
+twin	64	clean	SAFE	esbmc86_ladder	timeout	False	120.0	
+twin	64	clean	SAFE	esbmc86_c_route	timeout	False	120.21	
+twin	64	clean	SAFE	nusmv	timeout	False	120.0	
+twin	64	clean	SAFE	plcverif	SAFE	True	4.94	

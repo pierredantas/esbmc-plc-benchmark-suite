@@ -1,0 +1,45 @@
+format_version: '0.1'
+id: st_comp_updown_store
+name: encoder counter, up-down shift register and store (248 lines)
+domain: building_automation
+language: ST
+source:
+  origin: authored
+  reference: Composed for this suite from unmodified OSCAT BASIC 3.36 blocks INC_DEC, SHR_4UDE, STORE_8 (st_oscat_* benchmarks); the wrapper is ours
+  license: OSCAT License Agreement (2013) for the blocks; CC-BY-4.0 for the wrapper
+properties_file: props.yaml
+safety_intent: An encoder decoder sets the shift direction, the register fills a store, and Reset clears the counter, the register and the store.
+validation_status: candidate
+semantics:
+  scan_order: sequential statement order
+  retained_state: block memory (edge, latch and register state) carries over between scans
+  timer_counter_model: standard IEC TON, TOF and R_TRIG blocks; time inputs are fixed at T#2s in the wrapper
+  verdict_scope: holds under the stated scan order
+variants:
+- file: updown_store.st
+  expected_verdict: true
+  verdict_basis:
+    method: expert
+    confirmed_by:
+    - plcverif-nusmv
+- file: updown_store_bomb.st
+  expected_verdict: false
+  violated_properties:
+  - P3
+  verdict_basis:
+    method: fault-injection
+    base_variant: updown_store.st
+    seeded_defect: 'Reset is not wired to the store: the store input Rst is FALSE instead of RST.'
+    confirmed_by:
+    - plcverif-nusmv
+    witness: 'Store a 1 with SET8=1, then RST=1: the store keeps its outputs, so some S_k stays set while RST is high. PLCverif (NuSMV backend) violates exactly P3 and holds the other properties. The ESBMC
+      C route (MatIEC) times out at 300 s with 4 scans.'
+features:
+- function_block
+- composed
+difficulty: medium
+tags:
+- scale
+- composed
+- authored
+- oscat

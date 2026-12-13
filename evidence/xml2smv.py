@@ -14,6 +14,11 @@ def parse(path):
             src = [int(c.get("refLocalId")) for c in e.iter(q("connection"))]
             nodes[int(e.get("localId"))] = dict(tag=tag, var=var, neg=e.get("negated") == "true",
                                                  store=e.get("storage", "none"), edge=e.get("edge", "none"), src=src)
+        elif tag == "inVariable":
+            nodes[int(e.get("localId"))] = dict(tag=tag, text=e.findtext(q("expression")))
+        elif tag == "block":
+            pins = {v.get("formalParameter"): int(v.find(".//" + q("connection")).get("refLocalId")) for v in e.find(q("inputVariables"))}
+            nodes[int(e.get("localId"))] = dict(tag=tag, kind=e.get("typeName"), inst=e.get("instanceName"), pins=pins)
         elif tag != "rightPowerRail":
             raise ValueError("unsupported element " + tag)
     return nodes
@@ -32,7 +37,18 @@ def expr(nodes, i, memo):
         else: r = inc
     memo[i] = r; return r
 
+def timer_preset(nodes, blk):
+    text = nodes[blk["pins"]["PT"]]["text"]
+    m = re.fullmatch(r"T#(\d+)ms", text.strip())
+    if not m: raise ValueError("timer preset " + text)
+    return int(m.group(1)) // 10
+
+
 def translate(path):
+    return translate_full(path)[:3]
+
+
+def translate_full(path):
     """Sequential scan order = document order of coils: a contact reads the current-scan
     value of a coil whose rung precedes the reader's, else the previous-scan value."""
     nodes = parse(path)
@@ -52,13 +68,20 @@ def translate(path):
                 prev.add(var); var = var + "_prev"
             return "(%s) & %s" % (inc, ("!%s" % var) if n["neg"] else var)
         return inc
-    coils = {}
+    coils, timers = {}, {}
     for i, n in nodes.items():
-        if n["tag"] == "coil": coils.setdefault(n["var"], []).append("(%s)" % expr2(i, n["var"]))
+        if n["tag"] != "coil": continue
+        blk = nodes[n["src"][0]] if n["src"] and nodes[n["src"][0]]["tag"] == "block" else None
+        if blk is None:
+            coils.setdefault(n["var"], []).append("(%s)" % expr2(i, n["var"]))
+        elif blk["kind"] == "TON":
+            timers[n["var"]] = ("(%s)" % expr2(blk["pins"]["IN"], n["var"]), timer_preset(nodes, blk))
+        else:
+            raise ValueError("unsupported block " + str(blk["kind"]))
     ins = []
     for n in nodes.values():
         if n["tag"] == "contact" and n["var"] not in order and n["var"] not in ins: ins.append(n["var"])
-    return ins, {c: " | ".join(v) for c, v in coils.items()}, sorted(prev)
+    return ins, {c: " | ".join(v) for c, v in coils.items()}, sorted(prev), timers
 
 
 def prop_smv(props_yaml):
@@ -86,21 +109,29 @@ def mangle(text, names):
     return text
 
 def smv_text(path, props):
-    ins, defs, cyc = translate(path)
+    ins, defs, cyc, timers = translate_full(path)
     for q_ in yaml.safe_load(open(props))["properties"]:
         text_ = q_.get("expression", "") + " " + " ".join(q_.get("variables", []))
         for v_ in re.findall(r"[A-Za-z_]\w*", text_):
-            if v_ not in ("AND", "OR", "NOT", "true", "false", "TRUE", "FALSE") and v_ not in ins and v_ not in defs:
+            if v_ not in ("AND", "OR", "NOT", "true", "false", "TRUE", "FALSE") and v_ not in ins and v_ not in defs and v_ not in timers:
                 ins.append(v_)
-    names = set(ins) | set(defs) | {c + '_prev' for c in cyc}
-    return mangle(smv_text_raw(ins, defs, props, cyc), names)
+    names = set(ins) | set(defs) | set(timers) | {c + '_prev' for c in cyc} | {t + "_acc" for t in timers}
+    return mangle(smv_text_raw(ins, defs, props, cyc, timers), names)
 
-def smv_text_raw(ins, defs, props, cyc):
+def smv_text_raw(ins, defs, props, cyc, timers=None):
+    """A TON with preset P scans reports Q on the scan after P consecutive scans of IN, as ESBMC's ladder route does."""
     nl = chr(10)
+    timers = timers or {}
     var = "".join("  %s : boolean;" % v + nl for v in ins + [c + "_prev" for c in cyc])
+    var += "".join("  %s_acc : 0..%d;" % (t, p) + nl for t, (_, p) in timers.items())
     asg = ""
-    if cyc:
+    if cyc or timers:
         asg = "ASSIGN" + nl + "".join("  init(%s_prev) := FALSE;" % c + nl + "  next(%s_prev) := %s;" % (c, c) + nl for c in cyc)
+        for t, (e, p) in timers.items():
+            asg += "  init(%s_acc) := 0;" % t + nl + "  next(%s_acc) := %s ? (%s_acc >= %d ? %d : %s_acc + 1) : 0;" % (t, e, t, p, p, t) + nl
+    defs = dict(defs)
+    for t, (e, p) in timers.items():
+        defs[t] = "%s & (%s_acc >= %d)" % (e, t, p)
     body = "".join("  %s := %s;" % (c, e) + nl for c, e in defs.items())
     return "MODULE main" + nl + "VAR" + nl + var + "DEFINE" + nl + body + asg + nl.join(prop_smv(props)) + nl
 

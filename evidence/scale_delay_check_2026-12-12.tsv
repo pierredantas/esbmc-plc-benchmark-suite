@@ -1,0 +1,7 @@
+benchmark	elements	variant	expected	esbmc_8.6_ladder	plcverif_300s
+scale_delay_6	34	clean	SAFE	unknown (k-induction to k=50, no verdict)	unknown
+scale_delay_6	34	bomb	VIOLATION (P3, P9)	VIOLATION P3 at k=11	unknown
+scale_delay_8	46	clean	SAFE	unknown (k-induction to k=50, no verdict)	unknown
+scale_delay_8	46	bomb	VIOLATION (P4, P12)	VIOLATION P4 at k=14	unknown
+scale_delay_10	58	clean	SAFE	unknown (k-induction to k=50, no verdict)	unknown
+scale_delay_10	58	bomb	VIOLATION (P5, P15)	VIOLATION P5 at k=17	unknown

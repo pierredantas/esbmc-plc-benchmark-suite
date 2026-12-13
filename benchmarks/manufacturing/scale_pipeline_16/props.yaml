@@ -1,0 +1,62 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!V0 || V1"
+    justification: "Valve 0 is open only while valve 1 is open."
+  - id: P2
+    kind: invariant
+    expression: "!V1 || V2"
+    justification: "Valve 1 is open only while valve 2 is open."
+  - id: P3
+    kind: invariant
+    expression: "!V2 || V3"
+    justification: "Valve 2 is open only while valve 3 is open."
+  - id: P4
+    kind: invariant
+    expression: "!V3 || V4"
+    justification: "Valve 3 is open only while valve 4 is open."
+  - id: P5
+    kind: invariant
+    expression: "!V4 || V5"
+    justification: "Valve 4 is open only while valve 5 is open."
+  - id: P6
+    kind: invariant
+    expression: "!V5 || V6"
+    justification: "Valve 5 is open only while valve 6 is open."
+  - id: P7
+    kind: invariant
+    expression: "!V6 || V7"
+    justification: "Valve 6 is open only while valve 7 is open."
+  - id: P8
+    kind: invariant
+    expression: "!V7 || V8"
+    justification: "Valve 7 is open only while valve 8 is open."
+  - id: P9
+    kind: invariant
+    expression: "!V8 || V9"
+    justification: "Valve 8 is open only while valve 9 is open."
+  - id: P10
+    kind: invariant
+    expression: "!V9 || V10"
+    justification: "Valve 9 is open only while valve 10 is open."
+  - id: P11
+    kind: invariant
+    expression: "!V10 || V11"
+    justification: "Valve 10 is open only while valve 11 is open."
+  - id: P12
+    kind: invariant
+    expression: "!V11 || V12"
+    justification: "Valve 11 is open only while valve 12 is open."
+  - id: P13
+    kind: invariant
+    expression: "!V12 || V13"
+    justification: "Valve 12 is open only while valve 13 is open."
+  - id: P14
+    kind: invariant
+    expression: "!V13 || V14"
+    justification: "Valve 13 is open only while valve 14 is open."
+  - id: P15
+    kind: invariant
+    expression: "!V14 || V15"
+    justification: "Valve 14 is open only while valve 15 is open."

@@ -1,0 +1,33 @@
+% composition
+\begin{tabular}{@{}lrr@{\hspace{1.1em}}lr@{\hspace{1.1em}}lr@{}}
+\toprule
+\textbf{Language} & \textbf{Bench.} & \textbf{Var.} & \textbf{Application area} & \textbf{Bench.} & \textbf{Difficulty} & \textbf{Bench.}\\
+\cmidrule(r){1-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\gls{ld} (graphical) & 53 & 88 & manufacturing & 51 & easy & 90\\
+\gls{ld} (textual) & 44 & 73 & building automation & 34 & medium & 61\\
+\gls{st} & 61 & 89 & water treatment & 21 & hard & 17\\
+\gls{fbd} & 5 & 7 & motor control & 16 & challenge & 1\\
+\gls{sfc} & 3 & 5 & chemical batch & 9 &  & \\
+\gls{il} & 3 & 3 & HVAC & 9 &  & \\
+ &  &  & packaging & 9 &  & \\
+ &  &  & power substation & 8 &  & \\
+ &  &  & elevator & 7 &  & \\
+ &  &  & traffic & 5 &  & \\
+\cmidrule(r){1-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\textbf{Total} & \textbf{169} & \textbf{265} & \textbf{Total} & \textbf{169} & \textbf{Total} & \textbf{169}\\
+\bottomrule
+\end{tabular}
+
+% provenance
+\begin{tabular}{@{}lrrrcc@{}}
+\toprule
+\textbf{Class} & \textbf{Bench.} & \textbf{Var.} & \textbf{Route-agreed} & \textbf{Coils / assign.} & \textbf{Contacts}\\
+\midrule
+Third-party & 48 & 62 & 2 & 4 [0--105] & 5 [3--8]\\
+Authored micro & 27 & 27 & 22 & 1 [1--3] & 3 [1--6]\\
+Authored domain & 67 & 122 & 32 & 2 [0--12] & 5 [0--11]\\
+Authored composed & 27 & 54 & 0 & 16 [5--128] & 57.5 [23--2080]\\
+\midrule
+\textbf{Total} & \textbf{169} & \textbf{265} & \textbf{56} & & \\
+\bottomrule
+\end{tabular}

@@ -22,7 +22,7 @@ counter = sorted(i for i, d in B.items() if any(f in d.get("features", []) for f
 latch = sorted(i for i, d in B.items() if "latch" in d.get("features", []) or "seal_in" in d.get("features", []))
 overflow = sorted(i for i, d in B.items() if "arithmetic" in d["semantics"])
 control = sorted(i for i, d in B.items() if d["semantics"]["verdict_scope"] == "holds under the stated scan order"
-                 and i not in timer + counter + latch + overflow and d["validation_status"] == "validated")
+                 and i not in timer + counter + latch + overflow and d["validation_status"] == "route-agreed")
 
 rng = random.Random(SEED)
 strata = [

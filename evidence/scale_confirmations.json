@@ -1,0 +1,278 @@
+{
+ "bays_10/bomb": [
+  "nusmv"
+ ],
+ "bays_10/clean": [
+  "nusmv"
+ ],
+ "bays_16/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_16/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_32/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_32/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_4/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_5/bomb": [
+  "nusmv"
+ ],
+ "bays_5/clean": [
+  "nusmv"
+ ],
+ "bays_6/bomb": [
+  "nusmv"
+ ],
+ "bays_6/clean": [
+  "nusmv"
+ ],
+ "bays_64/bomb": [
+  "nusmv"
+ ],
+ "bays_64/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_8/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "bays_8/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "delay_10/bomb": [
+  "nusmv"
+ ],
+ "delay_10/clean": [
+  "nusmv"
+ ],
+ "delay_16/bomb": [
+  "nusmv"
+ ],
+ "delay_16/clean": [
+  "nusmv"
+ ],
+ "delay_32/bomb": [
+  "nusmv"
+ ],
+ "delay_32/clean": [
+  "nusmv"
+ ],
+ "delay_4/bomb": [
+  "nusmv"
+ ],
+ "delay_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "delay_6/bomb": [
+  "nusmv"
+ ],
+ "delay_6/clean": [
+  "nusmv"
+ ],
+ "delay_64/clean": [
+  "nusmv"
+ ],
+ "delay_8/bomb": [
+  "nusmv"
+ ],
+ "delay_8/clean": [
+  "nusmv"
+ ],
+ "pipeline_16/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_16/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_32/bomb": [
+  "plcverif-nusmv"
+ ],
+ "pipeline_32/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_4/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_64/bomb": [
+  "plcverif-nusmv"
+ ],
+ "pipeline_64/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_8/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_8/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "pipeline_9/bomb": [
+  "nusmv"
+ ],
+ "pipeline_9/clean": [
+  "nusmv"
+ ],
+ "priority_10/bomb": [
+  "nusmv"
+ ],
+ "priority_10/clean": [
+  "nusmv"
+ ],
+ "priority_16/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "priority_16/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "priority_32/bomb": [
+  "nusmv"
+ ],
+ "priority_32/clean": [
+  "nusmv"
+ ],
+ "priority_4/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "priority_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "priority_64/bomb": [
+  "nusmv"
+ ],
+ "priority_64/clean": [
+  "nusmv"
+ ],
+ "priority_8/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "priority_8/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_10/bomb": [
+  "nusmv"
+ ],
+ "sequence_10/clean": [
+  "nusmv"
+ ],
+ "sequence_16/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_16/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_32/bomb": [
+  "plcverif-nusmv"
+ ],
+ "sequence_32/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_4/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_64/bomb": [
+  "plcverif-nusmv"
+ ],
+ "sequence_64/clean": [
+  "plcverif-nusmv"
+ ],
+ "sequence_7/bomb": [
+  "nusmv"
+ ],
+ "sequence_7/clean": [
+  "nusmv"
+ ],
+ "sequence_8/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "sequence_8/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_16/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_16/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_2/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_2/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_32/bomb": [
+  "plcverif-nusmv"
+ ],
+ "twin_32/clean": [
+  "plcverif-nusmv"
+ ],
+ "twin_4/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_4/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_64/bomb": [
+  "plcverif-nusmv"
+ ],
+ "twin_64/clean": [
+  "plcverif-nusmv"
+ ],
+ "twin_8/bomb": [
+  "nusmv",
+  "plcverif-nusmv"
+ ],
+ "twin_8/clean": [
+  "nusmv",
+  "plcverif-nusmv"
+ ]
+}

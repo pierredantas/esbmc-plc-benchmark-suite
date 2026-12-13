@@ -9,7 +9,7 @@ source:
   license: CC-BY-4.0
 properties_file: props.yaml
 safety_intent: "The fill valve must never open on an already-full bottle."
-validation_status: validated
+validation_status: route-agreed
 semantics:
   scan_order: "sequential rung order within one scan"
   verdict_scope: "holds under the stated scan order"

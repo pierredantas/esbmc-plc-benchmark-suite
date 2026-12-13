@@ -16,9 +16,11 @@ semantics:
   verdict_scope: "holds under the stated scan order"
 variants:
   - file: click_dec.st
-    expected_verdict: true
+    expected_verdict: false
+    violated_properties: [P1]
     verdict_basis:
       method: expert
+      witness: "Scan time 100 ms, TC = T#2s. One click pulse; IN low for 21 scans so Q1 is set in the last low scan; IN high on the next scan and held. The block clears its outputs only while IN is low, so Q1 stays set, and Q0 is set when the timer expires 2 s after the rising edge. Q0 and Q1 are then high together. PLCverif (NuSMV backend) returns the same violation, and a Python replay of the block at 100 ms scans reproduces it. Earlier releases labeled this variant safe from a reading of the block."
 features: [function_block, timer]
 difficulty: easy
 tags: [oscat, library-block]

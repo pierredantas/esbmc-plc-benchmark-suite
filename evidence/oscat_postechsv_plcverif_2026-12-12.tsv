@@ -1,0 +1,26 @@
+benchmark	expected	plcverif_nusmv	time_s	note
+st_oscat_b_trig	SAFE	SAFE	0.87	
+st_oscat_click_dec	SAFE (v1.6.1 label)	VIOLATION	2.49	disagrees with the v1.6.1 label; label corrected, see CHANGELOG
+st_oscat_dec_2	SAFE	SAFE	0.85	
+st_oscat_dec_4	SAFE	SAFE	0.86	
+st_oscat_driver_1	SAFE	SAFE	1.51	
+st_oscat_ff_d2e	SAFE	SAFE	0.85	
+st_oscat_ff_d4e	SAFE	SAFE	0.87	
+st_oscat_ff_dre	SAFE	SAFE	0.86	
+st_oscat_ff_jke	SAFE	SAFE	0.86	
+st_oscat_ff_rse	SAFE	SAFE	0.85	
+st_oscat_inc_dec	SAFE	SAFE	0.89	
+st_oscat_interlock	SAFE	SAFE	2.01	
+st_oscat_ltch	SAFE	SAFE	0.86	
+st_oscat_ltch_4	SAFE	SAFE	0.88	
+st_oscat_scheduler_2	SAFE	SAFE	0.88	
+st_oscat_sel2_of_3b	SAFE	SAFE	1.41	
+st_oscat_shr_4e	SAFE	SAFE	0.88	
+st_oscat_shr_4ude	SAFE	SAFE	0.94	
+st_oscat_shr_8ude	SAFE	SAFE	0.95	
+st_oscat_store_8	SAFE	SAFE	0.95	
+st_oscat_toggle	SAFE	SAFE	0.84	
+st_pv_benchmark1	VIOLATION	VIOLATION	1.53	
+st_pv_benchmark12	VIOLATION	VIOLATION	0.87	
+st_pv_benchmark14	VIOLATION	unknown	121.31	no verdict at 120 s (first run) or at 900 s (rerun, 904 s)
+st_pv_benchmark8	VIOLATION	VIOLATION	0.91	

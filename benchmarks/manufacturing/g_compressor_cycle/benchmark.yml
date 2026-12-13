@@ -9,7 +9,7 @@ source:
   license: CC-BY-4.0
 properties_file: props.yaml
 safety_intent: "The compressor must never load at or above the cut-out pressure."
-validation_status: validated
+validation_status: route-agreed
 semantics:
   scan_order: "sequential rung order within one scan"
   retained_state: "coils and edge or timer memory carry over from the previous scan"

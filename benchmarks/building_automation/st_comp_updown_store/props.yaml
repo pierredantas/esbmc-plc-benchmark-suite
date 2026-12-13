@@ -1,0 +1,18 @@
+format_version: '0.1'
+properties:
+- id: P1
+  kind: invariant
+  expression: '!RST || CNT == 0'
+  justification: Reset clears the counter.
+- id: P2
+  kind: invariant
+  expression: '!RST || (!R0 && !R1 && !R2 && !R3)'
+  justification: Reset clears the shift register.
+- id: P3
+  kind: invariant
+  expression: '!RST || (!S0 && !S1 && !S2 && !S3 && !S4 && !S5 && !S6 && !S7)'
+  justification: Reset clears the store.
+- id: P4
+  kind: invariant
+  expression: '!(SET && !RST) || (R0 && R1 && R2 && R3)'
+  justification: Setting the register fills it.

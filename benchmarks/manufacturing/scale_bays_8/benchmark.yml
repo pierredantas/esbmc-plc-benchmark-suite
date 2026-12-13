@@ -1,0 +1,34 @@
+format_version: "0.1"
+id: scale_bays_8
+name: "8 interlocked bays (56 ladder elements)"
+domain: manufacturing
+language: LD-textual
+source:
+  origin: authored
+  reference: "Composed for this suite from the seal-in, interlock, and scan-order idioms of g_seal_in and g_motor_interlock"
+  license: CC-BY-4.0
+properties_file: props.yaml
+safety_intent: "A stopped or emergency-stopped bay is never running, and neighboring bays never run together."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coils carry over from the previous scan"
+  verdict_scope: "semantics-dependent"
+variants:
+  - file: clean.ld
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+      confirmed_by: [nusmv, plcverif-nusmv]
+  - file: bomb.ld
+    expected_verdict: false
+    violated_properties: [P15]
+    verdict_basis:
+      method: fault-injection
+      base_variant: clean.ld
+      seeded_defect: "Removed the contact XIO(Run4) from the rung of bay 5."
+      confirmed_by: [nusmv, plcverif-nusmv]
+      witness: "Start4=1 and Start5=1 in scan 1 set Run4 and Run5 together."
+features: [contacts, coils, latch]
+difficulty: medium
+tags: [scale, composed, authored]

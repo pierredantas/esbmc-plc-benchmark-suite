@@ -1,0 +1,46 @@
+format_version: '0.1'
+id: st_comp_ff_bank
+name: flip-flop bank (236 lines)
+domain: building_automation
+language: ST
+source:
+  origin: authored
+  reference: Composed for this suite from unmodified OSCAT BASIC 3.36 blocks FF_JKE, FF_RSE, FF_D4E, TOGGLE (st_oscat_* benchmarks); the wrapper is ours
+  license: OSCAT License Agreement (2013) for the blocks; CC-BY-4.0 for the wrapper
+properties_file: props.yaml
+safety_intent: A JK flip-flop drives an RS flip-flop and a four-bit register, and Reset clears every stored bit.
+validation_status: candidate
+semantics:
+  scan_order: sequential statement order
+  retained_state: block memory (edge, latch and register state) carries over between scans
+  timer_counter_model: standard IEC TON, TOF and R_TRIG blocks; time inputs are fixed at T#2s in the wrapper
+  verdict_scope: holds under the stated scan order
+variants:
+- file: ff_bank.st
+  expected_verdict: true
+  verdict_basis:
+    method: expert
+    confirmed_by:
+    - plcverif-nusmv
+- file: ff_bank_bomb.st
+  expected_verdict: false
+  violated_properties:
+  - P1
+  - P4
+  verdict_basis:
+    method: fault-injection
+    base_variant: ff_bank.st
+    seeded_defect: 'Reset is not wired to the RS flip-flop: its input RST is FALSE instead of RST.'
+    confirmed_by:
+    - plcverif-nusmv
+    witness: 'Set the JK flip-flop and clock the RS flip-flop on, then RST=1: the RS flip-flop keeps its output, so QR is set while RST is high. PLCverif (NuSMV backend) violates exactly P1, P4 and holds
+      the other properties. The ESBMC C route (MatIEC) times out at 300 s with 4 scans.'
+features:
+- function_block
+- composed
+difficulty: medium
+tags:
+- scale
+- composed
+- authored
+- oscat

@@ -1,0 +1,546 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!G0 || Req0"
+    justification: "Grant 0 implies request 0."
+  - id: P2
+    kind: invariant
+    expression: "!G1 || Req1"
+    justification: "Grant 1 implies request 1."
+  - id: P3
+    kind: invariant
+    expression: "!(G0 && G1)"
+    justification: "Grants 0 and 1 are never active together."
+  - id: P4
+    kind: invariant
+    expression: "!G2 || Req2"
+    justification: "Grant 2 implies request 2."
+  - id: P5
+    kind: invariant
+    expression: "!(G0 && G2)"
+    justification: "Grants 0 and 2 are never active together."
+  - id: P6
+    kind: invariant
+    expression: "!(G1 && G2)"
+    justification: "Grants 1 and 2 are never active together."
+  - id: P7
+    kind: invariant
+    expression: "!G3 || Req3"
+    justification: "Grant 3 implies request 3."
+  - id: P8
+    kind: invariant
+    expression: "!(G0 && G3)"
+    justification: "Grants 0 and 3 are never active together."
+  - id: P9
+    kind: invariant
+    expression: "!(G1 && G3)"
+    justification: "Grants 1 and 3 are never active together."
+  - id: P10
+    kind: invariant
+    expression: "!(G2 && G3)"
+    justification: "Grants 2 and 3 are never active together."
+  - id: P11
+    kind: invariant
+    expression: "!G4 || Req4"
+    justification: "Grant 4 implies request 4."
+  - id: P12
+    kind: invariant
+    expression: "!(G0 && G4)"
+    justification: "Grants 0 and 4 are never active together."
+  - id: P13
+    kind: invariant
+    expression: "!(G1 && G4)"
+    justification: "Grants 1 and 4 are never active together."
+  - id: P14
+    kind: invariant
+    expression: "!(G2 && G4)"
+    justification: "Grants 2 and 4 are never active together."
+  - id: P15
+    kind: invariant
+    expression: "!(G3 && G4)"
+    justification: "Grants 3 and 4 are never active together."
+  - id: P16
+    kind: invariant
+    expression: "!G5 || Req5"
+    justification: "Grant 5 implies request 5."
+  - id: P17
+    kind: invariant
+    expression: "!(G0 && G5)"
+    justification: "Grants 0 and 5 are never active together."
+  - id: P18
+    kind: invariant
+    expression: "!(G1 && G5)"
+    justification: "Grants 1 and 5 are never active together."
+  - id: P19
+    kind: invariant
+    expression: "!(G2 && G5)"
+    justification: "Grants 2 and 5 are never active together."
+  - id: P20
+    kind: invariant
+    expression: "!(G3 && G5)"
+    justification: "Grants 3 and 5 are never active together."
+  - id: P21
+    kind: invariant
+    expression: "!(G4 && G5)"
+    justification: "Grants 4 and 5 are never active together."
+  - id: P22
+    kind: invariant
+    expression: "!G6 || Req6"
+    justification: "Grant 6 implies request 6."
+  - id: P23
+    kind: invariant
+    expression: "!(G0 && G6)"
+    justification: "Grants 0 and 6 are never active together."
+  - id: P24
+    kind: invariant
+    expression: "!(G1 && G6)"
+    justification: "Grants 1 and 6 are never active together."
+  - id: P25
+    kind: invariant
+    expression: "!(G2 && G6)"
+    justification: "Grants 2 and 6 are never active together."
+  - id: P26
+    kind: invariant
+    expression: "!(G3 && G6)"
+    justification: "Grants 3 and 6 are never active together."
+  - id: P27
+    kind: invariant
+    expression: "!(G4 && G6)"
+    justification: "Grants 4 and 6 are never active together."
+  - id: P28
+    kind: invariant
+    expression: "!(G5 && G6)"
+    justification: "Grants 5 and 6 are never active together."
+  - id: P29
+    kind: invariant
+    expression: "!G7 || Req7"
+    justification: "Grant 7 implies request 7."
+  - id: P30
+    kind: invariant
+    expression: "!(G0 && G7)"
+    justification: "Grants 0 and 7 are never active together."
+  - id: P31
+    kind: invariant
+    expression: "!(G1 && G7)"
+    justification: "Grants 1 and 7 are never active together."
+  - id: P32
+    kind: invariant
+    expression: "!(G2 && G7)"
+    justification: "Grants 2 and 7 are never active together."
+  - id: P33
+    kind: invariant
+    expression: "!(G3 && G7)"
+    justification: "Grants 3 and 7 are never active together."
+  - id: P34
+    kind: invariant
+    expression: "!(G4 && G7)"
+    justification: "Grants 4 and 7 are never active together."
+  - id: P35
+    kind: invariant
+    expression: "!(G5 && G7)"
+    justification: "Grants 5 and 7 are never active together."
+  - id: P36
+    kind: invariant
+    expression: "!(G6 && G7)"
+    justification: "Grants 6 and 7 are never active together."
+  - id: P37
+    kind: invariant
+    expression: "!G8 || Req8"
+    justification: "Grant 8 implies request 8."
+  - id: P38
+    kind: invariant
+    expression: "!(G0 && G8)"
+    justification: "Grants 0 and 8 are never active together."
+  - id: P39
+    kind: invariant
+    expression: "!(G1 && G8)"
+    justification: "Grants 1 and 8 are never active together."
+  - id: P40
+    kind: invariant
+    expression: "!(G2 && G8)"
+    justification: "Grants 2 and 8 are never active together."
+  - id: P41
+    kind: invariant
+    expression: "!(G3 && G8)"
+    justification: "Grants 3 and 8 are never active together."
+  - id: P42
+    kind: invariant
+    expression: "!(G4 && G8)"
+    justification: "Grants 4 and 8 are never active together."
+  - id: P43
+    kind: invariant
+    expression: "!(G5 && G8)"
+    justification: "Grants 5 and 8 are never active together."
+  - id: P44
+    kind: invariant
+    expression: "!(G6 && G8)"
+    justification: "Grants 6 and 8 are never active together."
+  - id: P45
+    kind: invariant
+    expression: "!(G7 && G8)"
+    justification: "Grants 7 and 8 are never active together."
+  - id: P46
+    kind: invariant
+    expression: "!G9 || Req9"
+    justification: "Grant 9 implies request 9."
+  - id: P47
+    kind: invariant
+    expression: "!(G0 && G9)"
+    justification: "Grants 0 and 9 are never active together."
+  - id: P48
+    kind: invariant
+    expression: "!(G1 && G9)"
+    justification: "Grants 1 and 9 are never active together."
+  - id: P49
+    kind: invariant
+    expression: "!(G2 && G9)"
+    justification: "Grants 2 and 9 are never active together."
+  - id: P50
+    kind: invariant
+    expression: "!(G3 && G9)"
+    justification: "Grants 3 and 9 are never active together."
+  - id: P51
+    kind: invariant
+    expression: "!(G4 && G9)"
+    justification: "Grants 4 and 9 are never active together."
+  - id: P52
+    kind: invariant
+    expression: "!(G5 && G9)"
+    justification: "Grants 5 and 9 are never active together."
+  - id: P53
+    kind: invariant
+    expression: "!(G6 && G9)"
+    justification: "Grants 6 and 9 are never active together."
+  - id: P54
+    kind: invariant
+    expression: "!(G7 && G9)"
+    justification: "Grants 7 and 9 are never active together."
+  - id: P55
+    kind: invariant
+    expression: "!(G8 && G9)"
+    justification: "Grants 8 and 9 are never active together."
+  - id: P56
+    kind: invariant
+    expression: "!G10 || Req10"
+    justification: "Grant 10 implies request 10."
+  - id: P57
+    kind: invariant
+    expression: "!(G0 && G10)"
+    justification: "Grants 0 and 10 are never active together."
+  - id: P58
+    kind: invariant
+    expression: "!(G1 && G10)"
+    justification: "Grants 1 and 10 are never active together."
+  - id: P59
+    kind: invariant
+    expression: "!(G2 && G10)"
+    justification: "Grants 2 and 10 are never active together."
+  - id: P60
+    kind: invariant
+    expression: "!(G3 && G10)"
+    justification: "Grants 3 and 10 are never active together."
+  - id: P61
+    kind: invariant
+    expression: "!(G4 && G10)"
+    justification: "Grants 4 and 10 are never active together."
+  - id: P62
+    kind: invariant
+    expression: "!(G5 && G10)"
+    justification: "Grants 5 and 10 are never active together."
+  - id: P63
+    kind: invariant
+    expression: "!(G6 && G10)"
+    justification: "Grants 6 and 10 are never active together."
+  - id: P64
+    kind: invariant
+    expression: "!(G7 && G10)"
+    justification: "Grants 7 and 10 are never active together."
+  - id: P65
+    kind: invariant
+    expression: "!(G8 && G10)"
+    justification: "Grants 8 and 10 are never active together."
+  - id: P66
+    kind: invariant
+    expression: "!(G9 && G10)"
+    justification: "Grants 9 and 10 are never active together."
+  - id: P67
+    kind: invariant
+    expression: "!G11 || Req11"
+    justification: "Grant 11 implies request 11."
+  - id: P68
+    kind: invariant
+    expression: "!(G0 && G11)"
+    justification: "Grants 0 and 11 are never active together."
+  - id: P69
+    kind: invariant
+    expression: "!(G1 && G11)"
+    justification: "Grants 1 and 11 are never active together."
+  - id: P70
+    kind: invariant
+    expression: "!(G2 && G11)"
+    justification: "Grants 2 and 11 are never active together."
+  - id: P71
+    kind: invariant
+    expression: "!(G3 && G11)"
+    justification: "Grants 3 and 11 are never active together."
+  - id: P72
+    kind: invariant
+    expression: "!(G4 && G11)"
+    justification: "Grants 4 and 11 are never active together."
+  - id: P73
+    kind: invariant
+    expression: "!(G5 && G11)"
+    justification: "Grants 5 and 11 are never active together."
+  - id: P74
+    kind: invariant
+    expression: "!(G6 && G11)"
+    justification: "Grants 6 and 11 are never active together."
+  - id: P75
+    kind: invariant
+    expression: "!(G7 && G11)"
+    justification: "Grants 7 and 11 are never active together."
+  - id: P76
+    kind: invariant
+    expression: "!(G8 && G11)"
+    justification: "Grants 8 and 11 are never active together."
+  - id: P77
+    kind: invariant
+    expression: "!(G9 && G11)"
+    justification: "Grants 9 and 11 are never active together."
+  - id: P78
+    kind: invariant
+    expression: "!(G10 && G11)"
+    justification: "Grants 10 and 11 are never active together."
+  - id: P79
+    kind: invariant
+    expression: "!G12 || Req12"
+    justification: "Grant 12 implies request 12."
+  - id: P80
+    kind: invariant
+    expression: "!(G0 && G12)"
+    justification: "Grants 0 and 12 are never active together."
+  - id: P81
+    kind: invariant
+    expression: "!(G1 && G12)"
+    justification: "Grants 1 and 12 are never active together."
+  - id: P82
+    kind: invariant
+    expression: "!(G2 && G12)"
+    justification: "Grants 2 and 12 are never active together."
+  - id: P83
+    kind: invariant
+    expression: "!(G3 && G12)"
+    justification: "Grants 3 and 12 are never active together."
+  - id: P84
+    kind: invariant
+    expression: "!(G4 && G12)"
+    justification: "Grants 4 and 12 are never active together."
+  - id: P85
+    kind: invariant
+    expression: "!(G5 && G12)"
+    justification: "Grants 5 and 12 are never active together."
+  - id: P86
+    kind: invariant
+    expression: "!(G6 && G12)"
+    justification: "Grants 6 and 12 are never active together."
+  - id: P87
+    kind: invariant
+    expression: "!(G7 && G12)"
+    justification: "Grants 7 and 12 are never active together."
+  - id: P88
+    kind: invariant
+    expression: "!(G8 && G12)"
+    justification: "Grants 8 and 12 are never active together."
+  - id: P89
+    kind: invariant
+    expression: "!(G9 && G12)"
+    justification: "Grants 9 and 12 are never active together."
+  - id: P90
+    kind: invariant
+    expression: "!(G10 && G12)"
+    justification: "Grants 10 and 12 are never active together."
+  - id: P91
+    kind: invariant
+    expression: "!(G11 && G12)"
+    justification: "Grants 11 and 12 are never active together."
+  - id: P92
+    kind: invariant
+    expression: "!G13 || Req13"
+    justification: "Grant 13 implies request 13."
+  - id: P93
+    kind: invariant
+    expression: "!(G0 && G13)"
+    justification: "Grants 0 and 13 are never active together."
+  - id: P94
+    kind: invariant
+    expression: "!(G1 && G13)"
+    justification: "Grants 1 and 13 are never active together."
+  - id: P95
+    kind: invariant
+    expression: "!(G2 && G13)"
+    justification: "Grants 2 and 13 are never active together."
+  - id: P96
+    kind: invariant
+    expression: "!(G3 && G13)"
+    justification: "Grants 3 and 13 are never active together."
+  - id: P97
+    kind: invariant
+    expression: "!(G4 && G13)"
+    justification: "Grants 4 and 13 are never active together."
+  - id: P98
+    kind: invariant
+    expression: "!(G5 && G13)"
+    justification: "Grants 5 and 13 are never active together."
+  - id: P99
+    kind: invariant
+    expression: "!(G6 && G13)"
+    justification: "Grants 6 and 13 are never active together."
+  - id: P100
+    kind: invariant
+    expression: "!(G7 && G13)"
+    justification: "Grants 7 and 13 are never active together."
+  - id: P101
+    kind: invariant
+    expression: "!(G8 && G13)"
+    justification: "Grants 8 and 13 are never active together."
+  - id: P102
+    kind: invariant
+    expression: "!(G9 && G13)"
+    justification: "Grants 9 and 13 are never active together."
+  - id: P103
+    kind: invariant
+    expression: "!(G10 && G13)"
+    justification: "Grants 10 and 13 are never active together."
+  - id: P104
+    kind: invariant
+    expression: "!(G11 && G13)"
+    justification: "Grants 11 and 13 are never active together."
+  - id: P105
+    kind: invariant
+    expression: "!(G12 && G13)"
+    justification: "Grants 12 and 13 are never active together."
+  - id: P106
+    kind: invariant
+    expression: "!G14 || Req14"
+    justification: "Grant 14 implies request 14."
+  - id: P107
+    kind: invariant
+    expression: "!(G0 && G14)"
+    justification: "Grants 0 and 14 are never active together."
+  - id: P108
+    kind: invariant
+    expression: "!(G1 && G14)"
+    justification: "Grants 1 and 14 are never active together."
+  - id: P109
+    kind: invariant
+    expression: "!(G2 && G14)"
+    justification: "Grants 2 and 14 are never active together."
+  - id: P110
+    kind: invariant
+    expression: "!(G3 && G14)"
+    justification: "Grants 3 and 14 are never active together."
+  - id: P111
+    kind: invariant
+    expression: "!(G4 && G14)"
+    justification: "Grants 4 and 14 are never active together."
+  - id: P112
+    kind: invariant
+    expression: "!(G5 && G14)"
+    justification: "Grants 5 and 14 are never active together."
+  - id: P113
+    kind: invariant
+    expression: "!(G6 && G14)"
+    justification: "Grants 6 and 14 are never active together."
+  - id: P114
+    kind: invariant
+    expression: "!(G7 && G14)"
+    justification: "Grants 7 and 14 are never active together."
+  - id: P115
+    kind: invariant
+    expression: "!(G8 && G14)"
+    justification: "Grants 8 and 14 are never active together."
+  - id: P116
+    kind: invariant
+    expression: "!(G9 && G14)"
+    justification: "Grants 9 and 14 are never active together."
+  - id: P117
+    kind: invariant
+    expression: "!(G10 && G14)"
+    justification: "Grants 10 and 14 are never active together."
+  - id: P118
+    kind: invariant
+    expression: "!(G11 && G14)"
+    justification: "Grants 11 and 14 are never active together."
+  - id: P119
+    kind: invariant
+    expression: "!(G12 && G14)"
+    justification: "Grants 12 and 14 are never active together."
+  - id: P120
+    kind: invariant
+    expression: "!(G13 && G14)"
+    justification: "Grants 13 and 14 are never active together."
+  - id: P121
+    kind: invariant
+    expression: "!G15 || Req15"
+    justification: "Grant 15 implies request 15."
+  - id: P122
+    kind: invariant
+    expression: "!(G0 && G15)"
+    justification: "Grants 0 and 15 are never active together."
+  - id: P123
+    kind: invariant
+    expression: "!(G1 && G15)"
+    justification: "Grants 1 and 15 are never active together."
+  - id: P124
+    kind: invariant
+    expression: "!(G2 && G15)"
+    justification: "Grants 2 and 15 are never active together."
+  - id: P125
+    kind: invariant
+    expression: "!(G3 && G15)"
+    justification: "Grants 3 and 15 are never active together."
+  - id: P126
+    kind: invariant
+    expression: "!(G4 && G15)"
+    justification: "Grants 4 and 15 are never active together."
+  - id: P127
+    kind: invariant
+    expression: "!(G5 && G15)"
+    justification: "Grants 5 and 15 are never active together."
+  - id: P128
+    kind: invariant
+    expression: "!(G6 && G15)"
+    justification: "Grants 6 and 15 are never active together."
+  - id: P129
+    kind: invariant
+    expression: "!(G7 && G15)"
+    justification: "Grants 7 and 15 are never active together."
+  - id: P130
+    kind: invariant
+    expression: "!(G8 && G15)"
+    justification: "Grants 8 and 15 are never active together."
+  - id: P131
+    kind: invariant
+    expression: "!(G9 && G15)"
+    justification: "Grants 9 and 15 are never active together."
+  - id: P132
+    kind: invariant
+    expression: "!(G10 && G15)"
+    justification: "Grants 10 and 15 are never active together."
+  - id: P133
+    kind: invariant
+    expression: "!(G11 && G15)"
+    justification: "Grants 11 and 15 are never active together."
+  - id: P134
+    kind: invariant
+    expression: "!(G12 && G15)"
+    justification: "Grants 12 and 15 are never active together."
+  - id: P135
+    kind: invariant
+    expression: "!(G13 && G15)"
+    justification: "Grants 13 and 15 are never active together."
+  - id: P136
+    kind: invariant
+    expression: "!(G14 && G15)"
+    justification: "Grants 14 and 15 are never active together."

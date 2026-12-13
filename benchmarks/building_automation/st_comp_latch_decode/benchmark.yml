@@ -1,0 +1,46 @@
+format_version: '0.1'
+id: st_comp_latch_decode
+name: shift register, latch and decoder (188 lines)
+domain: building_automation
+language: ST
+source:
+  origin: authored
+  reference: Composed for this suite from unmodified OSCAT BASIC 3.36 blocks SHR_4E, LTCH_4, DEC_4 (st_oscat_* benchmarks); the wrapper is ours
+  license: OSCAT License Agreement (2013) for the blocks; CC-BY-4.0 for the wrapper
+properties_file: props.yaml
+safety_intent: A shift register feeds a latch, a decoder selects one latched channel, and Reset clears every output.
+validation_status: candidate
+semantics:
+  scan_order: sequential statement order
+  retained_state: block memory (edge, latch and register state) carries over between scans
+  timer_counter_model: standard IEC TON, TOF and R_TRIG blocks; time inputs are fixed at T#2s in the wrapper
+  verdict_scope: holds under the stated scan order
+variants:
+- file: latch_decode.st
+  expected_verdict: true
+  verdict_basis:
+    method: expert
+    confirmed_by:
+    - plcverif-nusmv
+- file: latch_decode_bomb.st
+  expected_verdict: false
+  violated_properties:
+  - P1
+  - P5
+  verdict_basis:
+    method: fault-injection
+    base_variant: latch_decode.st
+    seeded_defect: 'Reset is not wired to the latch: the latch input RST is FALSE instead of RST.'
+    confirmed_by:
+    - plcverif-nusmv
+    witness: 'Latch a 1 with L=1 and no reset, then RST=1: the latch keeps its value, so Q0..Q3 and Y_i stay set while RST is high. PLCverif (NuSMV backend) violates exactly P1, P5 and holds the other properties.
+      The ESBMC C route (MatIEC) times out at 300 s with 4 scans.'
+features:
+- function_block
+- composed
+difficulty: medium
+tags:
+- scale
+- composed
+- authored
+- oscat
