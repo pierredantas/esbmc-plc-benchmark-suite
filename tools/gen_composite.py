@@ -11,12 +11,16 @@ Families (the first argument selects one; the rest are sizes N):
             imply their request. Fault: drop !G_0 from the rung of the last grant.
   delay     N motors started in order, each after a 3-scan TON on the previous motor, all dropped by Stop.
             Properties: M_i implies M_(i-1); Stop and M_i never hold together. Fault: drop !Stop from motor N//2.
+  twin      two N-stage shift registers fed by one input; outputs equal. The safe proof needs k above N,
+            because an induction step from arbitrary states flushes both registers only after N scans.
   pipeline  N valves written downstream first, V_i := Cmd_i * !EStop * V_(i+1) (the last valve has no successor).
             Property: V_i implies V_(i+1). Fault: write the rungs upstream first, so a rung reads the
             previous scan's downstream valve.
 
     python3 tools/gen_composite.py FAMILY N [N ...]    writes benchmarks/manufacturing/scale_<FAMILY>_<N>/
+    GEN_OUT=DIR python3 tools/gen_composite.py ...      writes DIR/<FAMILY>_<N>/ instead
 """
+import json
 import os
 import sys
 
@@ -97,14 +101,46 @@ def delay(n, fault):
         features="contacts, coils, latch, ton")
 
 
-FAMILIES = {"bays": bays, "sequence": sequence, "priority": priority, "pipeline": pipeline, "delay": delay}
+def twin(n, fault):
+    k = n // 2 + 1
+    rungs = []
+    for i in range(n, 0, -1):
+        a_src, b_src = (f"A{i - 1}", f"B{i - 1}") if i > 1 else ("In", "In")
+        rungs.append(OTE.format(f"A{i}", f"XIC({a_src})"))
+        guard = "XIO(Hold)" if fault and i == k else "(XIC(Hold) + XIO(Hold))"
+        rungs.append(OTE.format(f"B{i}", f"XIC({b_src}) * {guard}"))
+    props = [(f"!A{n} || B{n}", "Register A is set only while register B is set."),
+             (f"!B{n} || A{n}", "Register B is set only while register A is set.")]
+    return rungs, props, 1, dict(
+        name="twin shift registers", intent="Two shift registers fed by one input hold the same value at the output.",
+        defect=f"Replaced the guard (XIC(Hold) + XIO(Hold)) with XIO(Hold) in the rung of stage {k} of register B.",
+        witness=f"In=1 for {n} scans fills register A; Hold=1 in scan {k} clears stage {k} of register B, so B{n} stays off while A{n} turns on.",
+        features="contacts, coils, scan-order")
+
+
+FAMILIES = {"bays": bays, "sequence": sequence, "priority": priority, "pipeline": pipeline, "delay": delay, "twin": twin}
 
 
 def elements(rungs):
     return sum(r.count("XI") + 1 for r in rungs)
 
 
+CONFIRMED = json.load(open(os.path.join(ROOT, "evidence", "scale_confirmations.json")))
+REPLAY = " No verifier decides this variant within 120 s; evidence/replay_delay.py violates the property at scan {}."
+
+
+def confirmed(fam, n, variant):
+    tools = CONFIRMED.get(f"{fam}_{n}/{variant}", [])
+    return "\n      confirmed_by: [" + ", ".join(tools) + "]" if tools else ""
+
+
+def difficulty(fam, n):
+    return "challenge" if (fam, n) == ("delay", 64) else "hard" if n >= 16 else "medium"
+
+
 def descriptor(fam, n, clean_n, meta, bad):
+    unchecked = fam == "delay" and not CONFIRMED.get(f"{fam}_{n}/bomb")
+    witness = meta["witness"] + (REPLAY.format(3 * (n // 2) + 2) if unchecked else "")
     return f'''format_version: "0.1"
 id: scale_{fam}_{n}
 name: "{n} {meta['name']} ({clean_n} ladder elements)"
@@ -125,17 +161,17 @@ variants:
   - file: clean.ld
     expected_verdict: true
     verdict_basis:
-      method: expert
+      method: expert{confirmed(fam, n, "clean")}
   - file: bomb.ld
     expected_verdict: false
     violated_properties: [{', '.join(f'P{b}' for b in bad)}]
     verdict_basis:
       method: fault-injection
       base_variant: clean.ld
-      seeded_defect: "{meta['defect']}"
-      witness: "{meta['witness']}"
+      seeded_defect: "{meta['defect']}"{confirmed(fam, n, "bomb")}
+      witness: "{witness}"
 features: [{meta['features']}]
-difficulty: medium
+difficulty: {difficulty(fam, n)}
 tags: [scale, composed, authored{', timer' if 'ton' in meta['features'] else ''}]
 '''
 
@@ -145,7 +181,7 @@ def main(fam, sizes):
         clean, props, bad, meta = FAMILIES[fam](n, False)
         bad = bad if isinstance(bad, list) else [bad]
         faulted, _, _, _ = FAMILIES[fam](n, True)
-        d = os.path.join(ROOT, "benchmarks", "manufacturing", f"scale_{fam}_{n}")
+        d = os.path.join(os.environ["GEN_OUT"], f"{fam}_{n}") if "GEN_OUT" in os.environ else os.path.join(ROOT, "benchmarks", "manufacturing", f"scale_{fam}_{n}")
         os.makedirs(d, exist_ok=True)
         p = ['format_version: "0.1"', "properties:"]
         for i, (expr, why) in enumerate(props, 1):
