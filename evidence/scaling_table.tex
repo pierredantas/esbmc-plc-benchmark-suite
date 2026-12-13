@@ -1,0 +1,72 @@
+\begin{longtable}{llrlllll}
+\caption{Per-task results of the scaling series. Each cell gives the verdict and the time in seconds. \texttt{wrong} marks a verdict that differs from the expected one. The limit is 120\,s for the model-checking phase; PLCverif times include model loading.}\label{tab:scaling-tasks}\\
+\toprule
+Family & Variant & $N$ & Elements & ESBMC ladder & ESBMC C route & NuSMV & PLCverif\\
+\midrule\endfirsthead
+\toprule
+Family & Variant & $N$ & Elements & ESBMC ladder & ESBMC C route & NuSMV & PLCverif\\
+\midrule\endhead
+bays & bomb & 4 & 27 & VIOLATION, 0.1 & VIOLATION, 1.5 & VIOLATION, 0.1 & VIOLATION, 2.8\\
+bays & clean & 4 & 28 & SAFE, 0.1 & SAFE, 4.2 & SAFE, 0.0 & SAFE, 1.7\\
+bays & bomb & 8 & 55 & VIOLATION, 0.1 & VIOLATION, 1.9 & VIOLATION, 0.0 & VIOLATION, 7.7\\
+bays & clean & 8 & 56 & SAFE, 0.1 & SAFE, 33.0 & SAFE, 0.0 & SAFE, 2.0\\
+bays & bomb & 16 & 111 & VIOLATION, 0.1 & VIOLATION, 2.1 & VIOLATION, 0.1 & VIOLATION, 3.2\\
+bays & clean & 16 & 112 & SAFE, 0.1 & timeout & SAFE, 0.0 & SAFE, 2.6\\
+bays & bomb & 32 & 223 & VIOLATION, 0.1 & VIOLATION, 3.8 & VIOLATION, 0.0 & VIOLATION, 11.6\\
+bays & clean & 32 & 224 & SAFE, 0.1 & timeout & SAFE, 0.1 & SAFE, 5.3\\
+bays & bomb & 64 & 447 & VIOLATION, 0.1 & VIOLATION, 12.6 & VIOLATION, 0.2 & unknown\\
+bays & clean & 64 & 448 & SAFE, 0.2 & timeout & SAFE, 0.2 & SAFE, 21.6\\
+priority & bomb & 4 & 13 & VIOLATION, 0.1 & VIOLATION, 2.1 & VIOLATION, 0.0 & VIOLATION, 6.8\\
+priority & clean & 4 & 14 & SAFE, 0.1 & SAFE, 3.1 & SAFE, 0.0 & SAFE, 90.8\\
+priority & bomb & 8 & 43 & VIOLATION, 0.1 & VIOLATION, 2.4 & VIOLATION, 0.0 & VIOLATION, 162.8\\
+priority & clean & 8 & 44 & SAFE, 0.1 & SAFE, 9.7 & SAFE, 0.0 & SAFE, 165.8\\
+priority & bomb & 16 & 151 & VIOLATION, 0.1 & VIOLATION, 1.8 & VIOLATION, 0.0 & VIOLATION, 6.0\\
+priority & clean & 16 & 152 & SAFE, 0.1 & timeout & SAFE, 0.0 & SAFE, 4.9\\
+priority & bomb & 32 & 559 & VIOLATION, 0.1 & VIOLATION, 5.6 & VIOLATION, 0.0 & unknown\\
+priority & clean & 32 & 560 & SAFE, 0.4 & timeout & SAFE, 0.0 & unknown\\
+priority & bomb & 64 & 2143 & VIOLATION, 1.0 & VIOLATION, 59.0 & VIOLATION, 0.3 & unknown\\
+priority & clean & 64 & 2144 & SAFE, 11.7 & timeout & SAFE, 0.3 & unknown\\
+pipeline & bomb & 4 & 15 & VIOLATION, 0.0 & VIOLATION, 1.2 & VIOLATION, 0.0 & VIOLATION, 4.3\\
+pipeline & clean & 4 & 15 & SAFE, 0.1 & SAFE, 2.1 & SAFE, 0.0 & SAFE, 5.2\\
+pipeline & bomb & 8 & 31 & VIOLATION, 0.0 & VIOLATION, 1.4 & VIOLATION, 0.0 & VIOLATION, 2.6\\
+pipeline & clean & 8 & 31 & SAFE, 0.1 & SAFE, 6.7 & SAFE, 0.0 & SAFE, 4.1\\
+pipeline & bomb & 16 & 63 & VIOLATION, 0.1 & VIOLATION, 1.9 & VIOLATION, 1.2 & VIOLATION, 58.5\\
+pipeline & clean & 16 & 63 & SAFE, 0.1 & timeout & SAFE, 0.0 & SAFE, 102.5\\
+pipeline & bomb & 32 & 127 & VIOLATION, 0.1 & VIOLATION, 2.2 & timeout & VIOLATION, 8.1\\
+pipeline & clean & 32 & 127 & SAFE, 0.1 & timeout & SAFE, 0.0 & SAFE, 15.5\\
+pipeline & bomb & 64 & 255 & VIOLATION, 0.1 & VIOLATION, 3.3 & timeout & VIOLATION, 6.8\\
+pipeline & clean & 64 & 255 & SAFE, 0.1 & timeout & SAFE, 0.0 & SAFE, 5.8\\
+sequence & bomb & 4 & 18 & VIOLATION, 0.1 & VIOLATION, 2.1 & VIOLATION, 0.0 & VIOLATION, 9.3\\
+sequence & clean & 4 & 19 & unknown & SAFE, 3.2 & SAFE, 0.1 & SAFE, 9.6\\
+sequence & bomb & 8 & 38 & VIOLATION, 0.2 & VIOLATION, 2.3 & VIOLATION, 0.0 & VIOLATION, 2.7\\
+sequence & clean & 8 & 39 & unknown & SAFE, 10.6 & SAFE, 0.0 & SAFE, 2.9\\
+sequence & bomb & 16 & 78 & VIOLATION, 0.1 & VIOLATION, 2.4 & VIOLATION, 0.0 & VIOLATION, 111.9\\
+sequence & clean & 16 & 79 & unknown & timeout & SAFE, 0.0 & SAFE, 157.3\\
+sequence & bomb & 32 & 158 & VIOLATION, 0.1 & VIOLATION, 3.6 & timeout & VIOLATION, 12.6\\
+sequence & clean & 32 & 159 & unknown & timeout & SAFE, 0.1 & SAFE, 25.1\\
+sequence & bomb & 64 & 318 & VIOLATION, 0.2 & VIOLATION, 10.4 & timeout & VIOLATION, 26.3\\
+sequence & clean & 64 & 319 & timeout & timeout & timeout & SAFE, 15.9\\
+delay & bomb & 4 & 21 & VIOLATION, 0.1 & timeout & VIOLATION, 0.0 & unknown\\
+delay & clean & 4 & 22 & unknown & timeout & SAFE, 0.0 & SAFE, 26.9\\
+delay & bomb & 8 & 45 & VIOLATION, 0.6 & timeout & VIOLATION, 0.0 & unknown\\
+delay & clean & 8 & 46 & unknown & timeout & SAFE, 0.0 & unknown\\
+delay & bomb & 16 & 93 & VIOLATION, 10.2 & timeout & VIOLATION, 0.0 & unknown\\
+delay & clean & 16 & 94 & timeout & timeout & SAFE, 0.0 & unknown\\
+delay & bomb & 32 & 189 & timeout & timeout & VIOLATION, 1.3 & unknown\\
+delay & clean & 32 & 190 & timeout & timeout & SAFE, 0.1 & unknown\\
+delay & bomb & 64 & 381 & timeout & timeout & timeout & unknown\\
+delay & clean & 64 & 382 & timeout & timeout & SAFE, 0.7 & unknown\\
+twin & bomb & 2 & 11 & VIOLATION, 0.1 & VIOLATION, 2.0 & VIOLATION, 0.0 & VIOLATION, 2.1\\
+twin & clean & 2 & 12 & unknown & SAFE, 2.9 & SAFE, 0.0 & SAFE, 3.2\\
+twin & bomb & 4 & 23 & VIOLATION, 0.1 & VIOLATION, 2.3 & VIOLATION, 0.0 & VIOLATION, 2.4\\
+twin & clean & 4 & 24 & timeout & SAFE, 3.6 & SAFE, 0.1 & SAFE, 3.5\\
+twin & bomb & 8 & 47 & VIOLATION, 0.3 & wrong SAFE, 2.4 & VIOLATION, 0.0 & VIOLATION, 3.2\\
+twin & clean & 8 & 48 & timeout & SAFE, 11.9 & SAFE, 0.1 & SAFE, 3.3\\
+twin & bomb & 16 & 95 & VIOLATION, 0.7 & wrong SAFE, 2.9 & VIOLATION, 0.4 & VIOLATION, 3.9\\
+twin & clean & 16 & 96 & timeout & timeout & SAFE, 0.2 & SAFE, 3.6\\
+twin & bomb & 32 & 191 & VIOLATION, 2.1 & wrong SAFE, 2.9 & timeout & VIOLATION, 5.5\\
+twin & clean & 32 & 192 & timeout & timeout & timeout & SAFE, 2.9\\
+twin & bomb & 64 & 383 & VIOLATION, 21.4 & wrong SAFE, 7.6 & timeout & VIOLATION, 26.9\\
+twin & clean & 64 & 384 & timeout & timeout & timeout & SAFE, 4.9\\
+\bottomrule
+\end{longtable}
