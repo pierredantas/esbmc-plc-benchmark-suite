@@ -1,0 +1,283 @@
+{
+ "benchmarks": 169,
+ "variants": 265,
+ "accounting": [
+  [
+   "Suite",
+   169,
+   265
+  ],
+  [
+   "Route-agreed",
+   56,
+   88
+  ],
+  [
+   "Attempted by ESBMC (ladder route)",
+   null,
+   173
+  ],
+  [
+   "Conclusive and agrees, ESBMC 8.4",
+   null,
+   107
+  ],
+  [
+   "Conclusive and agrees, ESBMC 8.6",
+   null,
+   136
+  ],
+  [
+   "Confirmed by NuSMV, PLCverif, or the C route",
+   null,
+   237
+  ],
+  [
+   "Confirmed by NuSMV or PLCverif",
+   null,
+   214
+  ]
+ ],
+ "funnel": {
+  "8.4": {
+   "variants": 265,
+   "not_attempted": 92,
+   "attempted": 173,
+   "gate_failed": 19,
+   "gate_passed": 154,
+   "unknown": 12,
+   "disagrees": 26,
+   "h1": 9,
+   "agrees": 107,
+   "also_nusmv": 82,
+   "also_either": 95
+  },
+  "8.6": {
+   "variants": 265,
+   "not_attempted": 92,
+   "attempted": 173,
+   "gate_failed": 17,
+   "gate_passed": 156,
+   "unknown": 13,
+   "disagrees": 0,
+   "h1": 7,
+   "agrees": 136,
+   "also_nusmv": 104,
+   "also_either": 126
+  }
+ },
+ "levels": [
+  [
+   "E1",
+   [
+    12,
+    74,
+    0
+   ],
+   86
+  ],
+  [
+   "E2",
+   [
+    0,
+    9,
+    0
+   ],
+   9
+  ],
+  [
+   "E3",
+   [
+    62,
+    0,
+    9
+   ],
+   71
+  ],
+  [
+   "E4",
+   [
+    73,
+    0,
+    12
+   ],
+   85
+  ],
+  [
+   "E5",
+   [
+    0,
+    9,
+    5
+   ],
+   14
+  ]
+ ],
+ "by_group": [
+  {
+   "label": "\\gls{ld} (graphical)",
+   "variants": 88,
+   "tried": 88,
+   "e84": 69,
+   "e86": 76,
+   "nusmv": 59,
+   "plcverif": 66,
+   "any": 76
+  },
+  {
+   "label": "\\gls{ld} (textual)",
+   "variants": 73,
+   "tried": 73,
+   "e84": 38,
+   "e86": 60,
+   "nusmv": 54,
+   "plcverif": 46,
+   "any": 72
+  },
+  {
+   "label": "\\gls{st}",
+   "variants": 89,
+   "tried": 0,
+   "e84": 0,
+   "e86": 0,
+   "nusmv": 0,
+   "plcverif": 76,
+   "any": 79
+  },
+  {
+   "label": "\\gls{fbd}",
+   "variants": 7,
+   "tried": 7,
+   "e84": 0,
+   "e86": 0,
+   "nusmv": 0,
+   "plcverif": 0,
+   "any": 7
+  },
+  {
+   "label": "\\gls{sfc}",
+   "variants": 5,
+   "tried": 5,
+   "e84": 0,
+   "e86": 0,
+   "nusmv": 0,
+   "plcverif": 0,
+   "any": 0
+  },
+  {
+   "label": "\\gls{il}",
+   "variants": 3,
+   "tried": 0,
+   "e84": 0,
+   "e86": 0,
+   "nusmv": 0,
+   "plcverif": 0,
+   "any": 3
+  },
+  {
+   "label": "Third-party",
+   "variants": 62,
+   "tried": 23,
+   "e84": 11,
+   "e86": 9,
+   "nusmv": 2,
+   "plcverif": 27,
+   "any": 40
+  },
+  {
+   "label": "Authored micro",
+   "variants": 27,
+   "tried": 27,
+   "e84": 15,
+   "e86": 27,
+   "nusmv": 12,
+   "plcverif": 27,
+   "any": 27
+  },
+  {
+   "label": "Authored domain",
+   "variants": 122,
+   "tried": 75,
+   "e84": 58,
+   "e86": 65,
+   "nusmv": 57,
+   "plcverif": 107,
+   "any": 117
+  },
+  {
+   "label": "Authored composed",
+   "variants": 54,
+   "tried": 48,
+   "e84": 23,
+   "e86": 35,
+   "nusmv": 42,
+   "plcverif": 27,
+   "any": 53
+  },
+  {
+   "label": "Route-agreed benchmarks",
+   "variants": 88,
+   "tried": 88,
+   "e84": 72,
+   "e86": 88,
+   "nusmv": 71,
+   "plcverif": 86,
+   "any": 88
+  },
+  {
+   "label": "Candidate benchmarks",
+   "variants": 177,
+   "tried": 85,
+   "e84": 35,
+   "e86": 48,
+   "nusmv": 42,
+   "plcverif": 102,
+   "any": 149
+  },
+  {
+   "label": "All variants",
+   "variants": 265,
+   "tried": 173,
+   "e84": 107,
+   "e86": 136,
+   "nusmv": 113,
+   "plcverif": 188,
+   "any": 237
+  }
+ ],
+ "verdicts": {
+  "SAFE": 170,
+  "VIOLATION": 95
+ },
+ "property_files": 169,
+ "properties": 3222,
+ "kinds": {
+  "invariant": 3168,
+  "mutual_exclusion": 19,
+  "reachability": 21,
+  "termination": 14
+ },
+ "methods": [
+  [
+   "Expert / by-construction",
+   "property holds (or fails) by design",
+   147,
+   47,
+   100
+  ],
+  [
+   "Fault injection",
+   "mutant of a safe base with a documented defect",
+   92,
+   32,
+   60
+  ],
+  [
+   "Cross-tool consensus",
+   "$\\geq$2 tools agree, plus manual audit",
+   26,
+   9,
+   17
+  ]
+ ]
+}

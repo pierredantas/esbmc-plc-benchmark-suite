@@ -1,0 +1,107 @@
+% accounting
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Stage} & \textbf{Benchmarks} & \textbf{Variants}\\
+\midrule
+Suite & 169 & 265\\
+\quad Route-agreed & 56 & 88\\
+\quad Attempted by ESBMC (ladder route) & -- & 173\\
+\quad Conclusive and agrees, ESBMC 8.4 & -- & 107\\
+\quad Conclusive and agrees, ESBMC 8.6 & -- & 136\\
+\quad Confirmed by NuSMV, PLCverif, or the C route & -- & 237\\
+\quad Confirmed by NuSMV or PLCverif & -- & 214\\
+\bottomrule
+\end{tabular}
+
+% funnel
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Route-agreed (88)}} & \multicolumn{2}{c}{\textbf{All variants (265)}} & \multicolumn{2}{c}{\textbf{Independent (214)}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+ & \textbf{8.4.0} & \textbf{8.6.0} & \textbf{8.4.0} & \textbf{8.6.0} & \textbf{8.4.0} & \textbf{8.6.0}\\
+\midrule
+Variants & 88 & 88 & 265 & 265 & 214 & 214\\
+Not attempted (\gls{st}, \gls{il}) & 0 & 0 & 92 & 92 & 76 & 76\\
+Attempted & 88 & 88 & 173 & 173 & 138 & 138\\
+\quad Rejected or gate failed & 5 & 0 & 19 & 17 & 5 & 0\\
+\quad Gate passed & 83 & 88 & 154 & 156 & 133 & 138\\
+\qquad \textsc{unknown} & 5 & 0 & 12 & 13 & 12 & 12\\
+\qquad Conclusive, disagrees & 6 & 0 & 26 & 0 & 26 & 0\\
+\qquad Conclusive, \textsc{safe} under H1 & 0 & 0 & 9 & 7 & 0 & 0\\
+\qquad \textbf{Conclusive, agrees} & 72 & 88 & 107 & 136 & 95 & 126\\
+\quad \; also by NuSMV & 62 & 71 & 82 & 104 & -- & --\\
+\quad \; also by PLCverif or NuSMV & 71 & 86 & 95 & 126 & -- & --\\
+\bottomrule
+\end{tabular}
+
+% evidence levels
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Level} & \textbf{Expert} & \textbf{Fault injection} & \textbf{Consensus} & \textbf{All}\\
+\midrule
+E1 & 12 & 74 & 0 & 86\\
+E2 & 0 & 9 & 0 & 9\\
+E3 & 62 & 0 & 9 & 71\\
+E4 & 73 & 0 & 12 & 85\\
+E5 & 0 & 9 & 5 & 14\\
+\midrule
+\textbf{All} & \textbf{147} & \textbf{92} & \textbf{26} & \textbf{265}\\
+\bottomrule
+\end{tabular}
+
+% tool rates
+\begin{tabular}{@{}lrllll@{}}
+\toprule
+\textbf{Subset} & \textbf{Var.} & \textbf{ESBMC 8.4} & \textbf{ESBMC 8.6} & \textbf{NuSMV} & \textbf{PLCverif}\\
+\midrule
+Route-agreed & 88 & 72/88 (82\%) & 88/88 (100\%) & 71/71 (100\%) & 86/86 (100\%)\\
+Candidate & 177 & 35/85 (41\%) & 48/85 (56\%) & 42/42 (100\%) & 102/102 (100\%)\\
+\midrule
+\textbf{All variants} & \textbf{265} & \textbf{107/173 (62\%)} & \textbf{136/173 (79\%)} & \textbf{113/113 (100\%)} & \textbf{188/188 (100\%)}\\
+\bottomrule
+\end{tabular}
+
+% by group
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\textbf{Group} & \textbf{Var.} & \textbf{Tried} & \textbf{8.4} & \textbf{8.6} & \textbf{NuSMV} & \textbf{PLCverif} & \textbf{Any}\\
+\midrule
+\gls{ld} (graphical) & 88 & 88 & 69 & 76 & 59 & 66 & 76\\
+\gls{ld} (textual) & 73 & 73 & 38 & 60 & 54 & 46 & 72\\
+\gls{st} & 89 & 0 & 0 & 0 & 0 & 76 & 79\\
+\gls{fbd} & 7 & 7 & 0 & 0 & 0 & 0 & 7\\
+\gls{sfc} & 5 & 5 & 0 & 0 & 0 & 0 & 0\\
+\gls{il} & 3 & 0 & 0 & 0 & 0 & 0 & 3\\
+\midrule
+Third-party & 62 & 23 & 11 & 9 & 2 & 27 & 40\\
+Authored micro & 27 & 27 & 15 & 27 & 12 & 27 & 27\\
+Authored domain & 122 & 75 & 58 & 65 & 57 & 107 & 117\\
+Authored composed & 54 & 48 & 23 & 35 & 42 & 27 & 53\\
+\midrule
+Route-agreed benchmarks & 88 & 88 & 72 & 88 & 71 & 86 & 88\\
+Candidate benchmarks & 177 & 85 & 35 & 48 & 42 & 102 & 149\\
+\midrule
+\textbf{All variants} & \textbf{265} & \textbf{173} & \textbf{107} & \textbf{136} & \textbf{113} & \textbf{188} & \textbf{237}\\
+\bottomrule
+\end{tabular}
+
+% method
+\begin{tabular}{@{}lrrrp{34mm}@{}}
+\toprule
+\textbf{Method} & \textbf{All} & \textbf{Route-agreed} & \textbf{Candidate} & \textbf{Basis of the verdict}\\
+\midrule
+Expert / by-construction & 147 & 47 & 100 & property holds (or fails) by design\\
+Fault injection & 92 & 32 & 60 & mutant of a safe base with a documented defect\\
+Cross-tool consensus & 26 & 9 & 17 & $\geq$2 tools agree, plus manual audit\\
+\bottomrule
+\end{tabular}
+
+% evidence per class
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\textbf{Class} & \textbf{Var.} & \textbf{8.6} & \textbf{Both} & \textbf{Any 2nd} & \textbf{None} & \textbf{Bench.\ on both}\\
+\midrule
+Route-agreed & 88 & 88 & 88 & 88 & 0 & 56 of 56\\
+Candidate & 177 & 48 & 0 & 149 & 28 & 0 of 113\\
+\bottomrule
+\end{tabular}
