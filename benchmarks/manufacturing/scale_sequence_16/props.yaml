@@ -1,0 +1,62 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!S1 || S0"
+    justification: "Stage 1 is active only while stage 0 is active."
+  - id: P2
+    kind: invariant
+    expression: "!S2 || S1"
+    justification: "Stage 2 is active only while stage 1 is active."
+  - id: P3
+    kind: invariant
+    expression: "!S3 || S2"
+    justification: "Stage 3 is active only while stage 2 is active."
+  - id: P4
+    kind: invariant
+    expression: "!S4 || S3"
+    justification: "Stage 4 is active only while stage 3 is active."
+  - id: P5
+    kind: invariant
+    expression: "!S5 || S4"
+    justification: "Stage 5 is active only while stage 4 is active."
+  - id: P6
+    kind: invariant
+    expression: "!S6 || S5"
+    justification: "Stage 6 is active only while stage 5 is active."
+  - id: P7
+    kind: invariant
+    expression: "!S7 || S6"
+    justification: "Stage 7 is active only while stage 6 is active."
+  - id: P8
+    kind: invariant
+    expression: "!S8 || S7"
+    justification: "Stage 8 is active only while stage 7 is active."
+  - id: P9
+    kind: invariant
+    expression: "!S9 || S8"
+    justification: "Stage 9 is active only while stage 8 is active."
+  - id: P10
+    kind: invariant
+    expression: "!S10 || S9"
+    justification: "Stage 10 is active only while stage 9 is active."
+  - id: P11
+    kind: invariant
+    expression: "!S11 || S10"
+    justification: "Stage 11 is active only while stage 10 is active."
+  - id: P12
+    kind: invariant
+    expression: "!S12 || S11"
+    justification: "Stage 12 is active only while stage 11 is active."
+  - id: P13
+    kind: invariant
+    expression: "!S13 || S12"
+    justification: "Stage 13 is active only while stage 12 is active."
+  - id: P14
+    kind: invariant
+    expression: "!S14 || S13"
+    justification: "Stage 14 is active only while stage 13 is active."
+  - id: P15
+    kind: invariant
+    expression: "!S15 || S14"
+    justification: "Stage 15 is active only while stage 14 is active."

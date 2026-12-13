@@ -1,0 +1,254 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!S1 || S0"
+    justification: "Stage 1 is active only while stage 0 is active."
+  - id: P2
+    kind: invariant
+    expression: "!S2 || S1"
+    justification: "Stage 2 is active only while stage 1 is active."
+  - id: P3
+    kind: invariant
+    expression: "!S3 || S2"
+    justification: "Stage 3 is active only while stage 2 is active."
+  - id: P4
+    kind: invariant
+    expression: "!S4 || S3"
+    justification: "Stage 4 is active only while stage 3 is active."
+  - id: P5
+    kind: invariant
+    expression: "!S5 || S4"
+    justification: "Stage 5 is active only while stage 4 is active."
+  - id: P6
+    kind: invariant
+    expression: "!S6 || S5"
+    justification: "Stage 6 is active only while stage 5 is active."
+  - id: P7
+    kind: invariant
+    expression: "!S7 || S6"
+    justification: "Stage 7 is active only while stage 6 is active."
+  - id: P8
+    kind: invariant
+    expression: "!S8 || S7"
+    justification: "Stage 8 is active only while stage 7 is active."
+  - id: P9
+    kind: invariant
+    expression: "!S9 || S8"
+    justification: "Stage 9 is active only while stage 8 is active."
+  - id: P10
+    kind: invariant
+    expression: "!S10 || S9"
+    justification: "Stage 10 is active only while stage 9 is active."
+  - id: P11
+    kind: invariant
+    expression: "!S11 || S10"
+    justification: "Stage 11 is active only while stage 10 is active."
+  - id: P12
+    kind: invariant
+    expression: "!S12 || S11"
+    justification: "Stage 12 is active only while stage 11 is active."
+  - id: P13
+    kind: invariant
+    expression: "!S13 || S12"
+    justification: "Stage 13 is active only while stage 12 is active."
+  - id: P14
+    kind: invariant
+    expression: "!S14 || S13"
+    justification: "Stage 14 is active only while stage 13 is active."
+  - id: P15
+    kind: invariant
+    expression: "!S15 || S14"
+    justification: "Stage 15 is active only while stage 14 is active."
+  - id: P16
+    kind: invariant
+    expression: "!S16 || S15"
+    justification: "Stage 16 is active only while stage 15 is active."
+  - id: P17
+    kind: invariant
+    expression: "!S17 || S16"
+    justification: "Stage 17 is active only while stage 16 is active."
+  - id: P18
+    kind: invariant
+    expression: "!S18 || S17"
+    justification: "Stage 18 is active only while stage 17 is active."
+  - id: P19
+    kind: invariant
+    expression: "!S19 || S18"
+    justification: "Stage 19 is active only while stage 18 is active."
+  - id: P20
+    kind: invariant
+    expression: "!S20 || S19"
+    justification: "Stage 20 is active only while stage 19 is active."
+  - id: P21
+    kind: invariant
+    expression: "!S21 || S20"
+    justification: "Stage 21 is active only while stage 20 is active."
+  - id: P22
+    kind: invariant
+    expression: "!S22 || S21"
+    justification: "Stage 22 is active only while stage 21 is active."
+  - id: P23
+    kind: invariant
+    expression: "!S23 || S22"
+    justification: "Stage 23 is active only while stage 22 is active."
+  - id: P24
+    kind: invariant
+    expression: "!S24 || S23"
+    justification: "Stage 24 is active only while stage 23 is active."
+  - id: P25
+    kind: invariant
+    expression: "!S25 || S24"
+    justification: "Stage 25 is active only while stage 24 is active."
+  - id: P26
+    kind: invariant
+    expression: "!S26 || S25"
+    justification: "Stage 26 is active only while stage 25 is active."
+  - id: P27
+    kind: invariant
+    expression: "!S27 || S26"
+    justification: "Stage 27 is active only while stage 26 is active."
+  - id: P28
+    kind: invariant
+    expression: "!S28 || S27"
+    justification: "Stage 28 is active only while stage 27 is active."
+  - id: P29
+    kind: invariant
+    expression: "!S29 || S28"
+    justification: "Stage 29 is active only while stage 28 is active."
+  - id: P30
+    kind: invariant
+    expression: "!S30 || S29"
+    justification: "Stage 30 is active only while stage 29 is active."
+  - id: P31
+    kind: invariant
+    expression: "!S31 || S30"
+    justification: "Stage 31 is active only while stage 30 is active."
+  - id: P32
+    kind: invariant
+    expression: "!S32 || S31"
+    justification: "Stage 32 is active only while stage 31 is active."
+  - id: P33
+    kind: invariant
+    expression: "!S33 || S32"
+    justification: "Stage 33 is active only while stage 32 is active."
+  - id: P34
+    kind: invariant
+    expression: "!S34 || S33"
+    justification: "Stage 34 is active only while stage 33 is active."
+  - id: P35
+    kind: invariant
+    expression: "!S35 || S34"
+    justification: "Stage 35 is active only while stage 34 is active."
+  - id: P36
+    kind: invariant
+    expression: "!S36 || S35"
+    justification: "Stage 36 is active only while stage 35 is active."
+  - id: P37
+    kind: invariant
+    expression: "!S37 || S36"
+    justification: "Stage 37 is active only while stage 36 is active."
+  - id: P38
+    kind: invariant
+    expression: "!S38 || S37"
+    justification: "Stage 38 is active only while stage 37 is active."
+  - id: P39
+    kind: invariant
+    expression: "!S39 || S38"
+    justification: "Stage 39 is active only while stage 38 is active."
+  - id: P40
+    kind: invariant
+    expression: "!S40 || S39"
+    justification: "Stage 40 is active only while stage 39 is active."
+  - id: P41
+    kind: invariant
+    expression: "!S41 || S40"
+    justification: "Stage 41 is active only while stage 40 is active."
+  - id: P42
+    kind: invariant
+    expression: "!S42 || S41"
+    justification: "Stage 42 is active only while stage 41 is active."
+  - id: P43
+    kind: invariant
+    expression: "!S43 || S42"
+    justification: "Stage 43 is active only while stage 42 is active."
+  - id: P44
+    kind: invariant
+    expression: "!S44 || S43"
+    justification: "Stage 44 is active only while stage 43 is active."
+  - id: P45
+    kind: invariant
+    expression: "!S45 || S44"
+    justification: "Stage 45 is active only while stage 44 is active."
+  - id: P46
+    kind: invariant
+    expression: "!S46 || S45"
+    justification: "Stage 46 is active only while stage 45 is active."
+  - id: P47
+    kind: invariant
+    expression: "!S47 || S46"
+    justification: "Stage 47 is active only while stage 46 is active."
+  - id: P48
+    kind: invariant
+    expression: "!S48 || S47"
+    justification: "Stage 48 is active only while stage 47 is active."
+  - id: P49
+    kind: invariant
+    expression: "!S49 || S48"
+    justification: "Stage 49 is active only while stage 48 is active."
+  - id: P50
+    kind: invariant
+    expression: "!S50 || S49"
+    justification: "Stage 50 is active only while stage 49 is active."
+  - id: P51
+    kind: invariant
+    expression: "!S51 || S50"
+    justification: "Stage 51 is active only while stage 50 is active."
+  - id: P52
+    kind: invariant
+    expression: "!S52 || S51"
+    justification: "Stage 52 is active only while stage 51 is active."
+  - id: P53
+    kind: invariant
+    expression: "!S53 || S52"
+    justification: "Stage 53 is active only while stage 52 is active."
+  - id: P54
+    kind: invariant
+    expression: "!S54 || S53"
+    justification: "Stage 54 is active only while stage 53 is active."
+  - id: P55
+    kind: invariant
+    expression: "!S55 || S54"
+    justification: "Stage 55 is active only while stage 54 is active."
+  - id: P56
+    kind: invariant
+    expression: "!S56 || S55"
+    justification: "Stage 56 is active only while stage 55 is active."
+  - id: P57
+    kind: invariant
+    expression: "!S57 || S56"
+    justification: "Stage 57 is active only while stage 56 is active."
+  - id: P58
+    kind: invariant
+    expression: "!S58 || S57"
+    justification: "Stage 58 is active only while stage 57 is active."
+  - id: P59
+    kind: invariant
+    expression: "!S59 || S58"
+    justification: "Stage 59 is active only while stage 58 is active."
+  - id: P60
+    kind: invariant
+    expression: "!S60 || S59"
+    justification: "Stage 60 is active only while stage 59 is active."
+  - id: P61
+    kind: invariant
+    expression: "!S61 || S60"
+    justification: "Stage 61 is active only while stage 60 is active."
+  - id: P62
+    kind: invariant
+    expression: "!S62 || S61"
+    justification: "Stage 62 is active only while stage 61 is active."
+  - id: P63
+    kind: invariant
+    expression: "!S63 || S62"
+    justification: "Stage 63 is active only while stage 62 is active."

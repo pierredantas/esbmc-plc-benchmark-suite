@@ -1,0 +1,33 @@
+format_version: "0.1"
+id: scale_delay_64
+name: "64 delayed motor stages (382 ladder elements)"
+domain: manufacturing
+language: LD-textual
+source:
+  origin: authored
+  reference: "Composed for this suite from the seal-in, interlock, and scan-order idioms of g_seal_in and g_motor_interlock"
+  license: CC-BY-4.0
+properties_file: props.yaml
+safety_intent: "Motors start in order after a delay, and Stop drops every motor."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coils carry over from the previous scan"
+  verdict_scope: "semantics-dependent"
+variants:
+  - file: clean.ld
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+      confirmed_by: [nusmv]
+  - file: bomb.ld
+    expected_verdict: false
+    violated_properties: [P32, P96]
+    verdict_basis:
+      method: fault-injection
+      base_variant: clean.ld
+      seeded_defect: "Removed the contact XIO(Stop) from the rung of motor 32."
+      witness: "Start=1 until motor 32 runs, then Stop=1 for one scan: motor 31 drops and motor 32 stays on. No verifier decides this variant within 120 s; evidence/replay_delay.py violates the property at scan 98."
+features: [contacts, coils, latch, ton]
+difficulty: challenge
+tags: [scale, composed, authored, timer]

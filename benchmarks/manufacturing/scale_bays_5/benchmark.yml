@@ -19,6 +19,7 @@ variants:
     expected_verdict: true
     verdict_basis:
       method: expert
+      confirmed_by: [nusmv]
   - file: bomb.ld
     expected_verdict: false
     violated_properties: [P9]
@@ -26,6 +27,7 @@ variants:
       method: fault-injection
       base_variant: clean.ld
       seeded_defect: "Removed the contact XIO(Run2) from the rung of bay 3."
+      confirmed_by: [nusmv]
       witness: "Start2=1 and Start3=1 in scan 1 set Run2 and Run3 together."
 features: [contacts, coils, latch]
 difficulty: medium

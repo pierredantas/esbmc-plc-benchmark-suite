@@ -19,6 +19,7 @@ variants:
     expected_verdict: true
     verdict_basis:
       method: expert
+      confirmed_by: [nusmv]
   - file: bomb.ld
     expected_verdict: false
     violated_properties: [P5]
@@ -26,6 +27,7 @@ variants:
       method: fault-injection
       base_variant: clean.ld
       seeded_defect: "Removed the contact XIO(Reset) from the rung of stage 5."
+      confirmed_by: [nusmv]
       witness: "After Start, Adv1 to Adv5 advance the sequence to stage 5; Reset=1 then drops stage 4 and not stage 5."
 features: [contacts, coils, latch]
 difficulty: medium

@@ -1,0 +1,770 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!(Run0 && Stop0)"
+    justification: "Stop drops bay 0."
+  - id: P2
+    kind: invariant
+    expression: "!(Run0 && EStop)"
+    justification: "The emergency stop drops bay 0."
+  - id: P3
+    kind: invariant
+    expression: "!(Run0 && Run1)"
+    justification: "Neighbor bays 0 and 1 never run together."
+  - id: P4
+    kind: invariant
+    expression: "!(Run1 && Stop1)"
+    justification: "Stop drops bay 1."
+  - id: P5
+    kind: invariant
+    expression: "!(Run1 && EStop)"
+    justification: "The emergency stop drops bay 1."
+  - id: P6
+    kind: invariant
+    expression: "!(Run1 && Run2)"
+    justification: "Neighbor bays 1 and 2 never run together."
+  - id: P7
+    kind: invariant
+    expression: "!(Run2 && Stop2)"
+    justification: "Stop drops bay 2."
+  - id: P8
+    kind: invariant
+    expression: "!(Run2 && EStop)"
+    justification: "The emergency stop drops bay 2."
+  - id: P9
+    kind: invariant
+    expression: "!(Run2 && Run3)"
+    justification: "Neighbor bays 2 and 3 never run together."
+  - id: P10
+    kind: invariant
+    expression: "!(Run3 && Stop3)"
+    justification: "Stop drops bay 3."
+  - id: P11
+    kind: invariant
+    expression: "!(Run3 && EStop)"
+    justification: "The emergency stop drops bay 3."
+  - id: P12
+    kind: invariant
+    expression: "!(Run3 && Run4)"
+    justification: "Neighbor bays 3 and 4 never run together."
+  - id: P13
+    kind: invariant
+    expression: "!(Run4 && Stop4)"
+    justification: "Stop drops bay 4."
+  - id: P14
+    kind: invariant
+    expression: "!(Run4 && EStop)"
+    justification: "The emergency stop drops bay 4."
+  - id: P15
+    kind: invariant
+    expression: "!(Run4 && Run5)"
+    justification: "Neighbor bays 4 and 5 never run together."
+  - id: P16
+    kind: invariant
+    expression: "!(Run5 && Stop5)"
+    justification: "Stop drops bay 5."
+  - id: P17
+    kind: invariant
+    expression: "!(Run5 && EStop)"
+    justification: "The emergency stop drops bay 5."
+  - id: P18
+    kind: invariant
+    expression: "!(Run5 && Run6)"
+    justification: "Neighbor bays 5 and 6 never run together."
+  - id: P19
+    kind: invariant
+    expression: "!(Run6 && Stop6)"
+    justification: "Stop drops bay 6."
+  - id: P20
+    kind: invariant
+    expression: "!(Run6 && EStop)"
+    justification: "The emergency stop drops bay 6."
+  - id: P21
+    kind: invariant
+    expression: "!(Run6 && Run7)"
+    justification: "Neighbor bays 6 and 7 never run together."
+  - id: P22
+    kind: invariant
+    expression: "!(Run7 && Stop7)"
+    justification: "Stop drops bay 7."
+  - id: P23
+    kind: invariant
+    expression: "!(Run7 && EStop)"
+    justification: "The emergency stop drops bay 7."
+  - id: P24
+    kind: invariant
+    expression: "!(Run7 && Run8)"
+    justification: "Neighbor bays 7 and 8 never run together."
+  - id: P25
+    kind: invariant
+    expression: "!(Run8 && Stop8)"
+    justification: "Stop drops bay 8."
+  - id: P26
+    kind: invariant
+    expression: "!(Run8 && EStop)"
+    justification: "The emergency stop drops bay 8."
+  - id: P27
+    kind: invariant
+    expression: "!(Run8 && Run9)"
+    justification: "Neighbor bays 8 and 9 never run together."
+  - id: P28
+    kind: invariant
+    expression: "!(Run9 && Stop9)"
+    justification: "Stop drops bay 9."
+  - id: P29
+    kind: invariant
+    expression: "!(Run9 && EStop)"
+    justification: "The emergency stop drops bay 9."
+  - id: P30
+    kind: invariant
+    expression: "!(Run9 && Run10)"
+    justification: "Neighbor bays 9 and 10 never run together."
+  - id: P31
+    kind: invariant
+    expression: "!(Run10 && Stop10)"
+    justification: "Stop drops bay 10."
+  - id: P32
+    kind: invariant
+    expression: "!(Run10 && EStop)"
+    justification: "The emergency stop drops bay 10."
+  - id: P33
+    kind: invariant
+    expression: "!(Run10 && Run11)"
+    justification: "Neighbor bays 10 and 11 never run together."
+  - id: P34
+    kind: invariant
+    expression: "!(Run11 && Stop11)"
+    justification: "Stop drops bay 11."
+  - id: P35
+    kind: invariant
+    expression: "!(Run11 && EStop)"
+    justification: "The emergency stop drops bay 11."
+  - id: P36
+    kind: invariant
+    expression: "!(Run11 && Run12)"
+    justification: "Neighbor bays 11 and 12 never run together."
+  - id: P37
+    kind: invariant
+    expression: "!(Run12 && Stop12)"
+    justification: "Stop drops bay 12."
+  - id: P38
+    kind: invariant
+    expression: "!(Run12 && EStop)"
+    justification: "The emergency stop drops bay 12."
+  - id: P39
+    kind: invariant
+    expression: "!(Run12 && Run13)"
+    justification: "Neighbor bays 12 and 13 never run together."
+  - id: P40
+    kind: invariant
+    expression: "!(Run13 && Stop13)"
+    justification: "Stop drops bay 13."
+  - id: P41
+    kind: invariant
+    expression: "!(Run13 && EStop)"
+    justification: "The emergency stop drops bay 13."
+  - id: P42
+    kind: invariant
+    expression: "!(Run13 && Run14)"
+    justification: "Neighbor bays 13 and 14 never run together."
+  - id: P43
+    kind: invariant
+    expression: "!(Run14 && Stop14)"
+    justification: "Stop drops bay 14."
+  - id: P44
+    kind: invariant
+    expression: "!(Run14 && EStop)"
+    justification: "The emergency stop drops bay 14."
+  - id: P45
+    kind: invariant
+    expression: "!(Run14 && Run15)"
+    justification: "Neighbor bays 14 and 15 never run together."
+  - id: P46
+    kind: invariant
+    expression: "!(Run15 && Stop15)"
+    justification: "Stop drops bay 15."
+  - id: P47
+    kind: invariant
+    expression: "!(Run15 && EStop)"
+    justification: "The emergency stop drops bay 15."
+  - id: P48
+    kind: invariant
+    expression: "!(Run15 && Run16)"
+    justification: "Neighbor bays 15 and 16 never run together."
+  - id: P49
+    kind: invariant
+    expression: "!(Run16 && Stop16)"
+    justification: "Stop drops bay 16."
+  - id: P50
+    kind: invariant
+    expression: "!(Run16 && EStop)"
+    justification: "The emergency stop drops bay 16."
+  - id: P51
+    kind: invariant
+    expression: "!(Run16 && Run17)"
+    justification: "Neighbor bays 16 and 17 never run together."
+  - id: P52
+    kind: invariant
+    expression: "!(Run17 && Stop17)"
+    justification: "Stop drops bay 17."
+  - id: P53
+    kind: invariant
+    expression: "!(Run17 && EStop)"
+    justification: "The emergency stop drops bay 17."
+  - id: P54
+    kind: invariant
+    expression: "!(Run17 && Run18)"
+    justification: "Neighbor bays 17 and 18 never run together."
+  - id: P55
+    kind: invariant
+    expression: "!(Run18 && Stop18)"
+    justification: "Stop drops bay 18."
+  - id: P56
+    kind: invariant
+    expression: "!(Run18 && EStop)"
+    justification: "The emergency stop drops bay 18."
+  - id: P57
+    kind: invariant
+    expression: "!(Run18 && Run19)"
+    justification: "Neighbor bays 18 and 19 never run together."
+  - id: P58
+    kind: invariant
+    expression: "!(Run19 && Stop19)"
+    justification: "Stop drops bay 19."
+  - id: P59
+    kind: invariant
+    expression: "!(Run19 && EStop)"
+    justification: "The emergency stop drops bay 19."
+  - id: P60
+    kind: invariant
+    expression: "!(Run19 && Run20)"
+    justification: "Neighbor bays 19 and 20 never run together."
+  - id: P61
+    kind: invariant
+    expression: "!(Run20 && Stop20)"
+    justification: "Stop drops bay 20."
+  - id: P62
+    kind: invariant
+    expression: "!(Run20 && EStop)"
+    justification: "The emergency stop drops bay 20."
+  - id: P63
+    kind: invariant
+    expression: "!(Run20 && Run21)"
+    justification: "Neighbor bays 20 and 21 never run together."
+  - id: P64
+    kind: invariant
+    expression: "!(Run21 && Stop21)"
+    justification: "Stop drops bay 21."
+  - id: P65
+    kind: invariant
+    expression: "!(Run21 && EStop)"
+    justification: "The emergency stop drops bay 21."
+  - id: P66
+    kind: invariant
+    expression: "!(Run21 && Run22)"
+    justification: "Neighbor bays 21 and 22 never run together."
+  - id: P67
+    kind: invariant
+    expression: "!(Run22 && Stop22)"
+    justification: "Stop drops bay 22."
+  - id: P68
+    kind: invariant
+    expression: "!(Run22 && EStop)"
+    justification: "The emergency stop drops bay 22."
+  - id: P69
+    kind: invariant
+    expression: "!(Run22 && Run23)"
+    justification: "Neighbor bays 22 and 23 never run together."
+  - id: P70
+    kind: invariant
+    expression: "!(Run23 && Stop23)"
+    justification: "Stop drops bay 23."
+  - id: P71
+    kind: invariant
+    expression: "!(Run23 && EStop)"
+    justification: "The emergency stop drops bay 23."
+  - id: P72
+    kind: invariant
+    expression: "!(Run23 && Run24)"
+    justification: "Neighbor bays 23 and 24 never run together."
+  - id: P73
+    kind: invariant
+    expression: "!(Run24 && Stop24)"
+    justification: "Stop drops bay 24."
+  - id: P74
+    kind: invariant
+    expression: "!(Run24 && EStop)"
+    justification: "The emergency stop drops bay 24."
+  - id: P75
+    kind: invariant
+    expression: "!(Run24 && Run25)"
+    justification: "Neighbor bays 24 and 25 never run together."
+  - id: P76
+    kind: invariant
+    expression: "!(Run25 && Stop25)"
+    justification: "Stop drops bay 25."
+  - id: P77
+    kind: invariant
+    expression: "!(Run25 && EStop)"
+    justification: "The emergency stop drops bay 25."
+  - id: P78
+    kind: invariant
+    expression: "!(Run25 && Run26)"
+    justification: "Neighbor bays 25 and 26 never run together."
+  - id: P79
+    kind: invariant
+    expression: "!(Run26 && Stop26)"
+    justification: "Stop drops bay 26."
+  - id: P80
+    kind: invariant
+    expression: "!(Run26 && EStop)"
+    justification: "The emergency stop drops bay 26."
+  - id: P81
+    kind: invariant
+    expression: "!(Run26 && Run27)"
+    justification: "Neighbor bays 26 and 27 never run together."
+  - id: P82
+    kind: invariant
+    expression: "!(Run27 && Stop27)"
+    justification: "Stop drops bay 27."
+  - id: P83
+    kind: invariant
+    expression: "!(Run27 && EStop)"
+    justification: "The emergency stop drops bay 27."
+  - id: P84
+    kind: invariant
+    expression: "!(Run27 && Run28)"
+    justification: "Neighbor bays 27 and 28 never run together."
+  - id: P85
+    kind: invariant
+    expression: "!(Run28 && Stop28)"
+    justification: "Stop drops bay 28."
+  - id: P86
+    kind: invariant
+    expression: "!(Run28 && EStop)"
+    justification: "The emergency stop drops bay 28."
+  - id: P87
+    kind: invariant
+    expression: "!(Run28 && Run29)"
+    justification: "Neighbor bays 28 and 29 never run together."
+  - id: P88
+    kind: invariant
+    expression: "!(Run29 && Stop29)"
+    justification: "Stop drops bay 29."
+  - id: P89
+    kind: invariant
+    expression: "!(Run29 && EStop)"
+    justification: "The emergency stop drops bay 29."
+  - id: P90
+    kind: invariant
+    expression: "!(Run29 && Run30)"
+    justification: "Neighbor bays 29 and 30 never run together."
+  - id: P91
+    kind: invariant
+    expression: "!(Run30 && Stop30)"
+    justification: "Stop drops bay 30."
+  - id: P92
+    kind: invariant
+    expression: "!(Run30 && EStop)"
+    justification: "The emergency stop drops bay 30."
+  - id: P93
+    kind: invariant
+    expression: "!(Run30 && Run31)"
+    justification: "Neighbor bays 30 and 31 never run together."
+  - id: P94
+    kind: invariant
+    expression: "!(Run31 && Stop31)"
+    justification: "Stop drops bay 31."
+  - id: P95
+    kind: invariant
+    expression: "!(Run31 && EStop)"
+    justification: "The emergency stop drops bay 31."
+  - id: P96
+    kind: invariant
+    expression: "!(Run31 && Run32)"
+    justification: "Neighbor bays 31 and 32 never run together."
+  - id: P97
+    kind: invariant
+    expression: "!(Run32 && Stop32)"
+    justification: "Stop drops bay 32."
+  - id: P98
+    kind: invariant
+    expression: "!(Run32 && EStop)"
+    justification: "The emergency stop drops bay 32."
+  - id: P99
+    kind: invariant
+    expression: "!(Run32 && Run33)"
+    justification: "Neighbor bays 32 and 33 never run together."
+  - id: P100
+    kind: invariant
+    expression: "!(Run33 && Stop33)"
+    justification: "Stop drops bay 33."
+  - id: P101
+    kind: invariant
+    expression: "!(Run33 && EStop)"
+    justification: "The emergency stop drops bay 33."
+  - id: P102
+    kind: invariant
+    expression: "!(Run33 && Run34)"
+    justification: "Neighbor bays 33 and 34 never run together."
+  - id: P103
+    kind: invariant
+    expression: "!(Run34 && Stop34)"
+    justification: "Stop drops bay 34."
+  - id: P104
+    kind: invariant
+    expression: "!(Run34 && EStop)"
+    justification: "The emergency stop drops bay 34."
+  - id: P105
+    kind: invariant
+    expression: "!(Run34 && Run35)"
+    justification: "Neighbor bays 34 and 35 never run together."
+  - id: P106
+    kind: invariant
+    expression: "!(Run35 && Stop35)"
+    justification: "Stop drops bay 35."
+  - id: P107
+    kind: invariant
+    expression: "!(Run35 && EStop)"
+    justification: "The emergency stop drops bay 35."
+  - id: P108
+    kind: invariant
+    expression: "!(Run35 && Run36)"
+    justification: "Neighbor bays 35 and 36 never run together."
+  - id: P109
+    kind: invariant
+    expression: "!(Run36 && Stop36)"
+    justification: "Stop drops bay 36."
+  - id: P110
+    kind: invariant
+    expression: "!(Run36 && EStop)"
+    justification: "The emergency stop drops bay 36."
+  - id: P111
+    kind: invariant
+    expression: "!(Run36 && Run37)"
+    justification: "Neighbor bays 36 and 37 never run together."
+  - id: P112
+    kind: invariant
+    expression: "!(Run37 && Stop37)"
+    justification: "Stop drops bay 37."
+  - id: P113
+    kind: invariant
+    expression: "!(Run37 && EStop)"
+    justification: "The emergency stop drops bay 37."
+  - id: P114
+    kind: invariant
+    expression: "!(Run37 && Run38)"
+    justification: "Neighbor bays 37 and 38 never run together."
+  - id: P115
+    kind: invariant
+    expression: "!(Run38 && Stop38)"
+    justification: "Stop drops bay 38."
+  - id: P116
+    kind: invariant
+    expression: "!(Run38 && EStop)"
+    justification: "The emergency stop drops bay 38."
+  - id: P117
+    kind: invariant
+    expression: "!(Run38 && Run39)"
+    justification: "Neighbor bays 38 and 39 never run together."
+  - id: P118
+    kind: invariant
+    expression: "!(Run39 && Stop39)"
+    justification: "Stop drops bay 39."
+  - id: P119
+    kind: invariant
+    expression: "!(Run39 && EStop)"
+    justification: "The emergency stop drops bay 39."
+  - id: P120
+    kind: invariant
+    expression: "!(Run39 && Run40)"
+    justification: "Neighbor bays 39 and 40 never run together."
+  - id: P121
+    kind: invariant
+    expression: "!(Run40 && Stop40)"
+    justification: "Stop drops bay 40."
+  - id: P122
+    kind: invariant
+    expression: "!(Run40 && EStop)"
+    justification: "The emergency stop drops bay 40."
+  - id: P123
+    kind: invariant
+    expression: "!(Run40 && Run41)"
+    justification: "Neighbor bays 40 and 41 never run together."
+  - id: P124
+    kind: invariant
+    expression: "!(Run41 && Stop41)"
+    justification: "Stop drops bay 41."
+  - id: P125
+    kind: invariant
+    expression: "!(Run41 && EStop)"
+    justification: "The emergency stop drops bay 41."
+  - id: P126
+    kind: invariant
+    expression: "!(Run41 && Run42)"
+    justification: "Neighbor bays 41 and 42 never run together."
+  - id: P127
+    kind: invariant
+    expression: "!(Run42 && Stop42)"
+    justification: "Stop drops bay 42."
+  - id: P128
+    kind: invariant
+    expression: "!(Run42 && EStop)"
+    justification: "The emergency stop drops bay 42."
+  - id: P129
+    kind: invariant
+    expression: "!(Run42 && Run43)"
+    justification: "Neighbor bays 42 and 43 never run together."
+  - id: P130
+    kind: invariant
+    expression: "!(Run43 && Stop43)"
+    justification: "Stop drops bay 43."
+  - id: P131
+    kind: invariant
+    expression: "!(Run43 && EStop)"
+    justification: "The emergency stop drops bay 43."
+  - id: P132
+    kind: invariant
+    expression: "!(Run43 && Run44)"
+    justification: "Neighbor bays 43 and 44 never run together."
+  - id: P133
+    kind: invariant
+    expression: "!(Run44 && Stop44)"
+    justification: "Stop drops bay 44."
+  - id: P134
+    kind: invariant
+    expression: "!(Run44 && EStop)"
+    justification: "The emergency stop drops bay 44."
+  - id: P135
+    kind: invariant
+    expression: "!(Run44 && Run45)"
+    justification: "Neighbor bays 44 and 45 never run together."
+  - id: P136
+    kind: invariant
+    expression: "!(Run45 && Stop45)"
+    justification: "Stop drops bay 45."
+  - id: P137
+    kind: invariant
+    expression: "!(Run45 && EStop)"
+    justification: "The emergency stop drops bay 45."
+  - id: P138
+    kind: invariant
+    expression: "!(Run45 && Run46)"
+    justification: "Neighbor bays 45 and 46 never run together."
+  - id: P139
+    kind: invariant
+    expression: "!(Run46 && Stop46)"
+    justification: "Stop drops bay 46."
+  - id: P140
+    kind: invariant
+    expression: "!(Run46 && EStop)"
+    justification: "The emergency stop drops bay 46."
+  - id: P141
+    kind: invariant
+    expression: "!(Run46 && Run47)"
+    justification: "Neighbor bays 46 and 47 never run together."
+  - id: P142
+    kind: invariant
+    expression: "!(Run47 && Stop47)"
+    justification: "Stop drops bay 47."
+  - id: P143
+    kind: invariant
+    expression: "!(Run47 && EStop)"
+    justification: "The emergency stop drops bay 47."
+  - id: P144
+    kind: invariant
+    expression: "!(Run47 && Run48)"
+    justification: "Neighbor bays 47 and 48 never run together."
+  - id: P145
+    kind: invariant
+    expression: "!(Run48 && Stop48)"
+    justification: "Stop drops bay 48."
+  - id: P146
+    kind: invariant
+    expression: "!(Run48 && EStop)"
+    justification: "The emergency stop drops bay 48."
+  - id: P147
+    kind: invariant
+    expression: "!(Run48 && Run49)"
+    justification: "Neighbor bays 48 and 49 never run together."
+  - id: P148
+    kind: invariant
+    expression: "!(Run49 && Stop49)"
+    justification: "Stop drops bay 49."
+  - id: P149
+    kind: invariant
+    expression: "!(Run49 && EStop)"
+    justification: "The emergency stop drops bay 49."
+  - id: P150
+    kind: invariant
+    expression: "!(Run49 && Run50)"
+    justification: "Neighbor bays 49 and 50 never run together."
+  - id: P151
+    kind: invariant
+    expression: "!(Run50 && Stop50)"
+    justification: "Stop drops bay 50."
+  - id: P152
+    kind: invariant
+    expression: "!(Run50 && EStop)"
+    justification: "The emergency stop drops bay 50."
+  - id: P153
+    kind: invariant
+    expression: "!(Run50 && Run51)"
+    justification: "Neighbor bays 50 and 51 never run together."
+  - id: P154
+    kind: invariant
+    expression: "!(Run51 && Stop51)"
+    justification: "Stop drops bay 51."
+  - id: P155
+    kind: invariant
+    expression: "!(Run51 && EStop)"
+    justification: "The emergency stop drops bay 51."
+  - id: P156
+    kind: invariant
+    expression: "!(Run51 && Run52)"
+    justification: "Neighbor bays 51 and 52 never run together."
+  - id: P157
+    kind: invariant
+    expression: "!(Run52 && Stop52)"
+    justification: "Stop drops bay 52."
+  - id: P158
+    kind: invariant
+    expression: "!(Run52 && EStop)"
+    justification: "The emergency stop drops bay 52."
+  - id: P159
+    kind: invariant
+    expression: "!(Run52 && Run53)"
+    justification: "Neighbor bays 52 and 53 never run together."
+  - id: P160
+    kind: invariant
+    expression: "!(Run53 && Stop53)"
+    justification: "Stop drops bay 53."
+  - id: P161
+    kind: invariant
+    expression: "!(Run53 && EStop)"
+    justification: "The emergency stop drops bay 53."
+  - id: P162
+    kind: invariant
+    expression: "!(Run53 && Run54)"
+    justification: "Neighbor bays 53 and 54 never run together."
+  - id: P163
+    kind: invariant
+    expression: "!(Run54 && Stop54)"
+    justification: "Stop drops bay 54."
+  - id: P164
+    kind: invariant
+    expression: "!(Run54 && EStop)"
+    justification: "The emergency stop drops bay 54."
+  - id: P165
+    kind: invariant
+    expression: "!(Run54 && Run55)"
+    justification: "Neighbor bays 54 and 55 never run together."
+  - id: P166
+    kind: invariant
+    expression: "!(Run55 && Stop55)"
+    justification: "Stop drops bay 55."
+  - id: P167
+    kind: invariant
+    expression: "!(Run55 && EStop)"
+    justification: "The emergency stop drops bay 55."
+  - id: P168
+    kind: invariant
+    expression: "!(Run55 && Run56)"
+    justification: "Neighbor bays 55 and 56 never run together."
+  - id: P169
+    kind: invariant
+    expression: "!(Run56 && Stop56)"
+    justification: "Stop drops bay 56."
+  - id: P170
+    kind: invariant
+    expression: "!(Run56 && EStop)"
+    justification: "The emergency stop drops bay 56."
+  - id: P171
+    kind: invariant
+    expression: "!(Run56 && Run57)"
+    justification: "Neighbor bays 56 and 57 never run together."
+  - id: P172
+    kind: invariant
+    expression: "!(Run57 && Stop57)"
+    justification: "Stop drops bay 57."
+  - id: P173
+    kind: invariant
+    expression: "!(Run57 && EStop)"
+    justification: "The emergency stop drops bay 57."
+  - id: P174
+    kind: invariant
+    expression: "!(Run57 && Run58)"
+    justification: "Neighbor bays 57 and 58 never run together."
+  - id: P175
+    kind: invariant
+    expression: "!(Run58 && Stop58)"
+    justification: "Stop drops bay 58."
+  - id: P176
+    kind: invariant
+    expression: "!(Run58 && EStop)"
+    justification: "The emergency stop drops bay 58."
+  - id: P177
+    kind: invariant
+    expression: "!(Run58 && Run59)"
+    justification: "Neighbor bays 58 and 59 never run together."
+  - id: P178
+    kind: invariant
+    expression: "!(Run59 && Stop59)"
+    justification: "Stop drops bay 59."
+  - id: P179
+    kind: invariant
+    expression: "!(Run59 && EStop)"
+    justification: "The emergency stop drops bay 59."
+  - id: P180
+    kind: invariant
+    expression: "!(Run59 && Run60)"
+    justification: "Neighbor bays 59 and 60 never run together."
+  - id: P181
+    kind: invariant
+    expression: "!(Run60 && Stop60)"
+    justification: "Stop drops bay 60."
+  - id: P182
+    kind: invariant
+    expression: "!(Run60 && EStop)"
+    justification: "The emergency stop drops bay 60."
+  - id: P183
+    kind: invariant
+    expression: "!(Run60 && Run61)"
+    justification: "Neighbor bays 60 and 61 never run together."
+  - id: P184
+    kind: invariant
+    expression: "!(Run61 && Stop61)"
+    justification: "Stop drops bay 61."
+  - id: P185
+    kind: invariant
+    expression: "!(Run61 && EStop)"
+    justification: "The emergency stop drops bay 61."
+  - id: P186
+    kind: invariant
+    expression: "!(Run61 && Run62)"
+    justification: "Neighbor bays 61 and 62 never run together."
+  - id: P187
+    kind: invariant
+    expression: "!(Run62 && Stop62)"
+    justification: "Stop drops bay 62."
+  - id: P188
+    kind: invariant
+    expression: "!(Run62 && EStop)"
+    justification: "The emergency stop drops bay 62."
+  - id: P189
+    kind: invariant
+    expression: "!(Run62 && Run63)"
+    justification: "Neighbor bays 62 and 63 never run together."
+  - id: P190
+    kind: invariant
+    expression: "!(Run63 && Stop63)"
+    justification: "Stop drops bay 63."
+  - id: P191
+    kind: invariant
+    expression: "!(Run63 && EStop)"
+    justification: "The emergency stop drops bay 63."
+  - id: P192
+    kind: invariant
+    expression: "!(Run63 && Run0)"
+    justification: "Neighbor bays 63 and 0 never run together."

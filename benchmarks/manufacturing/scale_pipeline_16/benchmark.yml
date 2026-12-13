@@ -1,0 +1,34 @@
+format_version: "0.1"
+id: scale_pipeline_16
+name: "16 valve pipeline (63 ladder elements)"
+domain: manufacturing
+language: LD-textual
+source:
+  origin: authored
+  reference: "Composed for this suite from the seal-in, interlock, and scan-order idioms of g_seal_in and g_motor_interlock"
+  license: CC-BY-4.0
+properties_file: props.yaml
+safety_intent: "A valve opens only while its downstream valve is open."
+validation_status: candidate
+semantics:
+  scan_order: "sequential rung order within one scan"
+  retained_state: "coils carry over from the previous scan"
+  verdict_scope: "semantics-dependent"
+variants:
+  - file: clean.ld
+    expected_verdict: true
+    verdict_basis:
+      method: expert
+      confirmed_by: [nusmv, plcverif-nusmv]
+  - file: bomb.ld
+    expected_verdict: false
+    violated_properties: [P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15]
+    verdict_basis:
+      method: fault-injection
+      base_variant: clean.ld
+      seeded_defect: "Wrote the rungs upstream first, so each rung reads the previous scan's downstream valve."
+      confirmed_by: [nusmv, plcverif-nusmv]
+      witness: "Cmd15=1 in scan 1 opens V15; in scan 2, Cmd14=1 and Cmd15=0 open V14 on the old value of V15 while V15 closes."
+features: [contacts, coils, scan-order]
+difficulty: hard
+tags: [scale, composed, authored]

@@ -19,6 +19,7 @@ variants:
     expected_verdict: true
     verdict_basis:
       method: expert
+      confirmed_by: [nusmv]
   - file: bomb.ld
     expected_verdict: false
     violated_properties: [P4, P12]
@@ -26,6 +27,7 @@ variants:
       method: fault-injection
       base_variant: clean.ld
       seeded_defect: "Removed the contact XIO(Stop) from the rung of motor 4."
+      confirmed_by: [nusmv]
       witness: "Start=1 until motor 4 runs, then Stop=1 for one scan: motor 3 drops and motor 4 stays on."
 features: [contacts, coils, latch, ton]
 difficulty: medium

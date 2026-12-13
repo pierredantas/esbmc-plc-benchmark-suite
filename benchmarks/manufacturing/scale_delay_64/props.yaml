@@ -1,0 +1,510 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!M1 || M0"
+    justification: "Motor 1 runs only while motor 0 runs."
+  - id: P2
+    kind: invariant
+    expression: "!M2 || M1"
+    justification: "Motor 2 runs only while motor 1 runs."
+  - id: P3
+    kind: invariant
+    expression: "!M3 || M2"
+    justification: "Motor 3 runs only while motor 2 runs."
+  - id: P4
+    kind: invariant
+    expression: "!M4 || M3"
+    justification: "Motor 4 runs only while motor 3 runs."
+  - id: P5
+    kind: invariant
+    expression: "!M5 || M4"
+    justification: "Motor 5 runs only while motor 4 runs."
+  - id: P6
+    kind: invariant
+    expression: "!M6 || M5"
+    justification: "Motor 6 runs only while motor 5 runs."
+  - id: P7
+    kind: invariant
+    expression: "!M7 || M6"
+    justification: "Motor 7 runs only while motor 6 runs."
+  - id: P8
+    kind: invariant
+    expression: "!M8 || M7"
+    justification: "Motor 8 runs only while motor 7 runs."
+  - id: P9
+    kind: invariant
+    expression: "!M9 || M8"
+    justification: "Motor 9 runs only while motor 8 runs."
+  - id: P10
+    kind: invariant
+    expression: "!M10 || M9"
+    justification: "Motor 10 runs only while motor 9 runs."
+  - id: P11
+    kind: invariant
+    expression: "!M11 || M10"
+    justification: "Motor 11 runs only while motor 10 runs."
+  - id: P12
+    kind: invariant
+    expression: "!M12 || M11"
+    justification: "Motor 12 runs only while motor 11 runs."
+  - id: P13
+    kind: invariant
+    expression: "!M13 || M12"
+    justification: "Motor 13 runs only while motor 12 runs."
+  - id: P14
+    kind: invariant
+    expression: "!M14 || M13"
+    justification: "Motor 14 runs only while motor 13 runs."
+  - id: P15
+    kind: invariant
+    expression: "!M15 || M14"
+    justification: "Motor 15 runs only while motor 14 runs."
+  - id: P16
+    kind: invariant
+    expression: "!M16 || M15"
+    justification: "Motor 16 runs only while motor 15 runs."
+  - id: P17
+    kind: invariant
+    expression: "!M17 || M16"
+    justification: "Motor 17 runs only while motor 16 runs."
+  - id: P18
+    kind: invariant
+    expression: "!M18 || M17"
+    justification: "Motor 18 runs only while motor 17 runs."
+  - id: P19
+    kind: invariant
+    expression: "!M19 || M18"
+    justification: "Motor 19 runs only while motor 18 runs."
+  - id: P20
+    kind: invariant
+    expression: "!M20 || M19"
+    justification: "Motor 20 runs only while motor 19 runs."
+  - id: P21
+    kind: invariant
+    expression: "!M21 || M20"
+    justification: "Motor 21 runs only while motor 20 runs."
+  - id: P22
+    kind: invariant
+    expression: "!M22 || M21"
+    justification: "Motor 22 runs only while motor 21 runs."
+  - id: P23
+    kind: invariant
+    expression: "!M23 || M22"
+    justification: "Motor 23 runs only while motor 22 runs."
+  - id: P24
+    kind: invariant
+    expression: "!M24 || M23"
+    justification: "Motor 24 runs only while motor 23 runs."
+  - id: P25
+    kind: invariant
+    expression: "!M25 || M24"
+    justification: "Motor 25 runs only while motor 24 runs."
+  - id: P26
+    kind: invariant
+    expression: "!M26 || M25"
+    justification: "Motor 26 runs only while motor 25 runs."
+  - id: P27
+    kind: invariant
+    expression: "!M27 || M26"
+    justification: "Motor 27 runs only while motor 26 runs."
+  - id: P28
+    kind: invariant
+    expression: "!M28 || M27"
+    justification: "Motor 28 runs only while motor 27 runs."
+  - id: P29
+    kind: invariant
+    expression: "!M29 || M28"
+    justification: "Motor 29 runs only while motor 28 runs."
+  - id: P30
+    kind: invariant
+    expression: "!M30 || M29"
+    justification: "Motor 30 runs only while motor 29 runs."
+  - id: P31
+    kind: invariant
+    expression: "!M31 || M30"
+    justification: "Motor 31 runs only while motor 30 runs."
+  - id: P32
+    kind: invariant
+    expression: "!M32 || M31"
+    justification: "Motor 32 runs only while motor 31 runs."
+  - id: P33
+    kind: invariant
+    expression: "!M33 || M32"
+    justification: "Motor 33 runs only while motor 32 runs."
+  - id: P34
+    kind: invariant
+    expression: "!M34 || M33"
+    justification: "Motor 34 runs only while motor 33 runs."
+  - id: P35
+    kind: invariant
+    expression: "!M35 || M34"
+    justification: "Motor 35 runs only while motor 34 runs."
+  - id: P36
+    kind: invariant
+    expression: "!M36 || M35"
+    justification: "Motor 36 runs only while motor 35 runs."
+  - id: P37
+    kind: invariant
+    expression: "!M37 || M36"
+    justification: "Motor 37 runs only while motor 36 runs."
+  - id: P38
+    kind: invariant
+    expression: "!M38 || M37"
+    justification: "Motor 38 runs only while motor 37 runs."
+  - id: P39
+    kind: invariant
+    expression: "!M39 || M38"
+    justification: "Motor 39 runs only while motor 38 runs."
+  - id: P40
+    kind: invariant
+    expression: "!M40 || M39"
+    justification: "Motor 40 runs only while motor 39 runs."
+  - id: P41
+    kind: invariant
+    expression: "!M41 || M40"
+    justification: "Motor 41 runs only while motor 40 runs."
+  - id: P42
+    kind: invariant
+    expression: "!M42 || M41"
+    justification: "Motor 42 runs only while motor 41 runs."
+  - id: P43
+    kind: invariant
+    expression: "!M43 || M42"
+    justification: "Motor 43 runs only while motor 42 runs."
+  - id: P44
+    kind: invariant
+    expression: "!M44 || M43"
+    justification: "Motor 44 runs only while motor 43 runs."
+  - id: P45
+    kind: invariant
+    expression: "!M45 || M44"
+    justification: "Motor 45 runs only while motor 44 runs."
+  - id: P46
+    kind: invariant
+    expression: "!M46 || M45"
+    justification: "Motor 46 runs only while motor 45 runs."
+  - id: P47
+    kind: invariant
+    expression: "!M47 || M46"
+    justification: "Motor 47 runs only while motor 46 runs."
+  - id: P48
+    kind: invariant
+    expression: "!M48 || M47"
+    justification: "Motor 48 runs only while motor 47 runs."
+  - id: P49
+    kind: invariant
+    expression: "!M49 || M48"
+    justification: "Motor 49 runs only while motor 48 runs."
+  - id: P50
+    kind: invariant
+    expression: "!M50 || M49"
+    justification: "Motor 50 runs only while motor 49 runs."
+  - id: P51
+    kind: invariant
+    expression: "!M51 || M50"
+    justification: "Motor 51 runs only while motor 50 runs."
+  - id: P52
+    kind: invariant
+    expression: "!M52 || M51"
+    justification: "Motor 52 runs only while motor 51 runs."
+  - id: P53
+    kind: invariant
+    expression: "!M53 || M52"
+    justification: "Motor 53 runs only while motor 52 runs."
+  - id: P54
+    kind: invariant
+    expression: "!M54 || M53"
+    justification: "Motor 54 runs only while motor 53 runs."
+  - id: P55
+    kind: invariant
+    expression: "!M55 || M54"
+    justification: "Motor 55 runs only while motor 54 runs."
+  - id: P56
+    kind: invariant
+    expression: "!M56 || M55"
+    justification: "Motor 56 runs only while motor 55 runs."
+  - id: P57
+    kind: invariant
+    expression: "!M57 || M56"
+    justification: "Motor 57 runs only while motor 56 runs."
+  - id: P58
+    kind: invariant
+    expression: "!M58 || M57"
+    justification: "Motor 58 runs only while motor 57 runs."
+  - id: P59
+    kind: invariant
+    expression: "!M59 || M58"
+    justification: "Motor 59 runs only while motor 58 runs."
+  - id: P60
+    kind: invariant
+    expression: "!M60 || M59"
+    justification: "Motor 60 runs only while motor 59 runs."
+  - id: P61
+    kind: invariant
+    expression: "!M61 || M60"
+    justification: "Motor 61 runs only while motor 60 runs."
+  - id: P62
+    kind: invariant
+    expression: "!M62 || M61"
+    justification: "Motor 62 runs only while motor 61 runs."
+  - id: P63
+    kind: invariant
+    expression: "!M63 || M62"
+    justification: "Motor 63 runs only while motor 62 runs."
+  - id: P64
+    kind: invariant
+    expression: "!(M0 && Stop)"
+    justification: "Stop drops motor 0."
+  - id: P65
+    kind: invariant
+    expression: "!(M1 && Stop)"
+    justification: "Stop drops motor 1."
+  - id: P66
+    kind: invariant
+    expression: "!(M2 && Stop)"
+    justification: "Stop drops motor 2."
+  - id: P67
+    kind: invariant
+    expression: "!(M3 && Stop)"
+    justification: "Stop drops motor 3."
+  - id: P68
+    kind: invariant
+    expression: "!(M4 && Stop)"
+    justification: "Stop drops motor 4."
+  - id: P69
+    kind: invariant
+    expression: "!(M5 && Stop)"
+    justification: "Stop drops motor 5."
+  - id: P70
+    kind: invariant
+    expression: "!(M6 && Stop)"
+    justification: "Stop drops motor 6."
+  - id: P71
+    kind: invariant
+    expression: "!(M7 && Stop)"
+    justification: "Stop drops motor 7."
+  - id: P72
+    kind: invariant
+    expression: "!(M8 && Stop)"
+    justification: "Stop drops motor 8."
+  - id: P73
+    kind: invariant
+    expression: "!(M9 && Stop)"
+    justification: "Stop drops motor 9."
+  - id: P74
+    kind: invariant
+    expression: "!(M10 && Stop)"
+    justification: "Stop drops motor 10."
+  - id: P75
+    kind: invariant
+    expression: "!(M11 && Stop)"
+    justification: "Stop drops motor 11."
+  - id: P76
+    kind: invariant
+    expression: "!(M12 && Stop)"
+    justification: "Stop drops motor 12."
+  - id: P77
+    kind: invariant
+    expression: "!(M13 && Stop)"
+    justification: "Stop drops motor 13."
+  - id: P78
+    kind: invariant
+    expression: "!(M14 && Stop)"
+    justification: "Stop drops motor 14."
+  - id: P79
+    kind: invariant
+    expression: "!(M15 && Stop)"
+    justification: "Stop drops motor 15."
+  - id: P80
+    kind: invariant
+    expression: "!(M16 && Stop)"
+    justification: "Stop drops motor 16."
+  - id: P81
+    kind: invariant
+    expression: "!(M17 && Stop)"
+    justification: "Stop drops motor 17."
+  - id: P82
+    kind: invariant
+    expression: "!(M18 && Stop)"
+    justification: "Stop drops motor 18."
+  - id: P83
+    kind: invariant
+    expression: "!(M19 && Stop)"
+    justification: "Stop drops motor 19."
+  - id: P84
+    kind: invariant
+    expression: "!(M20 && Stop)"
+    justification: "Stop drops motor 20."
+  - id: P85
+    kind: invariant
+    expression: "!(M21 && Stop)"
+    justification: "Stop drops motor 21."
+  - id: P86
+    kind: invariant
+    expression: "!(M22 && Stop)"
+    justification: "Stop drops motor 22."
+  - id: P87
+    kind: invariant
+    expression: "!(M23 && Stop)"
+    justification: "Stop drops motor 23."
+  - id: P88
+    kind: invariant
+    expression: "!(M24 && Stop)"
+    justification: "Stop drops motor 24."
+  - id: P89
+    kind: invariant
+    expression: "!(M25 && Stop)"
+    justification: "Stop drops motor 25."
+  - id: P90
+    kind: invariant
+    expression: "!(M26 && Stop)"
+    justification: "Stop drops motor 26."
+  - id: P91
+    kind: invariant
+    expression: "!(M27 && Stop)"
+    justification: "Stop drops motor 27."
+  - id: P92
+    kind: invariant
+    expression: "!(M28 && Stop)"
+    justification: "Stop drops motor 28."
+  - id: P93
+    kind: invariant
+    expression: "!(M29 && Stop)"
+    justification: "Stop drops motor 29."
+  - id: P94
+    kind: invariant
+    expression: "!(M30 && Stop)"
+    justification: "Stop drops motor 30."
+  - id: P95
+    kind: invariant
+    expression: "!(M31 && Stop)"
+    justification: "Stop drops motor 31."
+  - id: P96
+    kind: invariant
+    expression: "!(M32 && Stop)"
+    justification: "Stop drops motor 32."
+  - id: P97
+    kind: invariant
+    expression: "!(M33 && Stop)"
+    justification: "Stop drops motor 33."
+  - id: P98
+    kind: invariant
+    expression: "!(M34 && Stop)"
+    justification: "Stop drops motor 34."
+  - id: P99
+    kind: invariant
+    expression: "!(M35 && Stop)"
+    justification: "Stop drops motor 35."
+  - id: P100
+    kind: invariant
+    expression: "!(M36 && Stop)"
+    justification: "Stop drops motor 36."
+  - id: P101
+    kind: invariant
+    expression: "!(M37 && Stop)"
+    justification: "Stop drops motor 37."
+  - id: P102
+    kind: invariant
+    expression: "!(M38 && Stop)"
+    justification: "Stop drops motor 38."
+  - id: P103
+    kind: invariant
+    expression: "!(M39 && Stop)"
+    justification: "Stop drops motor 39."
+  - id: P104
+    kind: invariant
+    expression: "!(M40 && Stop)"
+    justification: "Stop drops motor 40."
+  - id: P105
+    kind: invariant
+    expression: "!(M41 && Stop)"
+    justification: "Stop drops motor 41."
+  - id: P106
+    kind: invariant
+    expression: "!(M42 && Stop)"
+    justification: "Stop drops motor 42."
+  - id: P107
+    kind: invariant
+    expression: "!(M43 && Stop)"
+    justification: "Stop drops motor 43."
+  - id: P108
+    kind: invariant
+    expression: "!(M44 && Stop)"
+    justification: "Stop drops motor 44."
+  - id: P109
+    kind: invariant
+    expression: "!(M45 && Stop)"
+    justification: "Stop drops motor 45."
+  - id: P110
+    kind: invariant
+    expression: "!(M46 && Stop)"
+    justification: "Stop drops motor 46."
+  - id: P111
+    kind: invariant
+    expression: "!(M47 && Stop)"
+    justification: "Stop drops motor 47."
+  - id: P112
+    kind: invariant
+    expression: "!(M48 && Stop)"
+    justification: "Stop drops motor 48."
+  - id: P113
+    kind: invariant
+    expression: "!(M49 && Stop)"
+    justification: "Stop drops motor 49."
+  - id: P114
+    kind: invariant
+    expression: "!(M50 && Stop)"
+    justification: "Stop drops motor 50."
+  - id: P115
+    kind: invariant
+    expression: "!(M51 && Stop)"
+    justification: "Stop drops motor 51."
+  - id: P116
+    kind: invariant
+    expression: "!(M52 && Stop)"
+    justification: "Stop drops motor 52."
+  - id: P117
+    kind: invariant
+    expression: "!(M53 && Stop)"
+    justification: "Stop drops motor 53."
+  - id: P118
+    kind: invariant
+    expression: "!(M54 && Stop)"
+    justification: "Stop drops motor 54."
+  - id: P119
+    kind: invariant
+    expression: "!(M55 && Stop)"
+    justification: "Stop drops motor 55."
+  - id: P120
+    kind: invariant
+    expression: "!(M56 && Stop)"
+    justification: "Stop drops motor 56."
+  - id: P121
+    kind: invariant
+    expression: "!(M57 && Stop)"
+    justification: "Stop drops motor 57."
+  - id: P122
+    kind: invariant
+    expression: "!(M58 && Stop)"
+    justification: "Stop drops motor 58."
+  - id: P123
+    kind: invariant
+    expression: "!(M59 && Stop)"
+    justification: "Stop drops motor 59."
+  - id: P124
+    kind: invariant
+    expression: "!(M60 && Stop)"
+    justification: "Stop drops motor 60."
+  - id: P125
+    kind: invariant
+    expression: "!(M61 && Stop)"
+    justification: "Stop drops motor 61."
+  - id: P126
+    kind: invariant
+    expression: "!(M62 && Stop)"
+    justification: "Stop drops motor 62."
+  - id: P127
+    kind: invariant
+    expression: "!(M63 && Stop)"
+    justification: "Stop drops motor 63."

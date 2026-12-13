@@ -19,6 +19,7 @@ variants:
     expected_verdict: true
     verdict_basis:
       method: expert
+      confirmed_by: [nusmv, plcverif-nusmv]
   - file: bomb.ld
     expected_verdict: false
     violated_properties: [P30]
@@ -26,6 +27,7 @@ variants:
       method: fault-injection
       base_variant: clean.ld
       seeded_defect: "Removed the contact XIO(G0) from the rung of the last grant."
+      confirmed_by: [nusmv, plcverif-nusmv]
       witness: "Req0=1 and Req7=1 in scan 1 grant G0 and G7 together."
 features: [contacts, coils]
 difficulty: medium

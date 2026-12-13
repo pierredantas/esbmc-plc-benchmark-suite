@@ -1,0 +1,10 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!A64 || B64"
+    justification: "Register A is set only while register B is set."
+  - id: P2
+    kind: invariant
+    expression: "!B64 || A64"
+    justification: "Register B is set only while register A is set."
