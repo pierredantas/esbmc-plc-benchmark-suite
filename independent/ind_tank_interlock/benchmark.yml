@@ -1,0 +1,56 @@
+format_version: '0.1'
+id: ind_tank_interlock
+name: tank and pump interlock slice (public GitHub project, ported)
+domain: building_automation
+language: ST
+source:
+  origin: github-public
+  reference: https://github.com/MarwaneHosni/Automatisierte-Tank-und-Pumpensteuerung, files sps/function_blocks/FB_Safety.st, FB_Pump.st, FB_Valve.st, FB_ModeManager.st and sps/standard/Standard.st (FB_TON, FB_R_TRIG), repository commit d49f234. Ported for MatIEC and PLCverif; the edits are listed in the header of each program file.
+  license: MIT
+properties_file: props.yaml
+safety_intent: The emergency stop removes every output, and overload, critical level and a stored pump fault each hold the affected actuator off.
+validation_status: candidate
+semantics:
+  scan_order: sequential statement order
+  retained_state: block memory (fault latches, edge memory and timer state) carries over between scans
+  timer_counter_model: FB_TON counts DINT milliseconds from an input clock that the wrapper advances by 10 ms per scan; feedback timeouts are fixed at 3000 ms (pump) and 5000 ms (valves)
+  verdict_scope: holds under the stated scan order
+variants:
+- file: tank_interlock.st
+  expected_verdict: true
+  verdict_basis:
+    method: expert
+    confirmed_by:
+    - plcverif-nusmv
+    witness: PLCverif (NuSMV backend) reports the assertions satisfied (9 s). The ESBMC 8.6 C route times out at 200 s with 8 scans. The properties were written by the suite authors from the comments of the original blocks; the blocks were written by others.
+- file: tank_interlock_bomb_latch.st
+  expected_verdict: false
+  violated_properties:
+  - P5
+  verdict_basis:
+    method: fault-injection
+    base_variant: tank_interlock.st
+    seeded_defect: 'FB_Pump computes xRun without NOT xFault, so a stored fault no longer holds the output off.'
+    confirmed_by:
+    - plcverif-nusmv
+    witness: PLCverif violates the assertions (18 s). The ESBMC 8.6 C route times out at 200 s.
+- file: tank_interlock_bomb_fill.st
+  expected_verdict: false
+  violated_properties:
+  - P4
+  verdict_basis:
+    method: fault-injection
+    base_variant: tank_interlock.st
+    seeded_defect: 'FB_Safety computes xFillEnable without NOT xCriticalHigh.'
+    confirmed_by:
+    - plcverif-nusmv
+    witness: PLCverif violates the assertions (156 s). The ESBMC 8.6 C route times out at 200 s.
+features:
+- function_block
+- interlock
+- third-party
+difficulty: medium
+tags:
+- independent-tier
+- third-party-github
+- ported

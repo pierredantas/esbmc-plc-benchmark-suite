@@ -1,0 +1,22 @@
+format_version: "0.1"
+properties:
+  - id: P1
+    kind: invariant
+    expression: "!xEStop || (!yPump && !yFillValve && !yDrainValve)"
+    justification: "Emergency stop removes every enable (FB_Safety: xSafe := NOT xEStop)."
+  - id: P2
+    kind: invariant
+    expression: "!xPumpOverload || !yPump"
+    justification: "A motor overload keeps the pump off (FB_Pump header)."
+  - id: P3
+    kind: invariant
+    expression: "!xCriticalLow || !yPump"
+    justification: "No pump enable at a critically low level (FB_Safety)."
+  - id: P4
+    kind: invariant
+    expression: "!xCriticalHigh || !yFillValve"
+    justification: "No fill enable at a critically high level (FB_Safety)."
+  - id: P5
+    kind: invariant
+    expression: "!yPumpFault || !yPump"
+    justification: "A stored pump fault holds the output off until reset (FB_Pump header)."
